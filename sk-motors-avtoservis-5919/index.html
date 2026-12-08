@@ -1,0 +1,2403 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>СК-Моторс, автосервис — инженерный шиномонтаж в Краснодар | R14–R22</title>
+  <meta name="description" content="СК-Моторс, автосервис в Краснодар, улица Гагарина, 176. Прецизионный шиномонтаж R14–R22, компьютерная балансировка, бережная работа с литыми и коваными дисками, RunFlat и TPMS. Рейтинг 2ГИС 4.8 ★." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            asphalt: '#131312',
+            asphaltDeep: '#0E0E0D',
+            graphite: '#1C1C1A',
+            graphiteHover: '#232320',
+            bone: '#F1EFEA',
+            ochre: '#C99A2E',
+            ochreMuted: '#9F7A23',
+            smoke: '#8B8880',
+            hairline: 'rgba(241, 239, 234, 0.13)',
+            hairlineStrong: 'rgba(241, 239, 234, 0.26)',
+          },
+          fontFamily: {
+            display: ['"Space Grotesk"', '"Golos Text"', 'sans-serif'],
+            sans: ['"Golos Text"', 'system-ui', 'sans-serif'],
+            mono: ['"IBM Plex Mono"', 'monospace'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    :root {
+      --asphalt: #131312;
+      --graphite: #1C1C1A;
+      --bone: #F1EFEA;
+      --ochre: #C99A2E;
+      --smoke: #8B8880;
+      --hairline: rgba(241, 239, 234, 0.13);
+      --hairline-strong: rgba(241, 239, 234, 0.28);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      overflow-x: hidden;
+      background-color: var(--asphalt);
+      color: var(--bone);
+      font-family: 'Golos Text', system-ui, -apple-system, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    ::selection {
+      background-color: var(--ochre);
+      color: var(--asphalt);
+    }
+
+    /* Architectural hairline utilities */
+    .rule-b { border-bottom: 1px solid var(--hairline); }
+    .rule-t { border-top: 1px solid var(--hairline); }
+    .rule-all { border: 1px solid var(--hairline); }
+
+    /* Seamless 1px hairline matrix grid (zero double borders across breakpoints) */
+    .swiss-grid {
+      background-color: var(--hairline);
+      gap: 1px;
+      border: 1px solid var(--hairline);
+    }
+
+    /* Rimowa-inspired quiet architectural ribbing used sparingly as divider accent */
+    .grooved-bar {
+      background-image: repeating-linear-gradient(
+        90deg,
+        rgba(241, 239, 234, 0.12) 0px,
+        rgba(241, 239, 234, 0.12) 1px,
+        transparent 1px,
+        transparent 6px
+      );
+    }
+
+    /* Scroll progress precision line */
+    #scrollProgress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 2px;
+      width: 0%;
+      background-color: var(--ochre);
+      z-index: 60;
+      pointer-events: none;
+      transition: width 80ms linear;
+    }
+
+    /* Primary & secondary architectural buttons (zero glow, strict 0-2px edges) */
+    .btn-editorial-primary {
+      background-color: var(--bone);
+      color: var(--asphalt);
+      border: 1px solid var(--bone);
+      border-radius: 2px;
+      transition: background-color 180ms ease, border-color 180ms ease, color 180ms ease;
+    }
+    .btn-editorial-primary:hover {
+      background-color: var(--ochre);
+      border-color: var(--ochre);
+      color: var(--asphalt);
+    }
+
+    .btn-editorial-ochre {
+      background-color: var(--ochre);
+      color: var(--asphalt);
+      border: 1px solid var(--ochre);
+      border-radius: 2px;
+      transition: background-color 180ms ease, border-color 180ms ease, color 180ms ease;
+    }
+    .btn-editorial-ochre:hover {
+      background-color: var(--bone);
+      border-color: var(--bone);
+      color: var(--asphalt);
+    }
+
+    .btn-editorial-ghost {
+      background-color: transparent;
+      color: var(--bone);
+      border: 1px solid var(--hairline-strong);
+      border-radius: 2px;
+      transition: border-color 180ms ease, background-color 180ms ease, color 180ms ease;
+    }
+    .btn-editorial-ghost:hover {
+      border-color: var(--bone);
+      background-color: rgba(241, 239, 234, 0.06);
+    }
+
+    /* Spec Matrix Diameter Cells */
+    .radius-cell {
+      position: relative;
+      background-color: var(--asphalt);
+      color: var(--smoke);
+      transition: background-color 160ms ease, color 160ms ease;
+    }
+    .radius-cell:hover {
+      background-color: #1F1F1D;
+      color: var(--bone);
+    }
+    .radius-cell[aria-pressed="true"] {
+      background-color: var(--bone);
+      color: var(--asphalt);
+    }
+    .radius-cell[aria-pressed="true"]::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 0;
+      height: 2px;
+      background-color: var(--ochre);
+    }
+
+    /* Vehicle Class Matrix Cells */
+    .class-cell {
+      position: relative;
+      background-color: var(--asphalt);
+      transition: background-color 160ms ease;
+    }
+    .class-cell:hover {
+      background-color: #1F1F1D;
+    }
+    .class-cell[aria-pressed="true"] {
+      background-color: #201F1C;
+    }
+    .class-cell[aria-pressed="true"]::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0;
+      bottom: 0;
+      width: 2px;
+      background-color: var(--ochre);
+    }
+
+    /* Service Checkboxes (strict architectural square) */
+    .service-row {
+      background-color: var(--asphalt);
+      transition: background-color 160ms ease;
+      cursor: pointer;
+    }
+    .service-row:hover {
+      background-color: #1D1D1B;
+    }
+    .service-row.is-checked {
+      background-color: #1E1D19;
+    }
+    .service-box {
+      width: 18px;
+      height: 18px;
+      border: 1px solid var(--hairline-strong);
+      border-radius: 1px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      transition: background-color 150ms ease, border-color 150ms ease;
+    }
+    .service-box svg {
+      opacity: 0;
+      transition: opacity 140ms ease;
+    }
+    .service-row.is-checked .service-box {
+      background-color: var(--ochre);
+      border-color: var(--ochre);
+      color: var(--asphalt);
+    }
+    .service-row.is-checked .service-box svg {
+      opacity: 1;
+    }
+    .service-row:focus-within {
+      outline: 1px solid var(--ochre);
+      outline-offset: -1px;
+    }
+
+    /* Seasonal Guide Tabs */
+    .season-tab {
+      position: relative;
+      background-color: var(--asphalt);
+      color: var(--smoke);
+      transition: background-color 160ms ease, color 160ms ease;
+    }
+    .season-tab:hover {
+      color: var(--bone);
+      background-color: #1A1A18;
+    }
+    .season-tab[aria-selected="true"] {
+      background-color: var(--bone);
+      color: var(--asphalt);
+    }
+    .season-tab[aria-selected="true"]::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 2px;
+      background-color: var(--ochre);
+    }
+
+    /* Booking quick time slots */
+    .slot-btn {
+      background-color: var(--asphalt);
+      border: 1px solid var(--hairline);
+      color: var(--smoke);
+      border-radius: 2px;
+      transition: border-color 150ms ease, color 150ms ease, background-color 150ms ease;
+    }
+    .slot-btn:hover {
+      border-color: var(--hairline-strong);
+      color: var(--bone);
+    }
+    .slot-btn[aria-pressed="true"] {
+      border-color: var(--ochre);
+      background-color: rgba(201, 154, 46, 0.12);
+      color: var(--bone);
+    }
+
+    /* Editorial form inputs */
+    .field-input {
+      width: 100%;
+      background-color: var(--asphalt);
+      border: 1px solid var(--hairline);
+      border-radius: 2px;
+      color: var(--bone);
+      padding: 0.75rem 0.875rem;
+      font-size: 0.9375rem;
+      transition: border-color 160ms ease, background-color 160ms ease;
+      outline: none;
+    }
+    .field-input::placeholder {
+      color: #6B6861;
+    }
+    .field-input:focus {
+      border-color: var(--ochre);
+      background-color: #161614;
+    }
+
+    /* FAQ Accordion */
+    .faq-content {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 240ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .faq-item[data-open="true"] .faq-content {
+      grid-template-rows: 1fr;
+    }
+    .faq-inner {
+      overflow: hidden;
+    }
+    .faq-cross {
+      transition: transform 220ms ease;
+    }
+    .faq-item[data-open="true"] .faq-cross {
+      transform: rotate(45deg);
+    }
+
+    /* Subtle editorial reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(14px);
+      transition: opacity 550ms cubic-bezier(0.22, 1, 0.36, 1), transform 550ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Harmonize injected 2GIS blocks with Swiss Matte Asphalt aesthetic */
+    #parsedPricesHost > div {
+      margin-bottom: 0 !important;
+      background-color: #1C1C1A !important;
+      border-color: rgba(241, 239, 234, 0.13) !important;
+      border-radius: 0 !important;
+    }
+    #parsedPricesHost .text-amber-400 {
+      color: #C99A2E !important;
+    }
+    #gallery2gisHost > div {
+      margin-top: 0 !important;
+    }
+    #gallery2gisHost .border-white\/15 {
+      border-color: rgba(241, 239, 234, 0.13) !important;
+    }
+    #dgis-live-data {
+      background-color: #131312 !important;
+      color: #F1EFEA !important;
+      border-color: rgba(241, 239, 234, 0.13) !important;
+    }
+    #dgis-live-data .bg-white\/5 {
+      background-color: #1C1C1A !important;
+    }
+    #dgis-live-data .border-white\/15 {
+      border-color: rgba(241, 239, 234, 0.13) !important;
+    }
+    #dgis-live-data .text-amber-400 {
+      color: #C99A2E !important;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+      }
+      .faq-content, .faq-cross, #scrollProgress {
+        transition: none;
+      }
+    }
+  </style>
+</head>
+
+<body
+  class="bg-asphalt text-bone font-sans overflow-x-hidden"
+  data-city="Краснодар"
+  data-address="улица Гагарина, 176"
+  data-phone="+7‒928‒464‒03‒21"
+  data-tg="https://t.me/+79283592577"
+  data-wa="https://wa.me/79283592577?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%0A%0A%D0%9F%D0%B8%D1%88%D1%83%20%D0%B8%D0%B7%20%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F%202%D0%93%D0%98%D0%A1.%0A%0A"
+  data-messenger="https://t.me/+79283592577"
+  data-dgis="https://2gis.ru/krasnodar/firm/70000001036766240"
+>
+  <div id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- 1. TOP UTILITY LINE -->
+  <div class="bg-asphaltDeep rule-b">
+    <div class="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-10 py-2.5 flex flex-wrap items-center justify-between gap-x-6 gap-y-1.5 font-mono text-[11px] uppercase tracking-[0.12em] text-smoke">
+      <div class="flex flex-wrap items-center gap-x-4 gap-y-1 min-w-0">
+        <span class="text-bone truncate max-w-[260px] sm:max-w-none">КРАСНОДАР · улица Гагарина, 176</span>
+        <span class="hidden xl:inline text-hairlineStrong">|</span>
+        <span class="hidden xl:inline truncate max-w-[320px]">ШИНОМОНТАЖ · ЛЕГКОВОЙ АВТОСЕРВИС · РЕМОНТ ХОДОВОЙ ЧАСТИ АВТОМОБИЛЯ</span>
+      </div>
+      <div class="flex flex-wrap items-center gap-x-4 gap-y-1">
+        <span class="hidden sm:inline">Ежедневно 09:00 — 20:00</span>
+        <span class="hidden sm:inline text-hairlineStrong">|</span>
+        <span class="text-bone"><span class="text-ochre">4.8 ★</span> <span class="hidden md:inline text-smoke">2ГИС</span></span>
+        <span class="text-hairlineStrong">|</span>
+        <a href="tel:+7‒928‒464‒03‒21" data-phone-link class="text-bone hover:text-ochre transition-colors whitespace-nowrap">+7‒928‒464‒03‒21</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- STRICT EDITORIAL HEADER -->
+  <header class="sticky top-0 z-40 bg-asphalt/95 backdrop-blur-md rule-b">
+    <div class="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-10 h-16 lg:h-[72px] flex items-center justify-between gap-4">
+      <a href="#top" class="flex items-center gap-3 min-w-0 group" title="СК-Моторс, автосервис">
+        <span class="w-9 h-9 rule-all bg-graphite flex items-center justify-center shrink-0 group-hover:border-ochre transition-colors">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <circle cx="12" cy="12" r="9.25" stroke="#F1EFEA" stroke-width="1.5" />
+            <circle cx="12" cy="12" r="4.5" stroke="#C99A2E" stroke-width="1.5" />
+            <line x1="12" y1="2.5" x2="12" y2="7.5" stroke="#F1EFEA" stroke-width="1.25" />
+            <line x1="12" y1="16.5" x2="12" y2="21.5" stroke="#F1EFEA" stroke-width="1.25" />
+            <line x1="2.5" y1="12" x2="7.5" y2="12" stroke="#F1EFEA" stroke-width="1.25" />
+            <line x1="16.5" y1="12" x2="21.5" y2="12" stroke="#F1EFEA" stroke-width="1.25" />
+          </svg>
+        </span>
+        <span class="min-w-0">
+          <span class="block font-display font-semibold text-sm sm:text-base tracking-[-0.02em] text-bone truncate">СК-Моторс</span>
+          <span class="block font-mono text-[10px] uppercase tracking-[0.16em] text-smoke truncate">TIRE SERVICE // КРАСНОДАР</span>
+        </span>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-7 font-mono text-[11px] uppercase tracking-[0.14em] text-smoke" aria-label="Основная навигация">
+        <a href="#spec-matrix" class="hover:text-bone transition-colors">01 Конфигуратор</a>
+        <a href="#tolerances" class="hover:text-bone transition-colors">02 Допуски</a>
+        <a href="#seasonal-guide" class="hover:text-bone transition-colors">03 Справочник</a>
+        <a href="#reputation" class="hover:text-bone transition-colors">04 2ГИС и фото</a>
+        <a href="#booking" class="hover:text-bone transition-colors">05 Запись</a>
+        <a href="#faq" class="hover:text-bone transition-colors">06 FAQ</a>
+      </nav>
+
+      <div class="flex items-center gap-2.5 sm:gap-3 shrink-0">
+        <span class="hidden 2xl:inline-block font-mono text-[11px] uppercase tracking-[0.12em] text-smoke pr-2 border-r border-hairline">09:00 — 20:00</span>
+        <a href="#booking" class="btn-editorial-primary px-3.5 sm:px-5 py-2.5 font-mono text-[11px] font-medium uppercase tracking-[0.14em] whitespace-nowrap">
+          Забронировать пост
+        </a>
+        <button
+          id="mobileMenuBtn"
+          type="button"
+          class="lg:hidden w-10 h-10 rule-all flex items-center justify-center text-bone hover:border-ochre transition-colors"
+          aria-label="Открыть меню"
+          aria-expanded="false"
+          aria-controls="mobileDrawer"
+        >
+          <svg id="menuIconOpen" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <line x1="3" y1="7" x2="21" y2="7" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="17" x2="21" y2="17" />
+          </svg>
+          <svg id="menuIconClose" class="hidden" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <line x1="5" y1="5" x2="19" y2="19" />
+            <line x1="19" y1="5" x2="5" y2="19" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobileDrawer" class="hidden lg:hidden bg-asphaltDeep rule-t">
+      <div class="px-4 sm:px-6 py-5 flex flex-col divide-y divide-hairline font-mono text-xs uppercase tracking-[0.14em]">
+        <a href="#spec-matrix" class="py-3.5 text-bone hover:text-ochre flex justify-between" data-drawer-link><span>01 Конфигуратор комплекта</span><span class="text-smoke">→</span></a>
+        <a href="#tolerances" class="py-3.5 text-bone hover:text-ochre flex justify-between" data-drawer-link><span>02 Инженерные допуски</span><span class="text-smoke">→</span></a>
+        <a href="#seasonal-guide" class="py-3.5 text-bone hover:text-ochre flex justify-between" data-drawer-link><span>03 Сезонный справочник</span><span class="text-smoke">→</span></a>
+        <a href="#reputation" class="py-3.5 text-bone hover:text-ochre flex justify-between" data-drawer-link><span>04 Фото и отзывы 2ГИС</span><span class="text-smoke">→</span></a>
+        <a href="#booking" class="py-3.5 text-bone hover:text-ochre flex justify-between" data-drawer-link><span>05 Запись на пост</span><span class="text-smoke">→</span></a>
+        <a href="#faq" class="py-3.5 text-bone hover:text-ochre flex justify-between" data-drawer-link><span>06 Вопросы и ответы</span><span class="text-smoke">→</span></a>
+        <div class="pt-4 mt-1 flex flex-col gap-2 text-[11px] text-smoke normal-case tracking-normal">
+          <div class="font-mono uppercase text-bone">+7‒928‒464‒03‒21</div>
+          <div>Краснодар, улица Гагарина, 176</div>
+          <div>Ежедневно 09:00 — 20:00</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- 2. MONUMENTAL SWISS EDITORIAL HERO -->
+    <section class="rule-b">
+      <div class="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-10">
+        <div class="grid grid-cols-1 lg:grid-cols-12 lg:divide-x lg:divide-hairline">
+
+          <!-- Left Editorial Column -->
+          <div class="lg:col-span-7 py-12 sm:py-16 lg:py-20 lg:pr-12 xl:pr-16 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center gap-3 font-mono text-[11px] uppercase tracking-[0.18em] text-smoke mb-7">
+                <span class="w-8 h-[1px] bg-ochre inline-block shrink-0"></span>
+                <span class="truncate">СК-Моторс, автосервис · КРАСНОДАР</span>
+              </div>
+
+              <h1 class="font-display font-semibold text-[36px] sm:text-5xl lg:text-[58px] xl:text-[68px] leading-[1.01] tracking-[-0.035em] text-bone">
+                Инженерный шиномонтаж
+                <span class="block text-ochre mt-1">с нулевым допуском</span>
+                <span class="block mt-1">к дисбалансу.</span>
+              </h1>
+
+              <p class="mt-7 max-w-xl text-base sm:text-[17px] leading-[1.65] text-smoke">
+                СК-Моторс, автосервис — профессиональный шинный сервис в г. Краснодар. Сезонная смена колёс R14–R22, точная балансировка, бережная работа с коваными, литыми дисками, низким профилем и шинами RunFlat по строгим техническим регламентам.
+              </p>
+
+              <div class="mt-9 flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-3">
+                <a href="#booking" class="btn-editorial-primary px-7 py-4 text-center font-mono text-xs font-medium uppercase tracking-[0.16em]">
+                  Забронировать пост
+                </a>
+                <a href="#spec-matrix" class="btn-editorial-ghost px-7 py-4 text-center font-mono text-xs uppercase tracking-[0.16em]">
+                  Собрать талон R14–R22
+                </a>
+                <a href="https://t.me/+79283592577" target="_blank" rel="noopener" data-channel="tg" class="btn-editorial-ghost px-5 py-4 text-center font-mono text-xs uppercase tracking-[0.14em] text-smoke hover:text-bone">
+                  Telegram ↗
+                </a>
+                <a href="https://wa.me/79283592577?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%0A%0A%D0%9F%D0%B8%D1%88%D1%83%20%D0%B8%D0%B7%20%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F%202%D0%93%D0%98%D0%A1.%0A%0A" target="_blank" rel="noopener" data-channel="wa" class="btn-editorial-ghost px-5 py-4 text-center font-mono text-xs uppercase tracking-[0.14em] text-smoke hover:text-bone">
+                  WhatsApp ↗
+                </a>
+              </div>
+            </div>
+
+            <!-- Hero Metadata Footnote -->
+            <div class="mt-12 pt-6 rule-t grid grid-cols-1 sm:grid-cols-2 gap-4 font-mono text-[11px] uppercase tracking-[0.12em]">
+              <div>
+                <span class="block text-smoke mb-1">ЛОКАЦИЯ ПОСТА</span>
+                <span class="text-bone">Краснодар, улица Гагарина, 176</span>
+              </div>
+              <div>
+                <span class="block text-smoke mb-1">РЕЖИМ ПРИЁМА</span>
+                <span class="text-bone">Ежедневно 09:00 — 20:00</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Architectural Photo Frame -->
+          <div class="lg:col-span-5 py-8 lg:py-12 lg:pl-10 xl:pl-12 flex flex-col">
+            <div class="rule-all bg-graphite flex flex-col h-full">
+              <!-- Frame Top Technical Spec Strip -->
+              <div class="px-4 py-3 rule-b flex items-center justify-between gap-2 font-mono text-[11px] uppercase tracking-[0.16em]">
+                <span class="text-ochre font-medium">SPEC // R14—R22</span>
+                <span class="text-smoke truncate">P ZERO GRADE // КРАСНОДАР</span>
+              </div>
+
+              <!-- Image Viewport -->
+              <div class="relative flex-1 min-h-[340px] sm:min-h-[420px] lg:min-h-[460px] overflow-hidden bg-asphaltDeep">
+                <img
+                  id="heroPhotoImg"
+                  src="https://i7.photo.2gis.com/main/branch/23/70000001036766240/common"
+                  data-fallback-1="https://images.unsplash.com/photo-1611859266238-4b98091d9d9b?auto=format&fit=crop&w=1400&q=85"
+                  data-fallback-2="https://images.unsplash.com/photo-1617814076367-b759c7d7e738?auto=format&fit=crop&w=1400&q=85"
+                  alt="СК-Моторс, автосервис — профессиональный шиномонтаж в Краснодар"
+                  class="w-full h-full object-cover object-center opacity-90 transition-transform duration-700"
+                />
+                <!-- Subtle bottom readability scrim -->
+                <div class="absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-asphalt/95 via-asphalt/45 to-transparent pointer-events-none"></div>
+
+                <!-- Minimal Swiss Registration Marks (1px hairlines) -->
+                <div class="pointer-events-none absolute top-4 left-4 w-3.5 h-3.5 border-t border-l border-ochre/80"></div>
+                <div class="pointer-events-none absolute top-4 right-4 w-3.5 h-3.5 border-t border-r border-ochre/80"></div>
+                <div class="pointer-events-none absolute bottom-14 left-4 w-3.5 h-3.5 border-b border-l border-bone/40"></div>
+                <div class="pointer-events-none absolute bottom-14 right-4 w-3.5 h-3.5 border-b border-r border-bone/40"></div>
+
+                <!-- Bottom Technical Strip Over Photo -->
+                <div class="absolute inset-x-0 bottom-0 px-4 py-3.5 flex items-center justify-between gap-3 font-mono text-[10px] sm:text-[11px] uppercase tracking-[0.14em]">
+                  <span class="text-bone">LOW PROFILE · RUNFLAT · TPMS</span>
+                  <span class="text-ochre tabular-nums">110–150 N·M</span>
+                </div>
+              </div>
+
+              <!-- Frame Bottom Grooved Accent -->
+              <div class="px-4 py-2.5 rule-t flex items-center justify-between gap-4 bg-asphaltDeep">
+                <span class="font-mono text-[10px] uppercase tracking-[0.16em] text-smoke">БЕРЕЖНЫЙ КОНТАКТ С ОБОДОМ</span>
+                <span class="h-2.5 w-20 grooved-bar shrink-0" aria-hidden="true"></span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Bottom 4-Column Architectural Metrics Band -->
+      <div class="rule-t bg-asphaltDeep">
+        <div class="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-10">
+          <dl class="grid grid-cols-2 lg:grid-cols-4">
+            <div class="py-6 sm:py-7 pr-4 lg:pr-8">
+              <dt class="font-mono text-[10px] sm:text-[11px] uppercase tracking-[0.16em] text-smoke">РЕЙТИНГ В 2ГИС</dt>
+              <dd class="mt-2 font-display text-3xl sm:text-4xl font-semibold tracking-[-0.03em] text-bone tabular-nums">
+                4.8 <span class="text-ochre text-2xl sm:text-3xl">★</span>
+              </dd>
+              <p class="mt-1 text-xs text-smoke">Независимая оценка клиентов</p>
+            </div>
+
+            <div class="py-6 sm:py-7 pl-4 lg:px-8 border-l border-hairline">
+              <dt class="font-mono text-[10px] sm:text-[11px] uppercase tracking-[0.16em] text-smoke">ОТЗЫВЫ НА 2ГИС</dt>
+              <dd class="mt-2 font-display text-3xl sm:text-4xl font-semibold tracking-[-0.03em] text-bone tabular-nums">
+                232
+              </dd>
+              <p class="mt-1 text-xs text-smoke">Подтверждённых визитов</p>
+            </div>
+
+            <div class="py-6 sm:py-7 pr-4 lg:px-8 border-t border-hairline lg:border-t-0 lg:border-l">
+              <dt class="font-mono text-[10px] sm:text-[11px] uppercase tracking-[0.16em] text-smoke">ТОЧНОСТЬ БАЛАНСИРОВКИ</dt>
+              <dd class="mt-2 font-display text-3xl sm:text-4xl font-semibold tracking-[-0.03em] text-bone tabular-nums">
+                ±1.0 <span class="text-smoke text-xl sm:text-2xl font-normal">г</span>
+              </dd>
+              <p class="mt-1 text-xs text-smoke">Откалиброванный стенд</p>
+            </div>
+
+            <div class="py-6 sm:py-7 pl-4 lg:pl-8 border-t border-l border-hairline lg:border-t-0">
+              <dt class="font-mono text-[10px] sm:text-[11px] uppercase tracking-[0.16em] text-smoke">ДИНАМОМЕТРИЧЕСКАЯ ЗАТЯЖКА</dt>
+              <dd class="mt-2 font-display text-3xl sm:text-4xl font-semibold tracking-[-0.03em] text-ochre tabular-nums">
+                100%
+              </dd>
+              <p class="mt-1 text-xs text-smoke">Каждое колесо по моменту завода</p>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. INTERACTIVE WHEEL SET CONFIGURATOR (TIRE SPEC MATRIX) + PRICING -->
+    <section id="spec-matrix" class="py-16 sm:py-24 rule-b">
+      <div class="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-10">
+
+        <!-- Section Header -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-end mb-10 sm:mb-12 reveal">
+          <div class="lg:col-span-7">
+            <div class="font-mono text-[11px] uppercase tracking-[0.18em] text-ochre mb-3">01 / TIRE SPEC MATRIX</div>
+            <h2 class="font-display font-semibold text-3xl sm:text-4xl lg:text-5xl tracking-[-0.03em] leading-[1.06] text-bone">
+              Конфигуратор комплекта колёс
+            </h2>
+          </div>
+          <div class="lg:col-span-5">
+            <p class="text-sm sm:text-base text-smoke leading-relaxed">
+              Соберите параметры колёс и нужные операции. Справа автоматически сформируется технический талон с расчётным временем на посту — его можно сразу отправить мастеру или скопировать.
+            </p>
+          </div>
+        </div>
+
+        <!-- Matrix Split Container -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 rule-all bg-graphite reveal">
+
+          <!-- LEFT: Interactive Configurator Controls -->
+          <div class="lg:col-span-7 border-b lg:border-b-0 lg:border-r border-hairline flex flex-col">
+
+            <!-- Step A: Diameter R14–R22 -->
+            <div class="p-5 sm:p-7 rule-b">
+              <div class="flex items-center justify-between gap-4 mb-4">
+                <span class="font-mono text-[11px] uppercase tracking-[0.16em] text-bone">A. ПОСАДОЧНЫЙ ДИАМЕТР ДИСКА</span>
+                <span id="matrixRadiusBadge" class="font-mono text-[11px] uppercase tracking-[0.14em] text-ochre tabular-nums">ВЫБРАНО: R17</span>
+              </div>
+              <div id="radiusMatrix" class="swiss-grid grid grid-cols-3 sm:grid-cols-9" role="group" aria-label="Выбор диаметра диска">
+                <button type="button" class="radius-cell h-12 sm:h-14 font-display text-sm sm:text-base font-medium tracking-[-0.01em] tabular-nums" data-radius="R14" aria-pressed="false">R14</button>
+                <button type="button" class="radius-cell h-12 sm:h-14 font-display text-sm sm:text-base font-medium tracking-[-0.01em] tabular-nums" data-radius="R15" aria-pressed="false">R15</button>
+                <button type="button" class="radius-cell h-12 sm:h-14 font-display text-sm sm:text-base font-medium tracking-[-0.01em] tabular-nums" data-radius="R16" aria-pressed="false">R16</button>
+                <button type="button" class="radius-cell h-12 sm:h-14 font-display text-sm sm:text-base font-medium tracking-[-0.01em] tabular-nums" data-radius="R17" aria-pressed="true">R17</button>
+                <button type="button" class="radius-cell h-12 sm:h-14 font-display text-sm sm:text-base font-medium tracking-[-0.01em] tabular-nums" data-radius="R18" aria-pressed="false">R18</button>
+                <button type="button" class="radius-cell h-12 sm:h-14 font-display text-sm sm:text-base font-medium tracking-[-0.01em] tabular-nums" data-radius="R19" aria-pressed="false">R19</button>
+                <button type="button" class="radius-cell h-12 sm:h-14 font-display text-sm sm:text-base font-medium tracking-[-0.01em] tabular-nums" data-radius="R20" aria-pressed="false">R20</button>
+                <button type="button" class="radius-cell h-12 sm:h-14 font-display text-sm sm:text-base font-medium tracking-[-0.01em] tabular-nums" data-radius="R21" aria-pressed="false">R21</button>
+                <button type="button" class="radius-cell h-12 sm:h-14 font-display text-sm sm:text-base font-medium tracking-[-0.01em] tabular-nums" data-radius="R22" aria-pressed="false">R22</button>
+              </div>
+            </div>
+
+            <!-- Step B: Vehicle / Tire Type -->
+            <div class="p-5 sm:p-7 rule-b">
+              <div class="flex items-center justify-between gap-4 mb-4">
+                <span class="font-mono text-[11px] uppercase tracking-[0.16em] text-bone">B. ТИП ШИН И АВТОМОБИЛЯ</span>
+                <span class="font-mono text-[10px] uppercase tracking-[0.14em] text-smoke">ВЛИЯЕТ НА РЕГЛАМЕНТ ПОСТА</span>
+              </div>
+              <div id="classMatrix" class="swiss-grid grid grid-cols-1 sm:grid-cols-3" role="group" aria-label="Тип шин и автомобиля">
+                <button type="button" class="class-cell p-4 text-left" data-class="passenger" data-label="Легковой" data-code="STD" data-torque="110–125 Н·м" data-extra-min="0" aria-pressed="true">
+                  <span class="block font-mono text-[10px] uppercase tracking-[0.14em] text-ochre mb-1">CLASS 01</span>
+                  <span class="block font-display font-medium text-base text-bone">Легковой</span>
+                  <span class="block text-xs text-smoke mt-1">Седан, хэтчбек, универсал · стандартный борт</span>
+                </button>
+                <button type="button" class="class-cell p-4 text-left" data-class="suv" data-label="Кроссовер SUV" data-code="SUV" data-torque="130–145 Н·м" data-extra-min="6" aria-pressed="false">
+                  <span class="block font-mono text-[10px] uppercase tracking-[0.14em] text-ochre mb-1">CLASS 02</span>
+                  <span class="block font-display font-medium text-base text-bone">Кроссовер SUV</span>
+                  <span class="block text-xs text-smoke mt-1">Кроссовер, внедорожник · усиленный каркас XL</span>
+                </button>
+                <button type="button" class="class-cell p-4 text-left" data-class="runflat" data-label="Низкий профиль & RunFlat" data-code="UHP" data-torque="120–140 Н·м" data-extra-min="12" aria-pressed="false">
+                  <span class="block font-mono text-[10px] uppercase tracking-[0.14em] text-ochre mb-1">CLASS 03</span>
+                  <span class="block font-display font-medium text-base text-bone">Низкий профиль &amp; RunFlat</span>
+                  <span class="block text-xs text-smoke mt-1">Профиль ≤ 45%, жёсткий борт, третья рука</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Step C: Operations Checkboxes -->
+            <div class="p-5 sm:p-7 flex-1">
+              <div class="flex items-center justify-between gap-4 mb-4">
+                <span class="font-mono text-[11px] uppercase tracking-[0.16em] text-bone">C. ПЕРЕЧЕНЬ РАБОТ</span>
+                <button id="resetMatrixBtn" type="button" class="font-mono text-[10px] uppercase tracking-[0.14em] text-smoke hover:text-ochre transition-colors underline underline-offset-4">
+                  Сбросить выбор
+                </button>
+              </div>
+
+              <div id="servicesMatrix" class="swiss-grid grid grid-cols-1 sm:grid-cols-2">
+                <label class="service-row is-checked p-4 flex items-start gap-3.5 select-none">
+                  <input type="checkbox" class="sr-only" data-service-id="seasonal" data-label="Сезонный комплекс (4 колеса)" data-mins="30" checked />
+                  <span class="service-box mt-0.5" aria-hidden="true">
+                    <svg width="11" height="11" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2"><polyline points="2 6.5 4.8 9.2 10 3" /></svg>
+                  </span>
+                  <span class="min-w-0 flex-1">
+                    <span class="flex items-baseline justify-between gap-2">
+                      <span class="font-medium text-sm text-bone">Сезонный комплекс (4 колеса)</span>
+                      <span class="font-mono text-[10px] text-smoke shrink-0 tabular-nums">~30 мин</span>
+                    </span>
+                    <span class="block text-xs text-smoke mt-1">Снятие, перебортировка, установка, динамометрия</span>
+                  </span>
+                </label>
+
+                <label class="service-row is-checked p-4 flex items-start gap-3.5 select-none">
+                  <input type="checkbox" class="sr-only" data-service-id="balancing" data-label="Компьютерная балансировка" data-mins="10" checked />
+                  <span class="service-box mt-0.5" aria-hidden="true">
+                    <svg width="11" height="11" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2"><polyline points="2 6.5 4.8 9.2 10 3" /></svg>
+                  </span>
+                  <span class="min-w-0 flex-1">
+                    <span class="flex items-baseline justify-between gap-2">
+                      <span class="font-medium text-sm text-bone">Компьютерная балансировка</span>
+                      <span class="font-mono text-[10px] text-smoke shrink-0 tabular-nums">+10 мин</span>
+                    </span>
+                    <span class="block text-xs text-smoke mt-1">Оптимизация до ±1.0 г, скрытая установка грузов</span>
+                  </span>
+                </label>
+
+                <label class="service-row p-4 flex items-start gap-3.5 select-none">
+                  <input type="checkbox" class="sr-only" data-service-id="puncture" data-label="Ремонт прокола или пореза" data-mins="15" />
+                  <span class="service-box mt-0.5" aria-hidden="true">
+                    <svg width="11" height="11" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2"><polyline points="2 6.5 4.8 9.2 10 3" /></svg>
+                  </span>
+                  <span class="min-w-0 flex-1">
+                    <span class="flex items-baseline justify-between gap-2">
+                      <span class="font-medium text-sm text-bone">Ремонт прокола или пореза</span>
+                      <span class="font-mono text-[10px] text-smoke shrink-0 tabular-nums">+15 мин</span>
+                    </span>
+                    <span class="block text-xs text-smoke mt-1">Грибок, кордовая латка, проверка герметичности</span>
+                  </span>
+                </label>
+
+                <label class="service-row p-4 flex items-start gap-3.5 select-none">
+                  <input type="checkbox" class="sr-only" data-service-id="rim" data-label="Правка диска" data-mins="25" />
+                  <span class="service-box mt-0.5" aria-hidden="true">
+                    <svg width="11" height="11" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2"><polyline points="2 6.5 4.8 9.2 10 3" /></svg>
+                  </span>
+                  <span class="min-w-0 flex-1">
+                    <span class="flex items-baseline justify-between gap-2">
+                      <span class="font-medium text-sm text-bone">Правка диска</span>
+                      <span class="font-mono text-[10px] text-smoke shrink-0 tabular-nums">+25 мин</span>
+                    </span>
+                    <span class="block text-xs text-smoke mt-1">Восстановление геометрии обода, контроль биения</span>
+                  </span>
+                </label>
+
+                <label class="service-row p-4 flex items-start gap-3.5 select-none">
+                  <input type="checkbox" class="sr-only" data-service-id="storage" data-label="Сезонное хранение" data-mins="5" />
+                  <span class="service-box mt-0.5" aria-hidden="true">
+                    <svg width="11" height="11" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2"><polyline points="2 6.5 4.8 9.2 10 3" /></svg>
+                  </span>
+                  <span class="min-w-0 flex-1">
+                    <span class="flex items-baseline justify-between gap-2">
+                      <span class="font-medium text-sm text-bone">Сезонное хранение</span>
+                      <span class="font-mono text-[10px] text-smoke shrink-0 tabular-nums">+5 мин</span>
+                    </span>
+                    <span class="block text-xs text-smoke mt-1">Оформление акта, маркировка осей, упаковка</span>
+                  </span>
+                </label>
+
+                <label class="service-row p-4 flex items-start gap-3.5 select-none">
+                  <input type="checkbox" class="sr-only" data-service-id="tpms" data-label="Проверка датчиков TPMS" data-mins="10" />
+                  <span class="service-box mt-0.5" aria-hidden="true">
+                    <svg width="11" height="11" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2"><polyline points="2 6.5 4.8 9.2 10 3" /></svg>
+                  </span>
+                  <span class="min-w-0 flex-1">
+                    <span class="flex items-baseline justify-between gap-2">
+                      <span class="font-medium text-sm text-bone">Проверка датчиков TPMS</span>
+                      <span class="font-mono text-[10px] text-smoke shrink-0 tabular-nums">+10 мин</span>
+                    </span>
+                    <span class="block text-xs text-smoke mt-1">Диагностика заряда, герметичности и привязки</span>
+                  </span>
+                </label>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- RIGHT: Live Technical Booking Ticket -->
+          <div class="lg:col-span-5 bg-[#161614] p-5 sm:p-7 flex flex-col justify-between">
+            <div>
+              <!-- Ticket Header -->
+              <div class="flex items-start justify-between gap-4 pb-5 rule-b">
+                <div>
+                  <span class="block font-mono text-[10px] uppercase tracking-[0.18em] text-ochre">LIVE DOSSIER // JOB CARD</span>
+                  <h3 class="mt-1 font-display font-semibold text-xl sm:text-2xl tracking-[-0.02em] text-bone">
+                    Технический талон записи
+                  </h3>
+                </div>
+                <span id="ticketRefCode" class="font-mono text-[11px] uppercase tracking-[0.12em] px-2.5 py-1 rule-all bg-asphalt text-bone tabular-nums shrink-0">
+                  TR-R17-STD
+                </span>
+              </div>
+
+              <!-- Spec Readout Table -->
+              <dl class="divide-y divide-hairline text-sm">
+                <div class="py-3.5 flex items-baseline justify-between gap-4">
+                  <dt class="font-mono text-[11px] uppercase tracking-[0.14em] text-smoke shrink-0">ПОСТ</dt>
+                  <dd class="text-right text-bone font-medium truncate">СК-Моторс, автосервис · Краснодар</dd>
+                </div>
+
+                <div class="py-3.5 flex items-baseline justify-between gap-4">
+                  <dt class="font-mono text-[11px] uppercase tracking-[0.14em] text-smoke shrink-0">ДИАМЕТР</dt>
+                  <dd id="ticketRadius" class="font-display font-semibold text-lg text-ochre tabular-nums">R17</dd>
+                </div>
+
+                <div class="py-3.5 flex items-baseline justify-between gap-4">
+                  <dt class="font-mono text-[11px] uppercase tracking-[0.14em] text-smoke shrink-0">КЛАСС ШИН</dt>
+                  <dd id="ticketClass" class="text-right text-bone font-medium">Легковой</dd>
+                </div>
+
+                <div class="py-3.5 flex items-baseline justify-between gap-4">
+                  <dt class="font-mono text-[11px] uppercase tracking-[0.14em] text-smoke shrink-0">МОМЕНТ ЗАТЯЖКИ</dt>
+                  <dd id="ticketTorque" class="font-mono text-xs text-bone tabular-nums">110–125 Н·м</dd>
+                </div>
+
+                <div class="py-4">
+                  <dt class="font-mono text-[11px] uppercase tracking-[0.14em] text-smoke mb-2.5">СОСТАВ РАБОТ</dt>
+                  <dd>
+                    <ul id="ticketServicesList" class="space-y-1.5 text-sm text-bone">
+                      <li class="flex items-start gap-2"><span class="text-ochre font-mono text-xs mt-0.5">—</span><span>Сезонный комплекс (4 колеса)</span></li>
+                      <li class="flex items-start gap-2"><span class="text-ochre font-mono text-xs mt-0.5">—</span><span>Компьютерная балансировка</span></li>
+                    </ul>
+                  </dd>
+                </div>
+
+                <div class="py-4 flex items-end justify-between gap-4">
+                  <div>
+                    <dt class="font-mono text-[11px] uppercase tracking-[0.14em] text-smoke">ОРИЕНТИРОВОЧНОЕ ВРЕМЯ</dt>
+                    <span class="block text-[11px] text-smoke mt-0.5">С учётом диаметра и профиля</span>
+                  </div>
+                  <dd id="ticketDuration" class="font-display font-semibold text-2xl sm:text-3xl tracking-[-0.02em] text-bone tabular-nums whitespace-nowrap">
+                    35–45 мин
+                  </dd>
+                </div>
+              </dl>
+
+              <!-- Cost Disclaimer -->
+              <div class="mt-4 p-3.5 border border-ochre/35 bg-asphalt">
+                <p class="font-mono text-[11px] leading-relaxed text-bone/90">
+                  <span class="text-ochre uppercase tracking-[0.12em]">ПРИМЕЧАНИЕ:</span> Точную стоимость подтвердит мастер после осмотра колёс, датчиков TPMS и состояния дисков.
+                </p>
+              </div>
+            </div>
+
+            <!-- Ticket Dispatch Actions -->
+            <div class="mt-6 pt-5 rule-t space-y-2.5">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5" id="ticketMessengerGroup">
+                <a
+                  id="ticketTgBtn"
+                  href="https://t.me/+79283592577"
+                  target="_blank"
+                  rel="noopener"
+                  data-channel="tg"
+                  class="btn-editorial-ochre px-4 py-3.5 text-center font-mono text-[11px] font-medium uppercase tracking-[0.14em]"
+                >
+                  Отправить в Telegram ↗
+                </a>
+                <a
+                  id="ticketWaBtn"
+                  href="https://wa.me/79283592577?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%0A%0A%D0%9F%D0%B8%D1%88%D1%83%20%D0%B8%D0%B7%20%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F%202%D0%93%D0%98%D0%A1.%0A%0A"
+                  target="_blank"
+                  rel="noopener"
+                  data-channel="wa"
+                  class="btn-editorial-primary px-4 py-3.5 text-center font-mono text-[11px] font-medium uppercase tracking-[0.14em]"
+                >
+                  Отправить в WhatsApp ↗
+                </a>
+                <a
+                  id="ticketFallbackBtn"
+                  href="https://t.me/+79283592577"
+                  target="_blank"
+                  rel="noopener"
+                  data-channel="fallback"
+                  class="hidden sm:col-span-2 btn-editorial-ochre px-4 py-3.5 text-center font-mono text-[11px] font-medium uppercase tracking-[0.14em]"
+                >
+                  Отправить талон мастеру ↗
+                </a>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                <button
+                  id="copyTicketBtn"
+                  type="button"
+                  class="btn-editorial-ghost px-4 py-3 font-mono text-[11px] uppercase tracking-[0.14em] flex items-center justify-center gap-2"
+                >
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                    <rect x="9" y="9" width="13" height="13" rx="1" />
+                    <path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1" />
+                  </svg>
+                  <span id="copyTicketLabel">Скопировать талон</span>
+                </button>
+                <button
+                  id="transferToFormBtn"
+                  type="button"
+                  class="btn-editorial-ghost px-4 py-3 font-mono text-[11px] uppercase tracking-[0.14em] text-smoke hover:text-bone"
+                >
+                  Перенести в запись ↓
+                </button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Parsed 2GIS Prices Subsection -->
+        <div class="mt-10 sm:mt-12 reveal">
+          <div class="flex flex-wrap items-center justify-between gap-4 mb-4">
+            <div class="flex items-center gap-3 font-mono text-[11px] uppercase tracking-[0.16em] text-smoke">
+              <span class="w-5 h-[1px] bg-ochre inline-block"></span>
+              <span>ПРАЙС-ЛИСТ И БАЗОВЫЕ ПОЗИЦИИ</span>
+            </div>
+            <span class="font-mono text-[10px] uppercase tracking-[0.14em] text-smoke">СИНХРОНИЗАЦИЯ С 2ГИС · КРАСНОДАР</span>
+          </div>
+
+          <div id="parsedPricesHost">
+            
+          </div>
+
+          <!-- Graceful fallback shown only when 2GIS prices block is empty -->
+          <div id="pricesEmptyNotice" class="hidden rule-all bg-graphite p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+            <div>
+              <span class="block font-mono text-[11px] uppercase tracking-[0.14em] text-ochre mb-1">ИНДИВИДУАЛЬНЫЙ РАСЧЁТ ПО РАЗМЕРНОСТИ</span>
+              <p class="text-sm text-smoke">Актуальная стоимость комплекса R14–R22, правки дисков и хранения подтверждается мастером по телефону <span class="text-bone">+7‒928‒464‒03‒21</span> или по техническому талону выше.</p>
+            </div>
+            <a href="#booking" class="btn-editorial-ghost px-5 py-3 font-mono text-[11px] uppercase tracking-[0.14em] text-center whitespace-nowrap">
+              Уточнить стоимость →
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 4. ENGINEERING TOLERANCES & GENTLE MOUNTING -->
+    <section id="tolerances" class="py-16 sm:py-24 bg-asphaltDeep rule-b">
+      <div class="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-10">
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-end mb-12 reveal">
+          <div class="lg:col-span-7">
+            <div class="font-mono text-[11px] uppercase tracking-[0.18em] text-ochre mb-3">02 / ENGINEERING TOLERANCES</div>
+            <h2 class="font-display font-semibold text-3xl sm:text-4xl lg:text-5xl tracking-[-0.03em] leading-[1.06] text-bone">
+              Инженерные допуски и бережный монтаж
+            </h2>
+          </div>
+          <div class="lg:col-span-5">
+            <p class="text-sm sm:text-base text-smoke leading-relaxed">
+              Высокоскоростная устойчивость и сохранность дисков определяются мелочами: полимерной изоляцией оснастки, чистотой привалочной плоскости и калибровкой инструмента.
+            </p>
+          </div>
+        </div>
+
+        <!-- 4 Strict Numerical Standards Grid -->
+        <div class="swiss-grid grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 reveal">
+
+          <article class="bg-asphalt p-6 sm:p-7 flex flex-col justify-between min-h-[300px]">
+            <div>
+              <div class="flex items-center justify-between font-mono text-[11px] uppercase tracking-[0.14em] text-smoke mb-8">
+                <span>STD // 01</span>
+                <span class="text-ochre">RIM PROTECT</span>
+              </div>
+              <div class="font-display font-semibold text-4xl sm:text-5xl tracking-[-0.03em] text-bone tabular-nums">
+                0.0 <span class="text-xl text-smoke font-normal">мм</span>
+              </div>
+              <p class="font-mono text-[10px] uppercase tracking-[0.14em] text-smoke mt-1 mb-6">КОНТАКТ МЕТАЛЛА С ЛАКОМ</p>
+              <h3 class="font-display font-medium text-lg text-bone leading-snug">
+                Защитные накладки на литые и кованые диски
+              </h3>
+              <p class="mt-3 text-sm text-smoke leading-relaxed">
+                Полимерные протекторы на монтажной головке, кулачках и ударных головках исключают микросколы краски, царапины на алмазной проточке и повреждение лака.
+              </p>
+            </div>
+            <div class="mt-7 pt-4 rule-t font-mono text-[10px] uppercase tracking-[0.14em] text-smoke">
+              POLYMER GUARD · NON-MARRING
+            </div>
+          </article>
+
+          <article class="bg-asphalt p-6 sm:p-7 flex flex-col justify-between min-h-[300px]">
+            <div>
+              <div class="flex items-center justify-between font-mono text-[11px] uppercase tracking-[0.14em] text-smoke mb-8">
+                <span>STD // 02</span>
+                <span class="text-ochre">TORQUE SPEC</span>
+              </div>
+              <div class="font-display font-semibold text-4xl sm:text-5xl tracking-[-0.03em] text-bone tabular-nums">
+                ±3<span class="text-xl text-smoke font-normal">%</span>
+              </div>
+              <p class="font-mono text-[10px] uppercase tracking-[0.14em] text-smoke mt-1 mb-6">ТОЧНОСТЬ УСИЛИЯ ЗАТЯЖКИ</p>
+              <h3 class="font-display font-medium text-lg text-bone leading-snug">
+                Протяжка динамометрическим ключом
+              </h3>
+              <p class="mt-3 text-sm text-smoke leading-relaxed">
+                Финальная протяжка крепежа выполняется только вручную по спецификации производителя (110–150 Н·м). Исключаем перетяжку, деформацию тормозных дисков и срыв шпилек.
+              </p>
+            </div>
+            <div class="mt-7 pt-4 rule-t font-mono text-[10px] uppercase tracking-[0.14em] text-smoke">
+              CALIBRATED WRENCH · ISO 6789
+            </div>
+          </article>
+
+          <article class="bg-asphalt p-6 sm:p-7 flex flex-col justify-between min-h-[300px]">
+            <div>
+              <div class="flex items-center justify-between font-mono text-[11px] uppercase tracking-[0.14em] text-smoke mb-8">
+                <span>STD // 03</span>
+                <span class="text-ochre">HUB INTERFACE</span>
+              </div>
+              <div class="font-display font-semibold text-4xl sm:text-5xl tracking-[-0.03em] text-bone tabular-nums">
+                0.02 <span class="text-xl text-smoke font-normal">мм</span>
+              </div>
+              <p class="font-mono text-[10px] uppercase tracking-[0.14em] text-smoke mt-1 mb-6">ЧИСТОТА ПОСАДКИ СТУПИЦЫ</p>
+              <h3 class="font-display font-medium text-lg text-bone leading-snug">
+                Чистка и защита привалочной плоскости
+              </h3>
+              <p class="mt-3 text-sm text-smoke leading-relaxed">
+                Очищаем ступицу и посадочный бурт диска от окислов и коррозии перед установкой, наносим тонкий антикоррозионный барьер — диск садится ровно без осевого биения.
+              </p>
+            </div>
+            <div class="mt-7 pt-4 rule-t font-mono text-[10px] uppercase tracking-[0.14em] text-smoke">
+              HUB BRUSHING · ANTI-SEIZE
+            </div>
+          </article>
+
+          <article class="bg-asphalt p-6 sm:p-7 flex flex-col justify-between min-h-[300px]">
+            <div>
+              <div class="flex items-center justify-between font-mono text-[11px] uppercase tracking-[0.14em] text-smoke mb-8">
+                <span>STD // 04</span>
+                <span class="text-ochre">CALIBRATION</span>
+              </div>
+              <div class="font-display font-semibold text-4xl sm:text-5xl tracking-[-0.03em] text-bone tabular-nums">
+                ±1.0 <span class="text-xl text-smoke font-normal">г</span>
+              </div>
+              <p class="font-mono text-[10px] uppercase tracking-[0.14em] text-smoke mt-1 mb-6">ДОПУСК ОСТАТОЧНОГО ДИСБАЛАНСА</p>
+              <h3 class="font-display font-medium text-lg text-bone leading-snug">
+                Калибровка балансировочного стенда
+              </h3>
+              <p class="mt-3 text-sm text-smoke leading-relaxed">
+                Регулярная поверка вала, точный подбор центрирующих конусов и скрытое размещение самоклеящихся грузов за спицами для ровного хода на трассовых скоростях.
+              </p>
+            </div>
+            <div class="mt-7 pt-4 rule-t font-mono text-[10px] uppercase tracking-[0.14em] text-smoke">
+              LASER INDEX · HIDDEN WEIGHTS
+            </div>
+          </article>
+
+        </div>
+
+        <!-- Editorial Technical Visual Strip -->
+        <div class="mt-8 rule-all bg-graphite grid grid-cols-1 lg:grid-cols-12 overflow-hidden reveal">
+          <div class="lg:col-span-7 h-56 sm:h-72 lg:h-80 overflow-hidden bg-asphalt relative">
+            <img
+              src="https://images.unsplash.com/photo-1617814076367-b759c7d7e738?auto=format&fit=crop&w=1400&q=85"
+              onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1611859266238-4b98091d9d9b?auto=format&fit=crop&w=1400&q=85';"
+              alt="Прецизионная работа с колёсами и тормозным узлом"
+              loading="lazy"
+              class="w-full h-full object-cover object-center opacity-85"
+            />
+            <div class="absolute bottom-3 left-3 bg-asphalt/90 rule-all px-3 py-1 font-mono text-[10px] uppercase tracking-[0.14em] text-bone">
+              INSPECTION PROTOCOL // 4-POINT CHECK
+            </div>
+          </div>
+          <div class="lg:col-span-5 p-6 sm:p-8 flex flex-col justify-between border-t lg:border-t-0 lg:border-l border-hairline">
+            <div>
+              <span class="font-mono text-[10px] uppercase tracking-[0.18em] text-ochre">КОНТРОЛЬНЫЙ ЛИСТ ПРИ КАЖДОМ ВИЗИТЕ</span>
+              <h3 class="mt-2.5 font-display font-medium text-xl sm:text-2xl tracking-[-0.02em] text-bone">
+                Четыре обязательные проверки помимо самой переобувки
+              </h3>
+              <ul class="mt-5 space-y-2.5 text-sm text-smoke">
+                <li class="flex items-start gap-3">
+                  <span class="font-mono text-[11px] text-ochre mt-0.5">01</span>
+                  <span>Визуальный осмотр боковин на грыжи, расслоение и микротрещины.</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span class="font-mono text-[11px] text-ochre mt-0.5">02</span>
+                  <span>Замер равномерности износа протектора — ранняя диагностика сход-развала.</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span class="font-mono text-[11px] text-ochre mt-0.5">03</span>
+                  <span>Проверка золотников, вентилей и герметичности посадки борта.</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span class="font-mono text-[11px] text-ochre mt-0.5">04</span>
+                  <span>Выставление давления по табличке производителя на стойке автомобиля.</span>
+                </li>
+              </ul>
+            </div>
+            <div class="mt-6 pt-4 rule-t flex items-center justify-between font-mono text-[11px] uppercase tracking-[0.12em]">
+              <span class="text-smoke">ВХОДИТ В РЕГЛАМЕНТ</span>
+              <span class="text-bone">СК-Моторс</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 5. INTERACTIVE SEASONAL HANDBOOK -->
+    <section id="seasonal-guide" class="py-16 sm:py-24 rule-b">
+      <div class="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-10">
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-end mb-10 reveal">
+          <div class="lg:col-span-7">
+            <div class="font-mono text-[11px] uppercase tracking-[0.18em] text-ochre mb-3">03 / SEASONAL MANUAL</div>
+            <h2 class="font-display font-semibold text-3xl sm:text-4xl lg:text-5xl tracking-[-0.03em] leading-[1.06] text-bone">
+              Сезонный справочник эксплуатации
+            </h2>
+          </div>
+          <div class="lg:col-span-5">
+            <p class="text-sm sm:text-base text-smoke leading-relaxed">
+              Практические допуски по глубине протектора, температурному порогу +7 °C и правилам хранения комплекта без маркетинговой воды.
+            </p>
+          </div>
+        </div>
+
+        <!-- Tabs Bar -->
+        <div class="swiss-grid grid grid-cols-3 reveal" role="tablist" aria-label="Выбор сезона эксплуатации">
+          <button
+            type="button"
+            role="tab"
+            id="tab-winter"
+            aria-selected="true"
+            aria-controls="seasonPanel"
+            data-season="winter"
+            class="season-tab py-4 px-3 sm:px-6 text-left flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1"
+          >
+            <span class="font-display font-semibold text-sm sm:text-lg tracking-[-0.01em]">Зима</span>
+            <span class="font-mono text-[10px] uppercase tracking-[0.14em] opacity-75">≤ +7 °C // M+S / 3PMSF</span>
+          </button>
+
+          <button
+            type="button"
+            role="tab"
+            id="tab-summer"
+            aria-selected="false"
+            aria-controls="seasonPanel"
+            data-season="summer"
+            class="season-tab py-4 px-3 sm:px-6 text-left flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1"
+          >
+            <span class="font-display font-semibold text-sm sm:text-lg tracking-[-0.01em]">Лето</span>
+            <span class="font-mono text-[10px] uppercase tracking-[0.14em] opacity-75">≥ +7 °C // DRY &amp; WET</span>
+          </button>
+
+          <button
+            type="button"
+            role="tab"
+            id="tab-allseason"
+            aria-selected="false"
+            aria-controls="seasonPanel"
+            data-season="allseason"
+            class="season-tab py-4 px-3 sm:px-6 text-left flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1"
+          >
+            <span class="font-display font-semibold text-sm sm:text-lg tracking-[-0.01em]">Всесезон</span>
+            <span class="font-mono text-[10px] uppercase tracking-[0.14em] opacity-75">-5…+20 °C // ALL-WEATHER</span>
+          </button>
+        </div>
+
+        <!-- Tab Content Panel -->
+        <div id="seasonPanel" role="tabpanel" aria-labelledby="tab-winter" class="border-x border-b border-hairline bg-graphite grid grid-cols-1 lg:grid-cols-12 reveal">
+
+          <!-- Left Technical Gauges (4 cols) -->
+          <div class="lg:col-span-4 border-b lg:border-b-0 lg:border-r border-hairline divide-y divide-hairline bg-[#161614]">
+            <div class="p-6">
+              <span class="block font-mono text-[10px] uppercase tracking-[0.16em] text-smoke">ТЕМПЕРАТУРНЫЙ ПОРОГ</span>
+              <div id="seasonTemp" class="mt-2 font-display font-semibold text-3xl sm:text-4xl tracking-[-0.03em] text-ochre tabular-nums">
+                +7 °C и ниже
+              </div>
+              <p id="seasonTempNote" class="mt-2 text-xs text-smoke leading-relaxed">
+                При устойчивой среднесуточной температуре ниже +7 °C летний компаунд теряет эластичность и резко увеличивает тормозной путь.
+              </p>
+            </div>
+
+            <div class="p-6">
+              <div class="flex items-baseline justify-between gap-2">
+                <span class="font-mono text-[10px] uppercase tracking-[0.16em] text-smoke">МИН. ГЛУБИНА ПРОТЕКТОРА</span>
+                <span id="seasonTreadTag" class="font-mono text-[10px] uppercase tracking-[0.12em] text-ochre">ТР ТС 018/2011</span>
+              </div>
+              <div id="seasonTread" class="mt-2 font-display font-semibold text-3xl sm:text-4xl tracking-[-0.03em] text-bone tabular-nums">
+                4.0 мм
+              </div>
+              <!-- Precision Depth Scale -->
+              <div class="mt-4">
+                <div class="h-1.5 bg-asphalt rule-all overflow-hidden">
+                  <div id="seasonTreadBar" class="h-full bg-ochre transition-all duration-300" style="width: 50%"></div>
+                </div>
+                <div class="mt-1.5 flex justify-between font-mono text-[10px] text-smoke tabular-nums">
+                  <span>0 мм</span>
+                  <span id="seasonTreadScaleMid">Критично: 4.0 мм</span>
+                  <span>Новая: ~8.5 мм</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="p-6">
+              <span class="block font-mono text-[10px] uppercase tracking-[0.16em] text-smoke">КОНТРОЛЬ ДАВЛЕНИЯ</span>
+              <div id="seasonPressure" class="mt-2 font-display font-medium text-lg text-bone">
+                Коррекция на каждые −10 °C
+              </div>
+              <p id="seasonPressureNote" class="mt-1.5 text-xs text-smoke leading-relaxed">
+                Падение температуры воздуха на 10 °C снижает давление в шине примерно на 0.1 бар. Проверяйте давление на холодных колёсах.
+              </p>
+            </div>
+          </div>
+
+          <!-- Right Engineering Guidelines (8 cols) -->
+          <div class="lg:col-span-8 p-6 sm:p-8 lg:p-10 flex flex-col justify-between">
+            <div>
+              <div class="flex flex-wrap items-center justify-between gap-3 pb-5 rule-b">
+                <h3 id="seasonTitle" class="font-display font-semibold text-2xl sm:text-3xl tracking-[-0.02em] text-bone">
+                  Зимний комплект: фрикционные и шипованные шины
+                </h3>
+                <span id="seasonCode" class="font-mono text-[11px] uppercase tracking-[0.14em] px-2.5 py-1 rule-all bg-asphalt text-ochre">
+                  MANUAL // WINTER
+                </span>
+              </div>
+
+              <div class="divide-y divide-hairline">
+                <div class="py-5 grid grid-cols-1 sm:grid-cols-12 gap-3">
+                  <div class="sm:col-span-4 font-mono text-[11px] uppercase tracking-[0.14em] text-ochre">
+                    01 / ПРАВИЛО ПЕРЕХОДА
+                  </div>
+                  <p id="seasonRule1" class="sm:col-span-8 text-sm sm:text-[15px] text-bone/90 leading-relaxed">
+                    Не ждите первого гололёда и пиковых очередей: переобувайтесь, когда ночная температура опускается до +2…+4 °C, а дневная стабильно держится около +7 °C. Новым шипованным шинам требуется обкатка 300–500 км без резких стартов.
+                  </p>
+                </div>
+
+                <div class="py-5 grid grid-cols-1 sm:grid-cols-12 gap-3">
+                  <div class="sm:col-span-4 font-mono text-[11px] uppercase tracking-[0.14em] text-ochre">
+                    02 / ИЗНОС И РОТАЦИЯ
+                  </div>
+                  <p id="seasonRule2" class="sm:col-span-8 text-sm sm:text-[15px] text-bone/90 leading-relaxed">
+                    При остатке протектора ниже 4.0 мм ламели перестают эффективно отводить снежную кашу. Раз в сезон меняйте колёса между передней и задней осью (с учётом направленности рисунка), чтобы выровнять ресурс комплекта.
+                  </p>
+                </div>
+
+                <div class="py-5 grid grid-cols-1 sm:grid-cols-12 gap-3">
+                  <div class="sm:col-span-4 font-mono text-[11px] uppercase tracking-[0.14em] text-ochre">
+                    03 / ПРАВИЛА ХРАНЕНИЯ
+                  </div>
+                  <p id="seasonRule3" class="sm:col-span-8 text-sm sm:text-[15px] text-bone/90 leading-relaxed">
+                    Шины на дисках хранятся горизонтально стопкой (до 4 шт.) или подвешенными за ступицу при давлении ~1.5 бар. Шины без дисков — строго вертикально на стеллаже с поворотом на 90° раз в 1–2 месяца, в сухом тёмном помещении при +10…+25 °C.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-6 pt-5 rule-t flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+              <span class="font-mono text-[11px] uppercase tracking-[0.12em] text-smoke">
+                МАРКИРУЕМ ОСИ (FL / FR / RL / RR) ПРИ КАЖДОЙ СЕЗОННОЙ СМЕНЕ
+              </span>
+              <a href="#spec-matrix" class="font-mono text-[11px] uppercase tracking-[0.14em] text-ochre hover:text-bone transition-colors whitespace-nowrap">
+                Подобрать комплекс в матрице ↑
+              </a>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 6. 2GIS PHOTO GALLERY & REPUTATION DOSSIER -->
+    <section id="reputation" class="py-16 sm:py-24 bg-asphaltDeep rule-b">
+      <div class="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-10">
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-end mb-10 sm:mb-12 reveal">
+          <div class="lg:col-span-7">
+            <div class="font-mono text-[11px] uppercase tracking-[0.18em] text-ochre mb-3">04 / FACILITY &amp; REPUTATION</div>
+            <h2 class="font-display font-semibold text-3xl sm:text-4xl lg:text-5xl tracking-[-0.03em] leading-[1.06] text-bone">
+              Репутация в 2ГИС и фотографии
+            </h2>
+          </div>
+          <div class="lg:col-span-5">
+            <p class="text-sm sm:text-base text-smoke leading-relaxed">
+              Открытая история оценок и реальные фотографии сервиса СК-Моторс, автосервис в г. Краснодар напрямую из карточки 2ГИС.
+            </p>
+          </div>
+        </div>
+
+        <!-- 2GIS Reputation Architectural Card -->
+        <div class="swiss-grid grid grid-cols-1 lg:grid-cols-12 mb-10 reveal">
+          <div class="lg:col-span-3 bg-graphite p-6 sm:p-8 flex flex-col justify-between">
+            <span class="font-mono text-[10px] uppercase tracking-[0.16em] text-smoke">РЕЙТИНГ 2ГИС</span>
+            <div class="my-4 flex items-baseline gap-2.5">
+              <span class="font-display font-semibold text-5xl sm:text-6xl tracking-[-0.04em] text-bone tabular-nums">4.8</span>
+              <span class="text-ochre text-3xl" aria-hidden="true">★</span>
+            </div>
+            <span class="font-mono text-[11px] uppercase tracking-[0.12em] text-smoke">ИЗ 5.0 ВОЗМОЖНЫХ</span>
+          </div>
+
+          <div class="lg:col-span-3 bg-graphite p-6 sm:p-8 flex flex-col justify-between">
+            <span class="font-mono text-[10px] uppercase tracking-[0.16em] text-smoke">БАЗА ОТЗЫВОВ</span>
+            <div class="my-4 font-display font-semibold text-5xl sm:text-6xl tracking-[-0.04em] text-bone tabular-nums">
+              232
+            </div>
+            <span class="font-mono text-[11px] uppercase tracking-[0.12em] text-smoke">ОЦЕНОК АВТОВЛАДЕЛЬЦЕВ</span>
+          </div>
+
+          <div class="lg:col-span-6 bg-asphalt p-6 sm:p-8 flex flex-col justify-between gap-6">
+            <div>
+              <div class="flex items-center gap-2 font-mono text-[10px] uppercase tracking-[0.16em] text-ochre mb-2">
+                <span>VERIFIED PROFILE // 2GIS</span>
+              </div>
+              <h3 class="font-display font-semibold text-xl sm:text-2xl text-bone">СК-Моторс, автосервис</h3>
+              <p class="mt-2 text-sm text-smoke">Краснодар, улица Гагарина, 176 · Ежедневно 09:00 — 20:00</p>
+              <p class="mt-1 font-mono text-[11px] uppercase tracking-[0.12em] text-smoke/80">ШИНОМОНТАЖ · ЛЕГКОВОЙ АВТОСЕРВИС · РЕМОНТ ХОДОВОЙ ЧАСТИ АВТОМОБИЛЯ</p>
+            </div>
+            <div class="flex flex-wrap items-center gap-3">
+              <a
+                href="https://2gis.ru/krasnodar/firm/70000001036766240"
+                target="_blank"
+                rel="noopener"
+                class="btn-editorial-primary px-6 py-3.5 font-mono text-[11px] font-medium uppercase tracking-[0.14em]"
+              >
+                Читать отзывы на 2ГИС ↗
+              </a>
+              <a
+                href="tel:+7‒928‒464‒03‒21"
+                data-phone-link
+                class="btn-editorial-ghost px-5 py-3.5 font-mono text-[11px] uppercase tracking-[0.14em]"
+              >
+                +7‒928‒464‒03‒21
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Real 2GIS Photo Gallery -->
+        <div id="gallery2gisHost" class="reveal">
+          <div class="mt-12"><div class="font-mono text-xs uppercase tracking-[0.16em] opacity-65 mb-4">Фотографии из 2ГИС</div><div class="grid grid-cols-2 md:grid-cols-3 gap-4"><div class="h-52 overflow-hidden border border-white/15"><img src="https://i7.photo.2gis.com/main/branch/23/70000001036766240/common" alt="СК-Моторс, автосервис" loading="lazy" onerror="this.parentElement.style.display='none'" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" /></div></div></div>
+        </div>
+
+        <!-- Fallback Editorial Strip (only visible if 2GIS has 0 photos) -->
+        <div id="galleryFallbackStrip" class="hidden reveal">
+          <div class="font-mono text-[11px] uppercase tracking-[0.16em] text-smoke mb-4">
+            СТАНДАРТ РАБОТЫ С КОЛЁСАМИ И ДИСКАМИ
+          </div>
+          <div class="swiss-grid grid grid-cols-1 sm:grid-cols-3">
+            <figure class="bg-asphalt overflow-hidden">
+              <div class="h-56 sm:h-64 overflow-hidden">
+                <img
+                  src="https://images.unsplash.com/photo-1611859266238-4b98091d9d9b?auto=format&fit=crop&w=1000&q=80"
+                  onerror="this.onerror=null;this.style.opacity='0.2';"
+                  alt="Бережный монтаж литых и кованых дисков"
+                  loading="lazy"
+                  class="w-full h-full object-cover opacity-85 hover:scale-105 transition-transform duration-500"
+                />
+              </div>
+              <figcaption class="px-4 py-3 rule-t font-mono text-[10px] uppercase tracking-[0.14em] text-smoke">
+                01 // FORGED &amp; ALLOY CARE
+              </figcaption>
+            </figure>
+
+            <figure class="bg-asphalt overflow-hidden">
+              <div class="h-56 sm:h-64 overflow-hidden">
+                <img
+                  src="https://images.unsplash.com/photo-1603584173870-7f23fdae1b7a?auto=format&fit=crop&w=1000&q=80"
+                  onerror="this.onerror=null;this.style.opacity='0.2';"
+                  alt="Подготовка колёс и проверка геометрии"
+                  loading="lazy"
+                  class="w-full h-full object-cover opacity-85 hover:scale-105 transition-transform duration-500"
+                />
+              </div>
+              <figcaption class="px-4 py-3 rule-t font-mono text-[10px] uppercase tracking-[0.14em] text-smoke">
+                02 // PRECISION BALANCING
+              </figcaption>
+            </figure>
+
+            <figure class="bg-asphalt overflow-hidden">
+              <div class="h-56 sm:h-64 overflow-hidden">
+                <img
+                  src="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=1000&q=80"
+                  onerror="this.onerror=null;this.style.opacity='0.2';"
+                  alt="Сервисный пост шиномонтажа"
+                  loading="lazy"
+                  class="w-full h-full object-cover opacity-85 hover:scale-105 transition-transform duration-500"
+                />
+              </div>
+              <figcaption class="px-4 py-3 rule-t font-mono text-[10px] uppercase tracking-[0.14em] text-smoke">
+                03 // TORQUE VERIFICATION
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 7. QUICK BAY RESERVATION FORM + CONTACTS -->
+    <section id="booking" class="py-16 sm:py-24 rule-b">
+      <div class="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-10">
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
+
+          <!-- Left Column: Direct Dispatch & Location Ledger -->
+          <div class="lg:col-span-5 reveal">
+            <div class="font-mono text-[11px] uppercase tracking-[0.18em] text-ochre mb-3">05 / BAY RESERVATION</div>
+            <h2 class="font-display font-semibold text-3xl sm:text-4xl lg:text-5xl tracking-[-0.03em] leading-[1.06] text-bone">
+              Запись на пост без ожидания
+            </h2>
+            <p class="mt-5 text-sm sm:text-base text-smoke leading-relaxed">
+              Оставьте параметры автомобиля и удобное время. Мастер подготовит оснастку под ваш диаметр, подтвердит свободное окно и озвучит точную стоимость до начала работ.
+            </p>
+
+            <!-- Contact Dossier -->
+            <div class="mt-8 rule-all bg-graphite divide-y divide-hairline">
+              <div class="p-5">
+                <span class="block font-mono text-[10px] uppercase tracking-[0.16em] text-smoke mb-1.5">АДРЕС ПОСТА</span>
+                <div class="text-base text-bone font-medium">Краснодар, улица Гагарина, 176</div>
+              </div>
+              <div class="p-5">
+                <span class="block font-mono text-[10px] uppercase tracking-[0.16em] text-smoke mb-1.5">ГРАФИК РАБОТЫ</span>
+                <div class="text-base text-bone">Ежедневно 09:00 — 20:00</div>
+              </div>
+              <div class="p-5">
+                <span class="block font-mono text-[10px] uppercase tracking-[0.16em] text-smoke mb-1.5">ПРЯМАЯ СВЯЗЬ</span>
+                <div class="font-mono text-sm sm:text-base text-bone space-y-1">
+                  <div><a href="tel:+79284640321" class="hover:underline">+7‒928‒464‒03‒21</a></div><div><a href="tel:+79283592577" class="hover:underline">+7‒928‒359‒25‒77</a></div>
+                </div>
+              </div>
+              <div class="p-5 flex flex-wrap gap-2.5">
+                <a href="https://t.me/+79283592577" target="_blank" rel="noopener" data-channel="tg" class="btn-editorial-ghost px-4 py-2.5 font-mono text-[11px] uppercase tracking-[0.14em]">
+                  Telegram ↗
+                </a>
+                <a href="https://wa.me/79283592577?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%0A%0A%D0%9F%D0%B8%D1%88%D1%83%20%D0%B8%D0%B7%20%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F%202%D0%93%D0%98%D0%A1.%0A%0A" target="_blank" rel="noopener" data-channel="wa" class="btn-editorial-ghost px-4 py-2.5 font-mono text-[11px] uppercase tracking-[0.14em]">
+                  WhatsApp ↗
+                </a>
+                <a href="https://2gis.ru/krasnodar/firm/70000001036766240" target="_blank" rel="noopener" class="btn-editorial-ghost px-4 py-2.5 font-mono text-[11px] uppercase tracking-[0.14em]">
+                  Маршрут в 2ГИС ↗
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Booking Form -->
+          <div class="lg:col-span-7 rule-all bg-graphite p-6 sm:p-8 lg:p-10 reveal">
+            <div class="flex flex-wrap items-center justify-between gap-3 pb-5 rule-b mb-6">
+              <div>
+                <span class="font-mono text-[10px] uppercase tracking-[0.16em] text-ochre">QUICK DISPATCH FORM</span>
+                <h3 class="mt-1 font-display font-medium text-xl sm:text-2xl text-bone">Заявка на шиномонтаж</h3>
+              </div>
+              <span id="formSyncedBadge" class="font-mono text-[10px] uppercase tracking-[0.14em] px-2.5 py-1 rule-all bg-asphalt text-smoke">
+                R17 · ЛЕГКОВОЙ
+              </span>
+            </div>
+
+            <form id="bookingForm" class="space-y-5" novalidate>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="bfName" class="block font-mono text-[11px] uppercase tracking-[0.14em] text-smoke mb-2">Ваше имя *</label>
+                  <input id="bfName" name="name" type="text" required placeholder="Александр" class="field-input" autocomplete="name" />
+                </div>
+                <div>
+                  <label for="bfPhone" class="block font-mono text-[11px] uppercase tracking-[0.14em] text-smoke mb-2">Телефон для связи *</label>
+                  <input id="bfPhone" name="phone" type="tel" required placeholder="+7 (999) 000-00-00" class="field-input font-mono" autocomplete="tel" />
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="bfCar" class="block font-mono text-[11px] uppercase tracking-[0.14em] text-smoke mb-2">Марка и модель авто</label>
+                  <input id="bfCar" name="car" type="text" placeholder="Например: BMW 3 / Geely Monjaro" class="field-input" />
+                </div>
+                <div>
+                  <label for="bfSpec" class="block font-mono text-[11px] uppercase tracking-[0.14em] text-smoke mb-2">Диаметр и профиль</label>
+                  <input id="bfSpec" name="spec" type="text" value="R17 · Легковой" class="field-input font-mono text-sm" />
+                </div>
+              </div>
+
+              <div>
+                <span class="block font-mono text-[11px] uppercase tracking-[0.14em] text-smoke mb-2">Удобное окно визита</span>
+                <div id="slotSelector" class="grid grid-cols-2 sm:grid-cols-4 gap-2" role="group" aria-label="Удобное окно визита">
+                  <button type="button" class="slot-btn py-2.5 px-3 font-mono text-[11px] uppercase tracking-[0.1em]" data-slot="Сегодня ближайший пост" aria-pressed="true">Сегодня</button>
+                  <button type="button" class="slot-btn py-2.5 px-3 font-mono text-[11px] uppercase tracking-[0.1em]" data-slot="Завтра 09:00–13:00" aria-pressed="false">Завтра утро</button>
+                  <button type="button" class="slot-btn py-2.5 px-3 font-mono text-[11px] uppercase tracking-[0.1em]" data-slot="Завтра 14:00–20:00" aria-pressed="false">Завтра вечер</button>
+                  <button type="button" class="slot-btn py-2.5 px-3 font-mono text-[11px] uppercase tracking-[0.1em]" data-slot="В выходные дни" aria-pressed="false">Выходные</button>
+                </div>
+              </div>
+
+              <div>
+                <label for="bfWorks" class="block font-mono text-[11px] uppercase tracking-[0.14em] text-smoke mb-2">Необходимые работы / комментарий</label>
+                <textarea id="bfWorks" name="works" rows="3" placeholder="Сезонный комплекс (4 колеса), балансировка, проверка датчиков TPMS..." class="field-input resize-none">Сезонный комплекс (4 колеса), Компьютерная балансировка</textarea>
+              </div>
+
+              <div id="bookingError" class="hidden p-3 border border-ochre bg-asphalt font-mono text-xs text-ochre" role="alert">
+                Укажите имя и корректный номер телефона, чтобы мастер смог подтвердить время записи.
+              </div>
+
+              <div class="pt-2 flex flex-col sm:flex-row sm:items-center gap-3">
+                <button type="submit" class="btn-editorial-ochre px-7 py-4 font-mono text-xs font-medium uppercase tracking-[0.16em] flex-1 sm:flex-none">
+                  Сформировать заявку на пост
+                </button>
+                <span class="text-xs text-smoke">
+                  Без предоплаты. Точную смету мастер подтвердит до начала работ.
+                </span>
+              </div>
+            </form>
+
+            <!-- Confirmation Dossier (shown on submit) -->
+            <div id="bookingSuccess" class="hidden mt-6 p-5 sm:p-6 border border-ochre/50 bg-asphalt">
+              <div class="flex items-start justify-between gap-4 pb-4 rule-b">
+                <div>
+                  <span class="font-mono text-[10px] uppercase tracking-[0.16em] text-ochre">DISPATCH READY // ЗАЯВКА СФОРМИРОВАНА</span>
+                  <h4 class="mt-1 font-display font-medium text-lg text-bone">Отправьте готовый бланк мастеру в один клик</h4>
+                </div>
+                <button id="bookingResetBtn" type="button" class="font-mono text-[10px] uppercase tracking-[0.14em] text-smoke hover:text-bone">
+                  Изменить
+                </button>
+              </div>
+
+              <pre id="bookingSummaryText" class="mt-4 p-4 bg-asphaltDeep rule-all font-mono text-xs text-bone/90 whitespace-pre-wrap leading-relaxed overflow-x-auto"></pre>
+
+              <div class="mt-4 flex flex-wrap gap-2.5">
+                <a id="confirmTgBtn" href="https://t.me/+79283592577" target="_blank" rel="noopener" data-channel="tg" class="btn-editorial-ochre px-5 py-3 font-mono text-[11px] font-medium uppercase tracking-[0.14em]">
+                  Отправить в Telegram ↗
+                </a>
+                <a id="confirmWaBtn" href="https://wa.me/79283592577?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%0A%0A%D0%9F%D0%B8%D1%88%D1%83%20%D0%B8%D0%B7%20%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F%202%D0%93%D0%98%D0%A1.%0A%0A" target="_blank" rel="noopener" data-channel="wa" class="btn-editorial-primary px-5 py-3 font-mono text-[11px] font-medium uppercase tracking-[0.14em]">
+                  Отправить в WhatsApp ↗
+                </a>
+                <a id="confirmFallbackBtn" href="https://t.me/+79283592577" target="_blank" rel="noopener" data-channel="fallback" class="hidden btn-editorial-ochre px-5 py-3 font-mono text-[11px] font-medium uppercase tracking-[0.14em]">
+                  Открыть мессенджер ↗
+                </a>
+                <button id="confirmCopyBtn" type="button" class="btn-editorial-ghost px-5 py-3 font-mono text-[11px] uppercase tracking-[0.14em]">
+                  Скопировать текст
+                </button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ ACCORDION -->
+    <section id="faq" class="py-16 sm:py-24 bg-asphaltDeep rule-b">
+      <div class="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-10">
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12">
+          <div class="lg:col-span-4 reveal">
+            <div class="font-mono text-[11px] uppercase tracking-[0.18em] text-ochre mb-3">06 / TECHNICAL FAQ</div>
+            <h2 class="font-display font-semibold text-3xl sm:text-4xl tracking-[-0.03em] leading-[1.08] text-bone">
+              Частые вопросы по регламенту
+            </h2>
+            <p class="mt-4 text-sm text-smoke leading-relaxed">
+              Короткие инженерные ответы на вопросы о бережном монтаже, сроках на посту, датчиках давления и расчёте стоимости.
+            </p>
+          </div>
+
+          <div class="lg:col-span-8 rule-t reveal" id="faqList">
+            <div class="faq-item rule-b" data-open="true">
+              <button type="button" class="faq-trigger w-full py-5 sm:py-6 flex items-center justify-between gap-4 text-left" aria-expanded="true">
+                <span class="flex items-baseline gap-4 min-w-0">
+                  <span class="font-mono text-xs text-ochre shrink-0">01</span>
+                  <span class="font-display font-medium text-base sm:text-lg text-bone">Сколько времени занимает сезонная переобувка 4 колёс?</span>
+                </span>
+                <span class="faq-cross w-7 h-7 rule-all flex items-center justify-center text-bone shrink-0" aria-hidden="true">
+                  <svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="6" y1="1" x2="6" y2="11" /><line x1="1" y1="6" x2="11" y2="6" /></svg>
+                </span>
+              </button>
+              <div class="faq-content">
+                <div class="faq-inner">
+                  <p class="pb-6 pl-8 sm:pl-9 pr-4 text-sm sm:text-[15px] text-smoke leading-relaxed">
+                    В среднем от 30 до 45 минут для стандартных колёс R14–R18 с полной балансировкой, чисткой ступицы и протяжкой динамометрическим ключом. Для низкого профиля, RunFlat и больших диаметров R20–R22 закладываем 45–60 минут, чтобы работать без спешки и риска для диска.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item rule-b" data-open="false">
+              <button type="button" class="faq-trigger w-full py-5 sm:py-6 flex items-center justify-between gap-4 text-left" aria-expanded="false">
+                <span class="flex items-baseline gap-4 min-w-0">
+                  <span class="font-mono text-xs text-ochre shrink-0">02</span>
+                  <span class="font-display font-medium text-base sm:text-lg text-bone">Безопасно ли менять у вас кованые диски, полировку и RunFlat?</span>
+                </span>
+                <span class="faq-cross w-7 h-7 rule-all flex items-center justify-center text-bone shrink-0" aria-hidden="true">
+                  <svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="6" y1="1" x2="6" y2="11" /><line x1="1" y1="6" x2="11" y2="6" /></svg>
+                </span>
+              </button>
+              <div class="faq-content">
+                <div class="faq-inner">
+                  <p class="pb-6 pl-8 sm:pl-9 pr-4 text-sm sm:text-[15px] text-smoke leading-relaxed">
+                    Да. Мы используем защитные полимерные накладки на монтажной лапе, мягкие протекторы на зажимах и специальные головки с пластиковым кожухом для болтов. При работе с RunFlat предупредите мастера заранее — укажите это в конфигураторе.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item rule-b" data-open="false">
+              <button type="button" class="faq-trigger w-full py-5 sm:py-6 flex items-center justify-between gap-4 text-left" aria-expanded="false">
+                <span class="flex items-baseline gap-4 min-w-0">
+                  <span class="font-mono text-xs text-ochre shrink-0">03</span>
+                  <span class="font-display font-medium text-base sm:text-lg text-bone">Зачем затягивать болты именно динамометрическим ключом?</span>
+                </span>
+                <span class="faq-cross w-7 h-7 rule-all flex items-center justify-center text-bone shrink-0" aria-hidden="true">
+                  <svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="6" y1="1" x2="6" y2="11" /><line x1="1" y1="6" x2="11" y2="6" /></svg>
+                </span>
+              </button>
+              <div class="faq-content">
+                <div class="faq-inner">
+                  <p class="pb-6 pl-8 sm:pl-9 pr-4 text-sm sm:text-[15px] text-smoke leading-relaxed">
+                    Пневмогайковёрт легко выдаёт избыточный момент: вытягивает шпильки, повреждает конус литого диска и неравномерно прижимает тормозной диск, вызывая биение при торможении. Ручная дотяжка динамометрическим ключом гарантирует точный паспортный момент и лёгкий демонтаж в дороге.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item rule-b" data-open="false">
+              <button type="button" class="faq-trigger w-full py-5 sm:py-6 flex items-center justify-between gap-4 text-left" aria-expanded="false">
+                <span class="flex items-baseline gap-4 min-w-0">
+                  <span class="font-mono text-xs text-ochre shrink-0">04</span>
+                  <span class="font-display font-medium text-base sm:text-lg text-bone">Что делать, если в колёсах стоят датчики давления TPMS?</span>
+                </span>
+                <span class="faq-cross w-7 h-7 rule-all flex items-center justify-center text-bone shrink-0" aria-hidden="true">
+                  <svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="6" y1="1" x2="6" y2="11" /><line x1="1" y1="6" x2="11" y2="6" /></svg>
+                </span>
+              </button>
+              <div class="faq-content">
+                <div class="faq-inner">
+                  <p class="pb-6 pl-8 sm:pl-9 pr-4 text-sm sm:text-[15px] text-smoke leading-relaxed">
+                    Перед отжимом борта мастер фиксирует положение вентиля, чтобы исключить механический контакт с корпусом датчика. При необходимости проверяем герметичность резинового уплотнителя и целостность золотника.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item rule-b" data-open="false">
+              <button type="button" class="faq-trigger w-full py-5 sm:py-6 flex items-center justify-between gap-4 text-left" aria-expanded="false">
+                <span class="flex items-baseline gap-4 min-w-0">
+                  <span class="font-mono text-xs text-ochre shrink-0">05</span>
+                  <span class="font-display font-medium text-base sm:text-lg text-bone">Почему в конфигураторе указано время, а стоимость подтверждает мастер?</span>
+                </span>
+                <span class="faq-cross w-7 h-7 rule-all flex items-center justify-center text-bone shrink-0" aria-hidden="true">
+                  <svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="6" y1="1" x2="6" y2="11" /><line x1="1" y1="6" x2="11" y2="6" /></svg>
+                </span>
+              </button>
+              <div class="faq-content">
+                <div class="faq-inner">
+                  <p class="pb-6 pl-8 sm:pl-9 pr-4 text-sm sm:text-[15px] text-smoke leading-relaxed">
+                    Мы не заманиваем заниженными «витринными» цифрами с доплатами на месте. Итоговая сумма зависит от диаметра, наличия RunFlat, массы грузов и состояния дисков — мастер фиксирует точную стоимость до подъёма автомобиля.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item rule-b" data-open="false">
+              <button type="button" class="faq-trigger w-full py-5 sm:py-6 flex items-center justify-between gap-4 text-left" aria-expanded="false">
+                <span class="flex items-baseline gap-4 min-w-0">
+                  <span class="font-mono text-xs text-ochre shrink-0">06</span>
+                  <span class="font-display font-medium text-base sm:text-lg text-bone">Нужна ли предварительная запись или можно заехать по факту?</span>
+                </span>
+                <span class="faq-cross w-7 h-7 rule-all flex items-center justify-center text-bone shrink-0" aria-hidden="true">
+                  <svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="6" y1="1" x2="6" y2="11" /><line x1="1" y1="6" x2="11" y2="6" /></svg>
+                </span>
+              </button>
+              <div class="faq-content">
+                <div class="faq-inner">
+                  <p class="pb-6 pl-8 sm:pl-9 pr-4 text-sm sm:text-[15px] text-smoke leading-relaxed">
+                    При экстренном проколе стараемся принять вне очереди, а на сезонную переобувку рекомендуем бронировать пост заранее — особенно в период перехода через +7 °C. Забронированный пост ждёт вас точно ко времени визита.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 8. MANDATORY 2GIS LIVE DATA SECTION BEFORE FOOTER -->
+    <section id="dgis-live-data" class="py-16 border-t bg-[#0B0C0E] text-[#F4F5F7] border-white/15"><div class="max-w-7xl mx-auto px-5 sm:px-8"><div class="p-6 sm:p-8 border bg-white/5 border-white/15 mb-8"><div class="flex flex-col md:flex-row md:items-center md:justify-between gap-6"><div><div class="font-mono text-xs uppercase tracking-[0.18em] opacity-65 mb-2">Актуальные данные из 2ГИС · Краснодар</div><h2 class="text-2xl sm:text-3xl font-bold tracking-tight">СК-Моторс, автосервис</h2><p class="text-sm opacity-75 mt-2">улица Гагарина, 176 · Ежедневно 09:00 — 20:00 · Рейтинг <b>4.8 ★</b> (232 отзывов)</p></div><div class="flex flex-wrap gap-3"><a href="https://t.me/+79283592577" target="_blank" rel="noopener" class="px-5 py-3 border border-white/25 hover:border-white text-xs font-mono uppercase tracking-[0.14em] transition-colors">Написать в Telegram ↗</a><a href="https://wa.me/79283592577?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%0A%0A%D0%9F%D0%B8%D1%88%D1%83%20%D0%B8%D0%B7%20%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F%202%D0%93%D0%98%D0%A1.%0A%0A" target="_blank" rel="noopener" class="px-5 py-3 border border-white/25 hover:border-white text-xs font-mono uppercase tracking-[0.14em] transition-colors">Написать в WhatsApp ↗</a><a href="https://2gis.ru/krasnodar/firm/70000001036766240" target="_blank" rel="noopener" class="px-5 py-3 border border-white/25 hover:border-white text-xs font-mono uppercase tracking-[0.14em] transition-colors">Отзывы на 2ГИС ↗</a><a href="tel:+79284640321" class="px-5 py-3 border border-white/25 hover:border-white text-xs font-mono uppercase tracking-[0.14em] transition-colors">+7‒928‒464‒03‒21</a><a href="tel:+79283592577" class="px-5 py-3 border border-white/25 hover:border-white text-xs font-mono uppercase tracking-[0.14em] transition-colors">+7‒928‒359‒25‒77</a></div></div></div><div class="mt-12"><div class="font-mono text-xs uppercase tracking-[0.16em] opacity-65 mb-4">Фотографии из 2ГИС</div><div class="grid grid-cols-2 md:grid-cols-3 gap-4"><div class="h-52 overflow-hidden border border-white/15"><img src="https://i7.photo.2gis.com/main/branch/23/70000001036766240/common" alt="СК-Моторс, автосервис" loading="lazy" onerror="this.parentElement.style.display='none'" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" /></div></div></div></div></section>
+
+  </main>
+
+  <!-- 9. ARCHITECTURAL FOOTER -->
+  <footer class="bg-asphaltDeep rule-t">
+    <div class="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-10 py-14 sm:py-16">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-10">
+
+        <div class="lg:col-span-4">
+          <div class="flex items-center gap-3">
+            <span class="w-9 h-9 rule-all bg-graphite flex items-center justify-center shrink-0">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <circle cx="12" cy="12" r="9.25" stroke="#F1EFEA" stroke-width="1.5" />
+                <circle cx="12" cy="12" r="4.5" stroke="#C99A2E" stroke-width="1.5" />
+                <line x1="12" y1="2.5" x2="12" y2="7.5" stroke="#F1EFEA" stroke-width="1.25" />
+                <line x1="12" y1="16.5" x2="12" y2="21.5" stroke="#F1EFEA" stroke-width="1.25" />
+              </svg>
+            </span>
+            <div class="min-w-0">
+              <div class="font-display font-semibold text-base text-bone truncate">СК-Моторс, автосервис</div>
+              <div class="font-mono text-[10px] uppercase tracking-[0.14em] text-smoke truncate">ШИНОМОНТАЖ · ЛЕГКОВОЙ АВТОСЕРВИС · РЕМОНТ ХОДОВОЙ ЧАСТИ АВТОМОБИЛЯ</div>
+            </div>
+          </div>
+          <p class="mt-4 text-sm text-smoke leading-relaxed max-w-sm">
+            Инженерный шиномонтаж, компьютерная балансировка и бережный сервис колёс R14–R22 в г. Краснодар.
+          </p>
+          <div class="mt-5 font-mono text-[11px] uppercase tracking-[0.14em] text-ochre">
+            2ГИС: 4.8 ★ · 232 ОТЗЫВОВ
+          </div>
+        </div>
+
+        <div class="lg:col-span-3">
+          <div class="font-mono text-[10px] uppercase tracking-[0.18em] text-smoke mb-4">РАЗДЕЛЫ</div>
+          <ul class="space-y-2.5 text-sm text-smoke">
+            <li><a href="#spec-matrix" class="hover:text-bone transition-colors">Конфигуратор комплекта</a></li>
+            <li><a href="#tolerances" class="hover:text-bone transition-colors">Инженерные допуски</a></li>
+            <li><a href="#seasonal-guide" class="hover:text-bone transition-colors">Сезонный справочник</a></li>
+            <li><a href="#reputation" class="hover:text-bone transition-colors">Фото и отзывы 2ГИС</a></li>
+            <li><a href="#booking" class="hover:text-bone transition-colors">Запись на пост</a></li>
+            <li><a href="#faq" class="hover:text-bone transition-colors">Частые вопросы</a></li>
+          </ul>
+        </div>
+
+        <div class="lg:col-span-3">
+          <div class="font-mono text-[10px] uppercase tracking-[0.18em] text-smoke mb-4">ЛОКАЦИЯ И ГРАФИК</div>
+          <div class="space-y-2 text-sm text-bone">
+            <div>Краснодар</div>
+            <div class="text-smoke">улица Гагарина, 176</div>
+            <div class="pt-2 font-mono text-xs text-smoke">Ежедневно 09:00 — 20:00</div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-2">
+          <div class="font-mono text-[10px] uppercase tracking-[0.18em] text-smoke mb-4">СВЯЗЬ</div>
+          <div class="font-mono text-sm text-bone space-y-1.5">
+            <div><a href="tel:+79284640321" class="hover:underline">+7‒928‒464‒03‒21</a></div><div><a href="tel:+79283592577" class="hover:underline">+7‒928‒359‒25‒77</a></div>
+          </div>
+          <div class="mt-4 flex flex-col gap-2 font-mono text-[11px] uppercase tracking-[0.12em]">
+            <a href="https://t.me/+79283592577" target="_blank" rel="noopener" data-channel="tg" class="text-smoke hover:text-ochre transition-colors">Telegram ↗</a>
+            <a href="https://wa.me/79283592577?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%0A%0A%D0%9F%D0%B8%D1%88%D1%83%20%D0%B8%D0%B7%20%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F%202%D0%93%D0%98%D0%A1.%0A%0A" target="_blank" rel="noopener" data-channel="wa" class="text-smoke hover:text-ochre transition-colors">WhatsApp ↗</a>
+            <a href="https://2gis.ru/krasnodar/firm/70000001036766240" target="_blank" rel="noopener" class="text-smoke hover:text-ochre transition-colors">Профиль 2ГИС ↗</a>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="mt-12 pt-6 rule-t flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 font-mono text-[11px] uppercase tracking-[0.14em] text-smoke">
+        <div>© 2026 СК-Моторс, автосервис · КРАСНОДАР</div>
+        <div class="flex items-center gap-6">
+          <span class="hidden md:inline">PRECISION WHEEL SERVICE // R14—R22</span>
+          <a href="#top" class="text-bone hover:text-ochre transition-colors">Наверх ↑</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Subtle Floating Toast Notification -->
+  <div
+    id="editorialToast"
+    role="status"
+    aria-live="polite"
+    class="fixed bottom-5 right-5 z-50 hidden bg-bone text-asphalt px-4 py-3 font-mono text-xs uppercase tracking-[0.12em] border border-asphalt"
+  >
+    Скопировано в буфер обмена
+  </div>
+
+  <script>
+    (function () {
+      'use strict';
+
+      const ORG_NAME = "СК-Моторс, автосервис";
+      const bodyData = document.body.dataset;
+      const CITY = (bodyData.city || '').trim();
+      const ADDRESS = (bodyData.address || '').trim();
+      const PHONE_PRIMARY = (bodyData.phone || '').trim();
+      const TG_URL = (bodyData.tg || '').trim();
+      const WA_URL = (bodyData.wa || '').trim();
+      const MESSENGER_URL = (bodyData.messenger || '').trim();
+
+      const isValidHttpUrl = (url) => /^https?:\/\//i.test(url);
+      const hasTg = isValidHttpUrl(TG_URL);
+      const hasWa = isValidHttpUrl(WA_URL);
+      const hasMessengerFallback = isValidHttpUrl(MESSENGER_URL);
+
+      /* -------------------------------------------------------
+         1. Safe hydration: hero photo, empty channels, tel links, 2GIS hosts
+      ------------------------------------------------------- */
+      const heroImg = document.getElementById('heroPhotoImg');
+      if (heroImg) {
+        const fb1 = heroImg.getAttribute('data-fallback-1') || '';
+        const fb2 = heroImg.getAttribute('data-fallback-2') || '';
+        const currentSrc = (heroImg.getAttribute('src') || '').trim();
+        let fallbackStep = 0;
+
+        heroImg.addEventListener('error', function () {
+          fallbackStep += 1;
+          if (fallbackStep === 1 && fb1 && heroImg.src !== fb1) {
+            heroImg.src = fb1;
+          } else if (fallbackStep === 2 && fb2 && heroImg.src !== fb2) {
+            heroImg.src = fb2;
+          }
+        });
+
+        if (!currentSrc || !isValidHttpUrl(currentSrc)) {
+          heroImg.src = fb1;
+        }
+      }
+
+      // Hide empty Telegram / WhatsApp links; show fallback if both missing
+      document.querySelectorAll('[data-channel="tg"]').forEach((el) => {
+        if (!hasTg) {
+          el.classList.add('hidden');
+          el.setAttribute('aria-hidden', 'true');
+        }
+      });
+      document.querySelectorAll('[data-channel="wa"]').forEach((el) => {
+        if (!hasWa) {
+          el.classList.add('hidden');
+          el.setAttribute('aria-hidden', 'true');
+        }
+      });
+      document.querySelectorAll('[data-channel="fallback"]').forEach((el) => {
+        if (!hasTg && !hasWa) {
+          el.classList.remove('hidden');
+          if (!hasMessengerFallback) {
+            el.setAttribute('href', '#booking');
+            el.removeAttribute('target');
+          }
+        }
+      });
+
+      // If only one of TG or WA exists in a 2-col ticket group, let it span full width
+      const ticketGroup = document.getElementById('ticketMessengerGroup');
+      if (ticketGroup && ((hasTg && !hasWa) || (!hasTg && hasWa))) {
+        const activeBtn = ticketGroup.querySelector(hasTg ? '#ticketTgBtn' : '#ticketWaBtn');
+        if (activeBtn) activeBtn.classList.add('sm:col-span-2');
+      }
+
+      // Prevent broken tel: link if PHONE_PRIMARY has no digits (e.g. "Связь в мессенджере")
+      const digitsOnly = PHONE_PRIMARY.replace(/\D/g, '');
+      if (digitsOnly.length < 5) {
+        document.querySelectorAll('[data-phone-link]').forEach((el) => {
+          el.setAttribute('href', hasMessengerFallback ? MESSENGER_URL : '#booking');
+        });
+      }
+
+      // Check injected 2GIS blocks for empty state
+      const pricesHost = document.getElementById('parsedPricesHost');
+      const pricesEmptyNotice = document.getElementById('pricesEmptyNotice');
+      if (pricesHost && pricesEmptyNotice && pricesHost.innerHTML.trim() === '') {
+        pricesEmptyNotice.classList.remove('hidden');
+      }
+
+      const galleryHost = document.getElementById('gallery2gisHost');
+      const galleryFallback = document.getElementById('galleryFallbackStrip');
+      if (galleryHost && galleryFallback && galleryHost.innerHTML.trim() === '') {
+        galleryFallback.classList.remove('hidden');
+      }
+
+      /* -------------------------------------------------------
+         2. Toast helper & Clipboard copy
+      ------------------------------------------------------- */
+      const toastEl = document.getElementById('editorialToast');
+      let toastTimer = null;
+      function showToast(message) {
+        if (!toastEl) return;
+        toastEl.textContent = message;
+        toastEl.classList.remove('hidden');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => {
+          toastEl.classList.add('hidden');
+        }, 2600);
+      }
+
+      async function copyToClipboard(text) {
+        try {
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            await navigator.clipboard.writeText(text);
+            return true;
+          }
+        } catch (_) {
+          // Fallback below
+        }
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        let ok = false;
+        try {
+          ok = document.execCommand('copy');
+        } catch (_) {
+          ok = false;
+        }
+        document.body.removeChild(ta);
+        return ok;
+      }
+
+      function buildMessengerDispatchUrl(baseUrl, channel, text) {
+        if (!isValidHttpUrl(baseUrl)) return '#booking';
+        const encoded = encodeURIComponent(text);
+        if (channel === 'wa') {
+          const sep = baseUrl.includes('?') ? '&' : '?';
+          return baseUrl + sep + 'text=' + encoded;
+        }
+        if (channel === 'tg') {
+          // Telegram deep-link ?text= works on standard usernames (non-invite links)
+          if (!/t\.me\/(\+|joinchat)/i.test(baseUrl)) {
+            const sep = baseUrl.includes('?') ? '&' : '?';
+            return baseUrl + sep + 'text=' + encoded;
+          }
+        }
+        return baseUrl;
+      }
+
+      /* -------------------------------------------------------
+         3. Mobile Drawer & Scroll Progress Line
+      ------------------------------------------------------- */
+      const menuBtn = document.getElementById('mobileMenuBtn');
+      const mobileDrawer = document.getElementById('mobileDrawer');
+      const iconOpen = document.getElementById('menuIconOpen');
+      const iconClose = document.getElementById('menuIconClose');
+
+      function setDrawer(open) {
+        if (!menuBtn || !mobileDrawer) return;
+        menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        mobileDrawer.classList.toggle('hidden', !open);
+        if (iconOpen) iconOpen.classList.toggle('hidden', open);
+        if (iconClose) iconClose.classList.toggle('hidden', !open);
+      }
+
+      if (menuBtn) {
+        menuBtn.addEventListener('click', () => {
+          const isOpen = menuBtn.getAttribute('aria-expanded') === 'true';
+          setDrawer(!isOpen);
+        });
+      }
+      document.querySelectorAll('[data-drawer-link]').forEach((link) => {
+        link.addEventListener('click', () => setDrawer(false));
+      });
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') setDrawer(false);
+      });
+
+      const scrollBar = document.getElementById('scrollProgress');
+      if (scrollBar) {
+        window.addEventListener(
+          'scroll',
+          () => {
+            const scrollTop = window.scrollY || document.documentElement.scrollTop;
+            const docHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+            const pct = docHeight > 0 ? Math.min(100, Math.max(0, (scrollTop / docHeight) * 100)) : 0;
+            scrollBar.style.width = pct.toFixed(1) + '%';
+          },
+          { passive: true }
+        );
+      }
+
+      /* -------------------------------------------------------
+         4. Interactive TIRE SPEC MATRIX & Live Technical Ticket
+      ------------------------------------------------------- */
+      const state = {
+        radius: 'R17',
+        vehicleKey: 'passenger',
+        vehicleLabel: 'Легковой',
+        vehicleCode: 'STD',
+        torque: '110–125 Н·м',
+        extraMin: 0,
+        services: [
+          { id: 'seasonal', label: 'Сезонный комплекс (4 колеса)', mins: 30 },
+          { id: 'balancing', label: 'Компьютерная балансировка', mins: 10 },
+        ],
+      };
+
+      const radiusExtraMinutes = {
+        R14: 0,
+        R15: 0,
+        R16: 0,
+        R17: 2,
+        R18: 4,
+        R19: 6,
+        R20: 10,
+        R21: 12,
+        R22: 15,
+      };
+
+      const radiusButtons = document.querySelectorAll('#radiusMatrix [data-radius]');
+      const classButtons = document.querySelectorAll('#classMatrix [data-class]');
+      const serviceCheckboxes = document.querySelectorAll('#servicesMatrix input[type="checkbox"]');
+      const resetMatrixBtn = document.getElementById('resetMatrixBtn');
+
+      const elRadiusBadge = document.getElementById('matrixRadiusBadge');
+      const elTicketRef = document.getElementById('ticketRefCode');
+      const elTicketRadius = document.getElementById('ticketRadius');
+      const elTicketClass = document.getElementById('ticketClass');
+      const elTicketTorque = document.getElementById('ticketTorque');
+      const elTicketList = document.getElementById('ticketServicesList');
+      const elTicketDuration = document.getElementById('ticketDuration');
+      const elTicketTg = document.getElementById('ticketTgBtn');
+      const elTicketWa = document.getElementById('ticketWaBtn');
+      const elCopyTicket = document.getElementById('copyTicketBtn');
+      const elCopyTicketLabel = document.getElementById('copyTicketLabel');
+      const elTransferToForm = document.getElementById('transferToFormBtn');
+
+      const elFormSpec = document.getElementById('bfSpec');
+      const elFormWorks = document.getElementById('bfWorks');
+      const elFormBadge = document.getElementById('formSyncedBadge');
+
+      function computeDurationRange() {
+        if (state.services.length === 0) return 'По осмотру';
+        let base = 0;
+        const hasSeasonal = state.services.some((s) => s.id === 'seasonal');
+        state.services.forEach((s) => {
+          // Balancing is partially integrated into full seasonal cycle
+          if (s.id === 'balancing' && hasSeasonal) {
+            base += 5;
+          } else {
+            base += s.mins;
+          }
+        });
+        const rAdd = radiusExtraMinutes[state.radius] || 0;
+        const totalMin = Math.max(15, base + rAdd + state.extraMin);
+        const low = Math.round(totalMin / 5) * 5;
+        const high = low + 10;
+        return low + '–' + high + ' мин';
+      }
+
+      function buildTicketPlainText() {
+        const worksStr = state.services.length
+          ? state.services.map((s) => '— ' + s.label).join('\n')
+          : '— Требуется консультация мастера';
+        const duration = computeDurationRange();
+        return [
+          'ТЕХНИЧЕСКИЙ ТАЛОН ЗАПИСИ // ' + ORG_NAME,
+          'Код: TR-' + state.radius + '-' + state.vehicleCode,
+          'Город/пост: ' + CITY + (ADDRESS ? ', ' + ADDRESS : ''),
+          'Диаметр диска: ' + state.radius,
+          'Класс авто / шин: ' + state.vehicleLabel,
+          'Состав работ:',
+          worksStr,
+          'Ориентировочное время на посту: ' + duration,
+          'Примечание: прошу подтвердить точную стоимость и свободное окно.',
+        ].join('\n');
+      }
+
+      function renderTicket() {
+        const duration = computeDurationRange();
+        const refCode = 'TR-' + state.radius + '-' + state.vehicleCode;
+
+        if (elRadiusBadge) elRadiusBadge.textContent = 'ВЫБРАНО: ' + state.radius;
+        if (elTicketRef) elTicketRef.textContent = refCode;
+        if (elTicketRadius) elTicketRadius.textContent = state.radius;
+        if (elTicketClass) elTicketClass.textContent = state.vehicleLabel;
+        if (elTicketTorque) elTicketTorque.textContent = state.torque;
+        if (elTicketDuration) elTicketDuration.textContent = duration;
+
+        if (elTicketList) {
+          elTicketList.innerHTML = '';
+          if (state.services.length === 0) {
+            const li = document.createElement('li');
+            li.className = 'text-xs font-mono text-smoke';
+            li.textContent = 'Выберите хотя бы одну операцию в списке слева.';
+            elTicketList.appendChild(li);
+          } else {
+            state.services.forEach((s) => {
+              const li = document.createElement('li');
+              li.className = 'flex items-start gap-2';
+              const dash = document.createElement('span');
+              dash.className = 'text-ochre font-mono text-xs mt-0.5';
+              dash.textContent = '—';
+              const labelSpan = document.createElement('span');
+              labelSpan.textContent = s.label;
+              li.appendChild(dash);
+              li.appendChild(labelSpan);
+              elTicketList.appendChild(li);
+            });
+          }
+        }
+
+        const plain = buildTicketPlainText();
+        if (elTicketTg && hasTg) {
+          elTicketTg.setAttribute('href', buildMessengerDispatchUrl(TG_URL, 'tg', plain));
+        }
+        if (elTicketWa && hasWa) {
+          elTicketWa.setAttribute('href', buildMessengerDispatchUrl(WA_URL, 'wa', plain));
+        }
+
+        // Sync badge & form fields quietly if untouched
+        if (elFormBadge) {
+          elFormBadge.textContent = state.radius + ' · ' + state.vehicleLabel.toUpperCase();
+        }
+      }
+
+      function syncServicesFromDom() {
+        state.services = [];
+        serviceCheckboxes.forEach((cb) => {
+          const row = cb.closest('.service-row');
+          if (row) row.classList.toggle('is-checked', cb.checked);
+          if (cb.checked) {
+            state.services.push({
+              id: cb.getAttribute('data-service-id') || '',
+              label: cb.getAttribute('data-label') || '',
+              mins: Number(cb.getAttribute('data-mins') || 10),
+            });
+          }
+        });
+      }
+
+      radiusButtons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          state.radius = btn.getAttribute('data-radius') || 'R17';
+          radiusButtons.forEach((b) => b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'));
+          renderTicket();
+        });
+      });
+
+      classButtons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          state.vehicleKey = btn.getAttribute('data-class') || 'passenger';
+          state.vehicleLabel = btn.getAttribute('data-label') || 'Легковой';
+          state.vehicleCode = btn.getAttribute('data-code') || 'STD';
+          state.torque = btn.getAttribute('data-torque') || '110–125 Н·м';
+          state.extraMin = Number(btn.getAttribute('data-extra-min') || 0);
+          classButtons.forEach((b) => b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'));
+          renderTicket();
+        });
+      });
+
+      serviceCheckboxes.forEach((cb) => {
+        cb.addEventListener('change', () => {
+          syncServicesFromDom();
+          renderTicket();
+        });
+      });
+
+      if (resetMatrixBtn) {
+        resetMatrixBtn.addEventListener('click', () => {
+          serviceCheckboxes.forEach((cb) => {
+            const id = cb.getAttribute('data-service-id');
+            cb.checked = id === 'seasonal' || id === 'balancing';
+          });
+          syncServicesFromDom();
+          state.radius = 'R17';
+          radiusButtons.forEach((b) => b.setAttribute('aria-pressed', b.getAttribute('data-radius') === 'R17' ? 'true' : 'false'));
+          state.vehicleKey = 'passenger';
+          state.vehicleLabel = 'Легковой';
+          state.vehicleCode = 'STD';
+          state.torque = '110–125 Н·м';
+          state.extraMin = 0;
+          classButtons.forEach((b) => b.setAttribute('aria-pressed', b.getAttribute('data-class') === 'passenger' ? 'true' : 'false'));
+          renderTicket();
+          showToast('Параметры сброшены к базовым');
+        });
+      }
+
+      if (elCopyTicket) {
+        elCopyTicket.addEventListener('click', async () => {
+          const ok = await copyToClipboard(buildTicketPlainText());
+          if (ok) {
+            if (elCopyTicketLabel) elCopyTicketLabel.textContent = 'Талон скопирован';
+            showToast('Технический талон скопирован');
+            setTimeout(() => {
+              if (elCopyTicketLabel) elCopyTicketLabel.textContent = 'Скопировать талон';
+            }, 2200);
+          }
+        });
+      }
+
+      if (elTicketTg) {
+        elTicketTg.addEventListener('click', () => {
+          copyToClipboard(buildTicketPlainText());
+          showToast('Талон скопирован — открываем Telegram');
+        });
+      }
+      if (elTicketWa) {
+        elTicketWa.addEventListener('click', () => {
+          copyToClipboard(buildTicketPlainText());
+          showToast('Талон скопирован — открываем WhatsApp');
+        });
+      }
+
+      if (elTransferToForm) {
+        elTransferToForm.addEventListener('click', () => {
+          if (elFormSpec) {
+            elFormSpec.value = state.radius + ' · ' + state.vehicleLabel;
+          }
+          if (elFormWorks) {
+            elFormWorks.value = state.services.map((s) => s.label).join(', ');
+          }
+          const bookingEl = document.getElementById('booking');
+          if (bookingEl) bookingEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          showToast('Спецификация перенесена в форму записи');
+        });
+      }
+
+      syncServicesFromDom();
+      renderTicket();
+
+      /* -------------------------------------------------------
+         5. Interactive Seasonal Handbook
+      ------------------------------------------------------- */
+      const seasonalData = {
+        winter: {
+          code: 'MANUAL // WINTER',
+          title: 'Зимний комплект: фрикционные и шипованные шины',
+          temp: '+7 °C и ниже',
+          tempNote: 'При устойчивой среднесуточной температуре ниже +7 °C летний компаунд теряет эластичность и резко увеличивает тормозной путь.',
+          tread: '4.0 мм',
+          treadTag: 'ТР ТС 018/2011',
+          treadPct: 48,
+          treadMid: 'Критично: 4.0 мм',
+          pressure: 'Коррекция на каждые −10 °C',
+          pressureNote: 'Падение температуры воздуха на 10 °C снижает давление в шине примерно на 0.1 бар. Проверяйте давление на холодных колёсах.',
+          rule1: 'Не ждите первого гололёда и пиковых очередей: переобувайтесь, когда ночная температура опускается до +2…+4 °C, а дневная стабильно держится около +7 °C. Новым шипованным шинам требуется обкатка 300–500 км без резких стартов.',
+          rule2: 'При остатке протектора ниже 4.0 мм ламели перестают эффективно отводить снежную кашу. Раз в сезон меняйте колёса между передней и задней осью (с учётом направленности рисунка), чтобы выровнять ресурс комплекта.',
+          rule3: 'Шины на дисках хранятся горизонтально стопкой (до 4 шт.) или подвешенными за ступицу при давлении ~1.5 бар. Шины без дисков — строго вертикально на стеллаже с поворотом на 90° раз в 1–2 месяца, в сухом тёмном помещении при +10…+25 °C.',
+        },
+        summer: {
+          code: 'MANUAL // SUMMER',
+          title: 'Летний комплект: шоссейные и UHP-шины',
+          temp: '+7 °C и выше',
+          tempNote: 'Когда утренние заморозки закончились и воздух стабильно прогревается выше +7 °C, зимняя резина начинает «плыть» на сухом асфальте и быстро стираться.',
+          tread: '1.6 мм / рек. 3.0',
+          treadTag: 'AQUAPLANING RISK',
+          treadPct: 36,
+          treadMid: 'Порог дождя: 3.0 мм',
+          pressure: 'Контроль перед трассой',
+          pressureNote: 'При полной загрузке автомобиля или движении по скоростной магистрали давление выставляется по верхней отметке заводской таблички.',
+          rule1: 'Переходите на летний комплект при стабильной среднесуточной температуре выше +7 °C. После хранения обязательно проверяйте геометрию дисков и выполняйте свежую компьютерную балансировку перед выездом на трассу.',
+          rule2: 'Юридический минимум составляет 1.6 мм, но устойчивость к аквапланированию на скорости 90+ км/ч заметно падает уже ниже 3.0 мм. Асимметричный износ плечевой зоны — прямой сигнал проверить углы сход-развала.',
+          rule3: 'Перед закладкой зимнего комплекта на летнее хранение тщательно вымойте реагенты и песок из протектора, просушите шины, отметьте оси (FL/FR/RL/RR) и не допускайте длительного нагрева под прямым солнцем.',
+        },
+        allseason: {
+          code: 'MANUAL // ALL-WEATHER',
+          title: 'Всесезонные шины: мягкий климат и городской режим',
+          temp: '−5 °C … +20 °C',
+          tempNote: 'Оптимальное рабочее окно всесезонного компаунда. В сильный мороз и на чистом льду уступают специализированным зимним шинам.',
+          tread: '4.0 мм зимой',
+          treadTag: 'DUAL STANDARD',
+          treadPct: 50,
+          treadMid: 'Зимой не ниже 4.0 мм',
+          pressure: 'Проверка 1 раз в месяц',
+          pressureNote: 'Сезонные перепады температуры напрямую влияют на давление и равномерность износа центральной и плечевых дорожек протектора.',
+          rule1: 'Всесезонный комплект оправдан при умеренных зимах и преимущественно очищенных городских дорогах. При регулярных поездках по трассе в мороз ниже −10 °C безопаснее использовать раздельные сезонные комплекты.',
+          rule2: 'Поскольку комплект эксплуатируется круглый год без перебортировки, обязательна профилактическая балансировка и перестановка колёс между осями каждые 8 000–10 000 км пробега.',
+          rule3: 'Во время плановой ротации мастер очищает ступицу от реагентов, проверяет состояние вентилей и датчиков TPMS, контролирует биение обода и остаточную глубину канавок по всей ширине пятна контакта.',
+        },
+      };
+
+      const seasonTabs = document.querySelectorAll('.season-tab');
+      const seasonPanel = document.getElementById('seasonPanel');
+
+      function applySeason(key) {
+        const d = seasonalData[key] || seasonalData.winter;
+        const map = {
+          seasonCode: d.code,
+          seasonTitle: d.title,
+          seasonTemp: d.temp,
+          seasonTempNote: d.tempNote,
+          seasonTread: d.tread,
+          seasonTreadTag: d.treadTag,
+          seasonTreadScaleMid: d.treadMid,
+          seasonPressure: d.pressure,
+          seasonPressureNote: d.pressureNote,
+          seasonRule1: d.rule1,
+          seasonRule2: d.rule2,
+          seasonRule3: d.rule3,
+        };
+        Object.keys(map).forEach((id) => {
+          const el = document.getElementById(id);
+          if (el) el.textContent = map[id];
+        });
+        const bar = document.getElementById('seasonTreadBar');
+        if (bar) bar.style.width = d.treadPct + '%';
+
+        seasonTabs.forEach((t) => {
+          const active = t.getAttribute('data-season') === key;
+          t.setAttribute('aria-selected', active ? 'true' : 'false');
+          if (active && seasonPanel) {
+            seasonPanel.setAttribute('aria-labelledby', t.id);
+          }
+        });
+      }
+
+      seasonTabs.forEach((tab) => {
+        tab.addEventListener('click', () => {
+          applySeason(tab.getAttribute('data-season') || 'winter');
+        });
+      });
+
+      /* -------------------------------------------------------
+         6. Quick Bay Booking Form
+      ------------------------------------------------------- */
+      const slotButtons = document.querySelectorAll('#slotSelector [data-slot]');
+      let selectedSlot = 'Сегодня ближайший пост';
+
+      slotButtons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          selectedSlot = btn.getAttribute('data-slot') || 'Сегодня ближайший пост';
+          slotButtons.forEach((b) => b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'));
+        });
+      });
+
+      const bookingForm = document.getElementById('bookingForm');
+      const bookingError = document.getElementById('bookingError');
+      const bookingSuccess = document.getElementById('bookingSuccess');
+      const bookingSummaryText = document.getElementById('bookingSummaryText');
+      const bookingResetBtn = document.getElementById('bookingResetBtn');
+      const confirmTgBtn = document.getElementById('confirmTgBtn');
+      const confirmWaBtn = document.getElementById('confirmWaBtn');
+      const confirmCopyBtn = document.getElementById('confirmCopyBtn');
+      let lastBookingMessage = '';
+
+      if (bookingForm) {
+        bookingForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+          const name = (document.getElementById('bfName')?.value || '').trim();
+          const phone = (document.getElementById('bfPhone')?.value || '').trim();
+          const car = (document.getElementById('bfCar')?.value || '').trim();
+          const spec = (document.getElementById('bfSpec')?.value || '').trim();
+          const works = (document.getElementById('bfWorks')?.value || '').trim();
+
+          if (!name || phone.replace(/\D/g, '').length < 6) {
+            if (bookingError) bookingError.classList.remove('hidden');
+            return;
+          }
+          if (bookingError) bookingError.classList.add('hidden');
+
+          lastBookingMessage = [
+            'ЗАЯВКА НА ПОСТ // ' + ORG_NAME,
+            'Имя: ' + name,
+            'Телефон: ' + phone,
+            'Автомобиль: ' + (car || 'Уточню при подтверждении'),
+            'Колёса: ' + (spec || (state.radius + ' · ' + state.vehicleLabel)),
+            'Удобное время: ' + selectedSlot,
+            'Работы: ' + (works || state.services.map((s) => s.label).join(', ') || 'Сезонный шиномонтаж'),
+            'Пост: ' + CITY + (ADDRESS ? ', ' + ADDRESS : ''),
+          ].join('\n');
+
+          if (bookingSummaryText) bookingSummaryText.textContent = lastBookingMessage;
+          if (confirmTgBtn && hasTg) {
+            confirmTgBtn.setAttribute('href', buildMessengerDispatchUrl(TG_URL, 'tg', lastBookingMessage));
+          }
+          if (confirmWaBtn && hasWa) {
+            confirmWaBtn.setAttribute('href', buildMessengerDispatchUrl(WA_URL, 'wa', lastBookingMessage));
+          }
+
+          if (bookingSuccess) {
+            bookingSuccess.classList.remove('hidden');
+            bookingSuccess.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+          }
+          copyToClipboard(lastBookingMessage);
+          showToast('Заявка сформирована и скопирована');
+        });
+      }
+
+      if (bookingResetBtn && bookingSuccess) {
+        bookingResetBtn.addEventListener('click', () => {
+          bookingSuccess.classList.add('hidden');
+          document.getElementById('bfName')?.focus();
+        });
+      }
+
+      if (confirmCopyBtn) {
+        confirmCopyBtn.addEventListener('click', async () => {
+          if (!lastBookingMessage) return;
+          const ok = await copyToClipboard(lastBookingMessage);
+          if (ok) showToast('Текст заявки скопирован');
+        });
+      }
+
+      /* -------------------------------------------------------
+         7. FAQ Accordion
+      ------------------------------------------------------- */
+      const faqItems = document.querySelectorAll('#faqList .faq-item');
+      faqItems.forEach((item) => {
+        const trigger = item.querySelector('.faq-trigger');
+        if (!trigger) return;
+        trigger.addEventListener('click', () => {
+          const currentlyOpen = item.getAttribute('data-open') === 'true';
+          faqItems.forEach((other) => {
+            other.setAttribute('data-open', 'false');
+            const otherBtn = other.querySelector('.faq-trigger');
+            if (otherBtn) otherBtn.setAttribute('aria-expanded', 'false');
+          });
+          if (!currentlyOpen) {
+            item.setAttribute('data-open', 'true');
+            trigger.setAttribute('aria-expanded', 'true');
+          }
+        });
+      });
+
+      /* -------------------------------------------------------
+         8. Quiet Scroll Reveal
+      ------------------------------------------------------- */
+      const revealEls = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        const io = new IntersectionObserver(
+          (entries, obs) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('is-visible');
+                obs.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.08, rootMargin: '0px 0px -30px 0px' }
+        );
+        revealEls.forEach((el) => io.observe(el));
+      } else {
+        revealEls.forEach((el) => el.classList.add('is-visible'));
+      }
+    })();
+  </script>
+</body>
+</html>
