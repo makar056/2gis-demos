@@ -1,0 +1,1517 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Розали — Краснодар</title>
+  <meta name="description" content="Розали — современный скульптурный дом волос, цвета и ухода на Покровке, 27. 2ГИС 5.0 ★ · 24 отзывов. Онлайн-подбор ритуала и быстрые слоты на сегодня." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Onest:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            silk: '#FBF9F6',
+            clay: '#F0E6DF',
+            cobalt: '#1E2B4F',
+            terracotta: '#C97A63',
+            ink: '#171923',
+          },
+          fontFamily: {
+            sans: ['Onest', 'system-ui', 'sans-serif'],
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+          },
+          boxShadow: {
+            soft: '0 20px 60px -24px rgba(23, 25, 35, 0.10)',
+            pill: '0 14px 40px -16px rgba(30, 43, 79, 0.16)',
+            card: '0 12px 36px -20px rgba(23, 25, 35, 0.12)',
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    html, body {
+      overflow-x: hidden;
+      background-color: #FBF9F6;
+      color: #171923;
+      font-family: 'Onest', system-ui, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .serif-display {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      letter-spacing: -0.02em;
+    }
+
+    .sculpt-card {
+      border-radius: 28px;
+      border: 1px solid rgba(23, 25, 35, 0.07);
+    }
+
+    .glass-pill {
+      background: rgba(251, 249, 246, 0.86);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid rgba(23, 25, 35, 0.08);
+    }
+
+    .slot-chip {
+      transition: transform 0.22s ease, background-color 0.22s ease, color 0.22s ease, border-color 0.22s ease;
+    }
+    .slot-chip:hover {
+      transform: translateY(-2px);
+    }
+    .slot-chip.is-active {
+      background-color: #1E2B4F;
+      color: #FBF9F6;
+      border-color: #1E2B4F;
+    }
+
+    .filter-tab.is-active {
+      background-color: #1E2B4F;
+      color: #FBF9F6;
+      border-color: #1E2B4F;
+    }
+
+    .quiz-option {
+      transition: all 0.22s ease;
+    }
+    .quiz-option:hover {
+      border-color: #1E2B4F;
+      transform: translateY(-2px);
+    }
+    .quiz-option.is-selected {
+      background-color: #1E2B4F;
+      color: #FBF9F6;
+      border-color: #1E2B4F;
+    }
+    .quiz-option.is-selected .quiz-sub {
+      color: rgba(251, 249, 246, 0.72);
+    }
+
+    .toast-enter {
+      transform: translateY(0);
+      opacity: 1;
+    }
+    .toast-leave {
+      transform: translateY(18px);
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    /* Hide scrollbar for horizontal chips on mobile */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+
+
+
+<meta name="robots" content="noindex, nofollow, noarchive" />
+</head>
+<body class="bg-silk text-ink antialiased selection:bg-terracotta/20 selection:text-cobalt">
+
+  <!-- FLOATING PILL HEADER -->
+  <header class="fixed top-4 inset-x-0 z-50 px-3 sm:px-6">
+    <div class="max-w-6xl mx-auto">
+      <nav class="glass-pill shadow-pill rounded-full px-3 sm:px-5 py-2.5 flex items-center justify-between gap-3">
+        <!-- Brand -->
+        <a href="#top" class="flex items-center gap-2.5 pl-1 shrink-0 group">
+          <span class="w-8 h-8 rounded-full bg-cobalt text-silk flex items-center justify-center serif-display italic text-lg leading-none transition-transform group-hover:scale-105">
+            A
+          </span>
+          <div class="leading-tight">
+            <span class="block text-sm font-semibold tracking-[0.18em] text-ink">Розали</span>
+            <span class="hidden sm:block text-[10px] tracking-[0.14em] uppercase text-ink/50">ул. Мира, 44, микрорайон Центральный</span>
+          </div>
+        </a>
+
+        <!-- Desktop Nav Links -->
+        <div class="hidden lg:flex items-center gap-7 text-sm text-ink/75">
+          <a href="#quiz" class="hover:text-cobalt transition-colors">Бьюти-квиз</a>
+          <a href="#services" class="hover:text-cobalt transition-colors">Услуги</a>
+          <a href="#masters" class="hover:text-cobalt transition-colors">Мастера</a>
+          <a href="#reviews" class="hover:text-cobalt transition-colors">2ГИС 5.0 ★</a>
+          <a href="#booking" class="hover:text-cobalt transition-colors">Контакты</a>
+        </div>
+
+        <!-- Right Controls -->
+        <div class="flex items-center gap-2">
+          <!-- Visit Counter Pill -->
+          <button
+            type="button"
+            id="headerVisitBtn"
+            onclick="scrollToBooking()"
+            class="flex items-center gap-2 rounded-full bg-clay/80 hover:bg-clay px-3 sm:px-3.5 py-2 text-xs font-medium text-ink transition-colors"
+            title="Перейти к выбранным услугам"
+          >
+            <svg class="w-3.5 h-3.5 text-terracotta shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+            </svg>
+            <span class="hidden sm:inline">Визит</span>
+            <span id="headerVisitCount" class="min-w-[20px] h-5 px-1.5 rounded-full bg-cobalt text-silk text-[11px] font-semibold inline-flex items-center justify-center">0</span>
+          </button>
+
+          <!-- Quick Slot CTA -->
+          <button
+            type="button"
+            onclick="openQuickSlot()"
+            class="rounded-full bg-cobalt hover:bg-ink text-silk px-4 sm:px-5 py-2 text-xs sm:text-sm font-medium transition-colors whitespace-nowrap"
+          >
+            Быстрый слот
+          </button>
+
+          <!-- Mobile Menu Toggle -->
+          <button
+            type="button"
+            id="mobileMenuBtn"
+            aria-label="Открыть меню"
+            class="lg:hidden w-9 h-9 rounded-full border border-ink/10 flex items-center justify-center text-ink hover:bg-clay/60 transition-colors"
+          >
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+              <path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16" />
+            </svg>
+          </button>
+        </div>
+      </nav>
+
+      <!-- Mobile Dropdown -->
+      <div id="mobileMenu" class="hidden lg:hidden mt-2 glass-pill rounded-[24px] p-4 shadow-pill">
+        <div class="grid grid-cols-2 gap-2 text-sm">
+          <a href="#quiz" onclick="closeMobileMenu()" class="px-3.5 py-2.5 rounded-2xl bg-clay/50 text-ink font-medium">Бьюти-квиз</a>
+          <a href="#services" onclick="closeMobileMenu()" class="px-3.5 py-2.5 rounded-2xl bg-clay/50 text-ink font-medium">Услуги</a>
+          <a href="#masters" onclick="closeMobileMenu()" class="px-3.5 py-2.5 rounded-2xl bg-clay/50 text-ink font-medium">Мастера</a>
+          <a href="#reviews" onclick="closeMobileMenu()" class="px-3.5 py-2.5 rounded-2xl bg-clay/50 text-ink font-medium">2ГИС 5.0 ★</a>
+        </div>
+        <div class="mt-3 pt-3 border-t border-ink/10 flex items-center justify-between text-xs text-ink/65 px-1">
+          <span>Краснодар, ул. Мира, 44, микрорайон Центральный</span>
+          <span>ежедневно, 09:00–20:00</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="pt-28 sm:pt-32">
+
+    <!-- SCULPTURAL HERO SECTION -->
+    <section class="px-4 sm:px-6 lg:px-8 pb-16 sm:pb-24">
+      <div class="max-w-7xl mx-auto">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
+
+          <!-- Left Column: Typography + Today's Quick Slots -->
+          <div class="lg:col-span-6 flex flex-col justify-between pt-2 lg:pt-6">
+            <div>
+              <!-- Eyebrow Badge -->
+              <div class="inline-flex flex-wrap items-center gap-2.5 rounded-full bg-clay/75 border border-ink/5 px-4 py-1.5 text-xs text-ink/80 mb-7">
+                <span class="w-2 h-2 rounded-full bg-terracotta"></span>
+                <span>Скульптурный дом волос, цвета и ухода</span>
+                <span class="text-ink/35">·</span>
+                <span class="font-semibold text-cobalt">2ГИС 5.0 ★</span>
+              </div>
+
+              <!-- Headline -->
+              <h1 class="text-4xl sm:text-5xl xl:text-[64px] font-semibold tracking-tight leading-[1.03] text-ink">
+                Архитектура
+                <span class="serif-display italic font-normal text-cobalt text-[1.12em]">живого цвета</span>
+                и тактильного ухода
+              </h1>
+
+              <p class="mt-6 text-base sm:text-lg text-ink/68 max-w-xl leading-relaxed">
+                Розали на Покровке — светлое пространство без визуального шума. Персональная колористика, японские уходы, точные стрижки и чистый сервис, где каждая деталь подчинена вашему ритму.
+              </p>
+
+              <!-- Primary Actions -->
+              <div class="mt-8 flex flex-wrap items-center gap-3">
+                <a
+                  href="#quiz"
+                  class="rounded-full bg-cobalt hover:bg-ink text-silk px-6 py-3.5 text-sm font-medium transition-colors inline-flex items-center gap-2.5"
+                >
+                  <span>Подобрать ритуал за 3 клика</span>
+                  <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6" />
+                  </svg>
+                </a>
+                <a
+                  href="#services"
+                  class="rounded-full bg-clay/75 hover:bg-clay text-ink px-6 py-3.5 text-sm font-medium transition-colors"
+                >
+                  Смотреть меню услуг
+                </a>
+              </div>
+            </div>
+
+            <!-- WIDGET: NEAREST FREE SLOTS TODAY -->
+            <div class="mt-10 sm:mt-12 sculpt-card bg-white/85 shadow-soft p-5 sm:p-6">
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+                <div class="flex items-center gap-2.5">
+                  <span class="relative flex h-2.5 w-2.5">
+                    <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-terracotta opacity-60"></span>
+                    <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-terracotta"></span>
+                  </span>
+                  <h2 class="text-sm font-semibold tracking-tight text-ink">Ближайшие свободные окна на сегодня</h2>
+                </div>
+                <span class="text-xs text-ink/50">ул. Мира, 44, микрорайон Центральный · ежедневно, 09:00–20:00</span>
+              </div>
+
+              <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5" id="heroSlotGrid">
+                <button type="button" data-slot="12:00" onclick="selectTimeSlot('12:00', true)" class="slot-chip rounded-2xl border border-ink/10 bg-silk px-3.5 py-3 text-left">
+                  <span class="block text-base font-semibold tracking-tight">12:00</span>
+                  <span class="block text-[11px] opacity-65 mt-0.5">Цвет / Укладка</span>
+                </button>
+                <button type="button" data-slot="14:30" onclick="selectTimeSlot('14:30', true)" class="slot-chip rounded-2xl border border-ink/10 bg-silk px-3.5 py-3 text-left">
+                  <span class="block text-base font-semibold tracking-tight">14:30</span>
+                  <span class="block text-[11px] opacity-65 mt-0.5">Стрижка / Уход</span>
+                </button>
+                <button type="button" data-slot="17:00" onclick="selectTimeSlot('17:00', true)" class="slot-chip rounded-2xl border border-ink/10 bg-silk px-3.5 py-3 text-left">
+                  <span class="block text-base font-semibold tracking-tight">17:00</span>
+                  <span class="block text-[11px] opacity-65 mt-0.5">Маникюр / Брови</span>
+                </button>
+                <button type="button" data-slot="19:30" onclick="selectTimeSlot('19:30', true)" class="slot-chip rounded-2xl border border-ink/10 bg-silk px-3.5 py-3 text-left">
+                  <span class="block text-base font-semibold tracking-tight">19:30</span>
+                  <span class="block text-[11px] opacity-65 mt-0.5">Вечерний сет</span>
+                </button>
+              </div>
+
+              <p class="mt-3.5 text-xs text-ink/55 flex items-center justify-between gap-2">
+                <span>Нажмите на время — слот сразу закрепится в форме записи.</span>
+                <span id="heroSelectedHint" class="font-medium text-cobalt hidden sm:inline">Слот не выбран</span>
+              </p>
+            </div>
+          </div>
+
+          <!-- Right Column: Asymmetric Sculptural Photo Composition -->
+          <div class="lg:col-span-6 relative">
+            <div class="grid grid-cols-12 gap-4 sm:gap-5 items-end">
+              <!-- Main Large Vertical Frame -->
+              <div class="col-span-8 sm:col-span-8">
+                <div class="sculpt-card overflow-hidden bg-clay aspect-[4/5] shadow-soft relative group">
+                  <img
+                    src="https://images.unsplash.com/photo-1560066984-138dadb4c035?w=1200&q=80"
+                    alt="Интерьер и атмосфера салона красоты Розали на Покровке"
+                    class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                    onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 800 1000%22><rect width=%22800%22 height=%221000%22 fill=%22%23F0E6DF%22/><circle cx=%22400%22 cy=%22460%22 r=%22190%22 fill=%22%23C97A63%22 fill-opacity=%220.22%22/><text x=%2250%25%22 y=%2252%25%22 text-anchor=%22middle%22 fill=%22%231E2B4F%22 font-family=%22Georgia,serif%22 font-size=%2244%22 font-style=%22italic%22>Розали Flagship</text></svg>';"
+                  />
+                  <div class="absolute bottom-4 left-4 right-4 glass-pill rounded-2xl px-4 py-3 flex items-center justify-between">
+                    <div>
+                      <span class="block text-[11px] uppercase tracking-[0.14em] text-ink/55">Флагман · Краснодар</span>
+                      <span class="text-sm font-medium text-ink">ул. Мира, 44, микрорайон Центральный</span>
+                    </div>
+                    <span class="text-xs font-semibold text-cobalt bg-clay/80 px-2.5 py-1 rounded-full">ежедневно, 09:00–20:00</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Secondary Offset Sculptural Column -->
+              <div class="col-span-4 sm:col-span-4 flex flex-col gap-4 sm:gap-5">
+                <!-- Architectural Metric Tile -->
+                <div class="sculpt-card bg-cobalt text-silk p-4 sm:p-5 shadow-card">
+                  <span class="text-[11px] uppercase tracking-[0.16em] text-silk/65">Рейтинг 2ГИС</span>
+                  <div class="mt-2 flex items-baseline gap-1.5">
+                    <span class="serif-display text-4xl sm:text-5xl font-medium leading-none">5.0</span>
+                    <span class="text-terracotta text-lg">★</span>
+                  </div>
+                  <p class="mt-2 text-xs text-silk/75 leading-snug">276 подтверждённых отзывов гостей</p>
+                </div>
+
+                <!-- Contrast Rounded Portrait Frame -->
+                <div class="sculpt-card overflow-hidden bg-clay aspect-[3/4] shadow-soft relative group">
+                  <img
+                    src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=800&q=80"
+                    alt="Бережный уход и естественный блеск волос в Розали"
+                    class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                    onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 600 800%22><rect width=%22600%22 height=%22800%22 fill=%22%23E8DDD4%22/><circle cx=%22300%22 cy=%22380%22 r=%22140%22 fill=%22%231E2B4F%22 fill-opacity=%220.14%22/><text x=%2250%25%22 y=%2252%25%22 text-anchor=%22middle%22 fill=%22%231E2B4F%22 font-family=%22Georgia,serif%22 font-size=%2234%22 font-style=%22italic%22>Color &amp; Care</text></svg>';"
+                  />
+                </div>
+              </div>
+            </div>
+
+            <!-- Bottom Subtle Craft Strip -->
+            <div class="mt-5 grid grid-cols-3 gap-3 text-center sm:text-left">
+              <div class="rounded-2xl bg-clay/55 px-4 py-3">
+                <span class="block text-xs text-ink/55">Формулы</span>
+                <span class="text-xs sm:text-sm font-medium text-ink">Lebel · Davines · Milbon</span>
+              </div>
+              <div class="rounded-2xl bg-clay/55 px-4 py-3">
+                <span class="block text-xs text-ink/55">Комфорт</span>
+                <span class="text-xs sm:text-sm font-medium text-ink">Матча, фильтр-кофе, тишина</span>
+              </div>
+              <div class="rounded-2xl bg-clay/55 px-4 py-3">
+                <span class="block text-xs text-ink/55">Запись</span>
+                <span class="text-xs sm:text-sm font-medium text-ink">Без предоплаты и ожидания</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE 3-CLICK BEAUTY QUIZ -->
+    <section id="quiz" class="px-4 sm:px-6 lg:px-8 py-16 sm:py-24">
+      <div class="max-w-7xl mx-auto">
+        <div class="sculpt-card bg-clay/65 p-6 sm:p-10 lg:p-12 shadow-soft">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
+
+            <!-- Quiz Intro & Progress -->
+            <div class="lg:col-span-4">
+              <span class="inline-flex items-center gap-2 text-xs uppercase tracking-[0.16em] text-terracotta font-semibold">
+                <span>Персональный подбор</span>
+                <span>·</span>
+                <span>3 клика</span>
+              </span>
+              <h2 class="mt-3 text-3xl sm:text-4xl font-semibold tracking-tight leading-tight text-ink">
+                Бьюти-квиз
+                <span class="serif-display italic font-normal text-cobalt block text-[1.15em]">под ваш запрос</span>
+              </h2>
+              <p class="mt-4 text-sm sm:text-base text-ink/68 leading-relaxed">
+                Выберите направление и желаемое настроение — алгоритмический гид Розали сразу соберёт точный ритуал, длительность и ориентир стоимости.
+              </p>
+
+              <!-- Step Indicator -->
+              <div class="mt-7 space-y-2.5">
+                <div id="quizStepBadge1" class="flex items-center gap-3 text-sm font-medium text-cobalt">
+                  <span class="w-6 h-6 rounded-full bg-cobalt text-silk text-xs flex items-center justify-center">1</span>
+                  <span>Направление ухода</span>
+                </div>
+                <div id="quizStepBadge2" class="flex items-center gap-3 text-sm text-ink/50">
+                  <span class="w-6 h-6 rounded-full border border-ink/20 text-xs flex items-center justify-center">2</span>
+                  <span>Настроение и темп</span>
+                </div>
+                <div id="quizStepBadge3" class="flex items-center gap-3 text-sm text-ink/50">
+                  <span class="w-6 h-6 rounded-full border border-ink/20 text-xs flex items-center justify-center">3</span>
+                  <span>Готовый ритуал и бронь</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Interactive Steps Area -->
+            <div class="lg:col-span-8 space-y-6">
+              <!-- STEP 1 -->
+              <div class="rounded-[24px] bg-silk/95 p-5 sm:p-6 border border-ink/5">
+                <div class="flex items-center justify-between mb-4">
+                  <span class="text-xs uppercase tracking-[0.14em] text-ink/50 font-medium">Шаг 01 · Направление</span>
+                  <span id="quizDirStatus" class="text-xs font-medium text-terracotta">Выберите 1 из 4</span>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3" id="quizStep1">
+                  <button type="button" data-dir="color" onclick="pickQuizDirection('color')" class="quiz-option rounded-2xl border border-ink/10 bg-white px-4 py-4 text-left">
+                    <span class="block text-sm sm:text-base font-semibold">Цвет и уход</span>
+                    <span class="quiz-sub block text-xs text-ink/55 mt-1">Airtouch, глянцевое тонирование, спа-реконструкция</span>
+                  </button>
+                  <button type="button" data-dir="cut" onclick="pickQuizDirection('cut')" class="quiz-option rounded-2xl border border-ink/10 bg-white px-4 py-4 text-left">
+                    <span class="block text-sm sm:text-base font-semibold">Стрижка и укладка</span>
+                    <span class="quiz-sub block text-xs text-ink/55 mt-1">Архитектурная форма, укладка на брашинг или Dyson</span>
+                  </button>
+                  <button type="button" data-dir="nails" onclick="pickQuizDirection('nails')" class="quiz-option rounded-2xl border border-ink/10 bg-white px-4 py-4 text-left">
+                    <span class="block text-sm sm:text-base font-semibold">Маникюр и педикюр</span>
+                    <span class="quiz-sub block text-xs text-ink/55 mt-1">Японский глянец, чистый нюд, умный педикюр</span>
+                  </button>
+                  <button type="button" data-dir="brows" onclick="pickQuizDirection('brows')" class="quiz-option rounded-2xl border border-ink/10 bg-white px-4 py-4 text-left">
+                    <span class="block text-sm sm:text-base font-semibold">Брови и ресницы</span>
+                    <span class="quiz-sub block text-xs text-ink/55 mt-1">Воздушная коррекция, ламинирование и уход</span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- STEP 2 -->
+              <div class="rounded-[24px] bg-silk/95 p-5 sm:p-6 border border-ink/5">
+                <div class="flex items-center justify-between mb-4">
+                  <span class="text-xs uppercase tracking-[0.14em] text-ink/50 font-medium">Шаг 02 · Настроение</span>
+                  <span id="quizMoodStatus" class="text-xs font-medium text-ink/45">Выберите желаемый эффект</span>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-3" id="quizStep2">
+                  <button type="button" data-mood="natural" onclick="pickQuizMood('natural')" class="quiz-option rounded-2xl border border-ink/10 bg-white px-4 py-4 text-left">
+                    <span class="block text-sm font-semibold">Максимально натурально</span>
+                    <span class="quiz-sub block text-xs text-ink/55 mt-1">Эффект «свои, только лучше»</span>
+                  </button>
+                  <button type="button" data-mood="accent" onclick="pickQuizMood('accent')" class="quiz-option rounded-2xl border border-ink/10 bg-white px-4 py-4 text-left">
+                    <span class="block text-sm font-semibold">Выразительный акцент</span>
+                    <span class="quiz-sub block text-xs text-ink/55 mt-1">Заметный характер и объём</span>
+                  </button>
+                  <button type="button" data-mood="express" onclick="pickQuizMood('express')" class="quiz-option rounded-2xl border border-ink/10 bg-white px-4 py-4 text-left">
+                    <span class="block text-sm font-semibold">Экспресс за 45 минут</span>
+                    <span class="quiz-sub block text-xs text-ink/55 mt-1">Собранный образ в плотном графике</span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- STEP 3: RECOMMENDATION RESULT -->
+              <div id="quizResultCard" class="rounded-[24px] bg-cobalt text-silk p-6 sm:p-7 shadow-soft transition-all">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                  <div>
+                    <span class="text-[11px] uppercase tracking-[0.16em] text-terracotta font-semibold">Рекомендованный ритуал Розали</span>
+                    <h3 id="quizResultTitle" class="mt-1.5 serif-display text-3xl sm:text-4xl font-medium leading-tight">
+                      Silk Gloss &amp; Deep Care
+                    </h3>
+                    <p id="quizResultDesc" class="mt-2 text-sm text-silk/78 max-w-xl leading-relaxed">
+                      Полупрозрачное тонирование без аммиака + липидная маска Lebel для зеркального блеска и естественной глубины оттенка.
+                    </p>
+                  </div>
+                  <div class="sm:text-right shrink-0 bg-white/10 rounded-2xl px-4 py-3 border border-white/10">
+                    <span id="quizResultPrice" class="block text-2xl font-semibold">8 900 ₽</span>
+                    <span id="quizResultDuration" class="block text-xs text-silk/70 mt-0.5">90 минут · Топ-колорист</span>
+                  </div>
+                </div>
+
+                <div class="mt-5 pt-5 border-t border-white/15 flex flex-wrap items-center justify-between gap-3">
+                  <span id="quizResultIncludes" class="text-xs text-silk/70">Включает диагностику кожи головы, уход и фирменную укладку</span>
+                  <button
+                    type="button"
+                    id="quizBookBtn"
+                    onclick="bookQuizRecommendation()"
+                    class="rounded-full bg-silk hover:bg-clay text-cobalt px-6 py-3 text-sm font-semibold transition-colors inline-flex items-center gap-2"
+                  >
+                    <span>Забронировать этот сет</span>
+                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6" />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES CATALOG WITH FILTERS & ADD TO VISIT -->
+    <section id="services" class="px-4 sm:px-6 lg:px-8 py-16 sm:py-24">
+      <div class="max-w-7xl mx-auto">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+          <div>
+            <span class="text-xs uppercase tracking-[0.16em] text-terracotta font-semibold">Меню ритуалов</span>
+            <h2 class="mt-2 text-3xl sm:text-5xl font-semibold tracking-tight text-ink">
+              Услуги и <span class="serif-display italic font-normal text-cobalt">прозрачные цены</span>
+            </h2>
+          </div>
+
+          <!-- Category Filter Pills -->
+          <div class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1" id="serviceFilters">
+            <button type="button" data-cat="all" onclick="filterServices('all')" class="filter-tab is-active rounded-full border border-ink/12 px-4 py-2 text-xs sm:text-sm font-medium whitespace-nowrap transition-colors">
+              Все направления
+            </button>
+            <button type="button" data-cat="color" onclick="filterServices('color')" class="filter-tab rounded-full border border-ink/12 bg-white px-4 py-2 text-xs sm:text-sm font-medium whitespace-nowrap transition-colors">
+              Цвет и уход
+            </button>
+            <button type="button" data-cat="cut" onclick="filterServices('cut')" class="filter-tab rounded-full border border-ink/12 bg-white px-4 py-2 text-xs sm:text-sm font-medium whitespace-nowrap transition-colors">
+              Стрижка и укладка
+            </button>
+            <button type="button" data-cat="nails" onclick="filterServices('nails')" class="filter-tab rounded-full border border-ink/12 bg-white px-4 py-2 text-xs sm:text-sm font-medium whitespace-nowrap transition-colors">
+              Маникюр и педикюр
+            </button>
+            <button type="button" data-cat="brows" onclick="filterServices('brows')" class="filter-tab rounded-full border border-ink/12 bg-white px-4 py-2 text-xs sm:text-sm font-medium whitespace-nowrap transition-colors">
+              Брови и ресницы
+            </button>
+          </div>
+        </div>
+
+        <!-- Services Grid -->
+        <div id="servicesGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+      </div>
+    </section>
+
+    <!-- MASTERS SECTION -->
+    <section id="masters" class="px-4 sm:px-6 lg:px-8 py-16 sm:py-24 bg-clay/45 border-y border-ink/5">
+      <div class="max-w-7xl mx-auto">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+          <div>
+            <span class="text-xs uppercase tracking-[0.16em] text-terracotta font-semibold">Команда дома Розали</span>
+            <h2 class="mt-2 text-3xl sm:text-5xl font-semibold tracking-tight text-ink">
+              Мастера с <span class="serif-display italic font-normal text-cobalt">тихим почерком</span>
+            </h2>
+          </div>
+          <p class="text-sm sm:text-base text-ink/65 max-w-md">
+            Каждый специалист проходит внутреннюю стажировку по колористике, анатомии формы и бережным техникам без перегрузки волос.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <!-- Master 1 -->
+          <article class="sculpt-card bg-silk p-4 shadow-card flex flex-col justify-between">
+            <div>
+              <div class="rounded-[22px] overflow-hidden bg-clay aspect-[4/5] mb-4">
+                <img
+                  src="https://images.unsplash.com/photo-1580618672591-eb180b1a973f?w=700&q=80"
+                  alt="Алиса Романова — Арт-директор и топ-колорист Розали"
+                  class="w-full h-full object-cover"
+                  onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 500%22><rect width=%22400%22 height=%22500%22 fill=%22%23F0E6DF%22/><text x=%2250%25%22 y=%2252%25%22 text-anchor=%22middle%22 fill=%22%231E2B4F%22 font-family=%22Georgia,serif%22 font-size=%2228%22>Алиса Р.</text></svg>';"
+                />
+              </div>
+              <div class="flex items-center justify-between gap-2">
+                <h3 class="text-lg font-semibold text-ink">Алиса Романова</h3>
+                <span class="text-[11px] font-medium px-2.5 py-0.5 rounded-full bg-clay text-cobalt">9 лет</span>
+              </div>
+              <p class="text-xs uppercase tracking-[0.12em] text-terracotta mt-1">Арт-директор · Колорист</p>
+              <p class="text-xs text-ink/65 mt-2.5 leading-relaxed">
+                Сложный блонд, мягкие растяжки цвета и восстановление структуры после окрашиваний.
+              </p>
+            </div>
+            <button type="button" onclick="selectMasterForBooking('Алиса Романова')" class="mt-4 w-full rounded-full border border-ink/12 hover:bg-cobalt hover:text-silk hover:border-cobalt py-2.5 text-xs font-medium transition-colors">
+              Записаться к Алисе
+            </button>
+          </article>
+
+          <!-- Master 2 -->
+          <article class="sculpt-card bg-silk p-4 shadow-card flex flex-col justify-between">
+            <div>
+              <div class="rounded-[22px] overflow-hidden bg-clay aspect-[4/5] mb-4">
+                <img
+                  src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?w=700&q=80"
+                  alt="Кира Соколова — Стилист по стрижкам и укладкам Розали"
+                  class="w-full h-full object-cover"
+                  onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 500%22><rect width=%22400%22 height=%22500%22 fill=%22%23F0E6DF%22/><text x=%2250%25%22 y=%2252%25%22 text-anchor=%22middle%22 fill=%22%231E2B4F%22 font-family=%22Georgia,serif%22 font-size=%2228%22>Кира С.</text></svg>';"
+                />
+              </div>
+              <div class="flex items-center justify-between gap-2">
+                <h3 class="text-lg font-semibold text-ink">Кира Соколова</h3>
+                <span class="text-[11px] font-medium px-2.5 py-0.5 rounded-full bg-clay text-cobalt">7 лет</span>
+              </div>
+              <p class="text-xs uppercase tracking-[0.12em] text-terracotta mt-1">Ведущий стилист</p>
+              <p class="text-xs text-ink/65 mt-2.5 leading-relaxed">
+                Стрижки, которые красиво отрастают без ежедневной укладки. Корейские каскады и каре.
+              </p>
+            </div>
+            <button type="button" onclick="selectMasterForBooking('Кира Соколова')" class="mt-4 w-full rounded-full border border-ink/12 hover:bg-cobalt hover:text-silk hover:border-cobalt py-2.5 text-xs font-medium transition-colors">
+              Записаться к Кире
+            </button>
+          </article>
+
+          <!-- Master 3 -->
+          <article class="sculpt-card bg-silk p-4 shadow-card flex flex-col justify-between">
+            <div>
+              <div class="rounded-[22px] overflow-hidden bg-clay aspect-[4/5] mb-4">
+                <img
+                  src="https://images.unsplash.com/photo-1519699047748-de8e457a634e?w=700&q=80"
+                  alt="Мария Волкова — Мастер ногтевого сервиса Розали"
+                  class="w-full h-full object-cover"
+                  onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 500%22><rect width=%22400%22 height=%22500%22 fill=%22%23F0E6DF%22/><text x=%2250%25%22 y=%2252%25%22 text-anchor=%22middle%22 fill=%22%231E2B4F%22 font-family=%22Georgia,serif%22 font-size=%2228%22>Мария В.</text></svg>';"
+                />
+              </div>
+              <div class="flex items-center justify-between gap-2">
+                <h3 class="text-lg font-semibold text-ink">Мария Волкова</h3>
+                <span class="text-[11px] font-medium px-2.5 py-0.5 rounded-full bg-clay text-cobalt">6 лет</span>
+              </div>
+              <p class="text-xs uppercase tracking-[0.12em] text-terracotta mt-1">Топ-мастер Nail Care</p>
+              <p class="text-xs text-ink/65 mt-2.5 leading-relaxed">
+                Тонкое укрепление гелем, японский глянец P.Shine и деликатный аппаратный педикюр.
+              </p>
+            </div>
+            <button type="button" onclick="selectMasterForBooking('Мария Волкова')" class="mt-4 w-full rounded-full border border-ink/12 hover:bg-cobalt hover:text-silk hover:border-cobalt py-2.5 text-xs font-medium transition-colors">
+              Записаться к Марии
+            </button>
+          </article>
+
+          <!-- Master 4 -->
+          <article class="sculpt-card bg-silk p-4 shadow-card flex flex-col justify-between">
+            <div>
+              <div class="rounded-[22px] overflow-hidden bg-clay aspect-[4/5] mb-4">
+                <img
+                  src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=700&q=80"
+                  alt="София Белова — Бровист и ламимейкер Розали"
+                  class="w-full h-full object-cover"
+                  onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 500%22><rect width=%22400%22 height=%22500%22 fill=%22%23F0E6DF%22/><text x=%2250%25%22 y=%2252%25%22 text-anchor=%22middle%22 fill=%22%231E2B4F%22 font-family=%22Georgia,serif%22 font-size=%2228%22>София Б.</text></svg>';"
+                />
+              </div>
+              <div class="flex items-center justify-between gap-2">
+                <h3 class="text-lg font-semibold text-ink">София Белова</h3>
+                <span class="text-[11px] font-medium px-2.5 py-0.5 rounded-full bg-clay text-cobalt">5 лет</span>
+              </div>
+              <p class="text-xs uppercase tracking-[0.12em] text-terracotta mt-1">Брови &amp; Ресницы</p>
+              <p class="text-xs text-ink/65 mt-2.5 leading-relaxed">
+                Воздушная архитектура бровей без перетемнения и итальянское ламинирование ресниц.
+              </p>
+            </div>
+            <button type="button" onclick="selectMasterForBooking('София Белова')" class="mt-4 w-full rounded-full border border-ink/12 hover:bg-cobalt hover:text-silk hover:border-cobalt py-2.5 text-xs font-medium transition-colors">
+              Записаться к Софии
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2GIS REVIEWS BLOCK (5.0 ★ · 276 REVIEWS) -->
+    <section id="reviews" class="px-4 sm:px-6 lg:px-8 py-16 sm:py-24">
+      <div class="max-w-7xl mx-auto">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
+
+          <!-- 2GIS Summary Card -->
+          <div class="lg:col-span-4 sculpt-card bg-cobalt text-silk p-7 sm:p-8 flex flex-col justify-between shadow-soft">
+            <div>
+              <div class="inline-flex items-center gap-2 rounded-full bg-white/10 px-3.5 py-1.5 text-xs font-medium text-silk/90">
+                <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+                <span>Проверено на 2ГИС</span>
+              </div>
+              <div class="mt-6 flex items-baseline gap-3">
+                <span class="serif-display text-7xl font-medium leading-none">5.0</span>
+                <div>
+                  <div class="text-terracotta text-lg tracking-widest">★★★★★</div>
+                  <span class="text-xs text-silk/70">24 отзывов гостей</span>
+                </div>
+              </div>
+              <p class="mt-5 text-sm text-silk/80 leading-relaxed">
+                Гости чаще всего отмечают деликатную работу с цветом, идеальную чистоту и ощущение спокойного утра на Покровке.
+              </p>
+            </div>
+
+            <div class="mt-8 pt-6 border-t border-white/15 space-y-2.5 text-xs text-silk/80">
+              <div class="flex items-center justify-between">
+                <span>Качество окрашивания</span>
+                <span class="font-semibold text-silk">5.0 / 5</span>
+              </div>
+              <div class="flex items-center justify-between">
+                <span>Атмосфера и сервис</span>
+                <span class="font-semibold text-silk">5.0 / 5</span>
+              </div>
+              <div class="flex items-center justify-between">
+                <span>Пунктуальность слотов</span>
+                <span class="font-semibold text-silk">4.9 / 5</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Reviews Cards -->
+          <div class="lg:col-span-8 grid grid-cols-1 md:grid-cols-2 gap-5">
+            <article class="sculpt-card bg-white p-6 shadow-card flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between text-xs text-ink/50 mb-3">
+                  <span class="font-semibold text-ink">Екатерина М.</span>
+                  <span class="text-terracotta">★★★★★ · 2ГИС</span>
+                </div>
+                <p class="text-sm text-ink/78 leading-relaxed">
+                  «Делала Silk Gloss и стрижку у Алисы. Впервые в жизни вышла из салона ровно с тем оттенком, который показывала на референсе — волосы живые и шелковистые даже спустя месяц.»
+                </p>
+              </div>
+              <span class="mt-4 text-[11px] uppercase tracking-[0.12em] text-ink/45">Цвет и уход · ул. Мира, 44, микрорайон Центральный</span>
+            </article>
+
+            <article class="sculpt-card bg-white p-6 shadow-card flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between text-xs text-ink/50 mb-3">
+                  <span class="font-semibold text-ink">Полина Д.</span>
+                  <span class="text-terracotta">★★★★★ · 2ГИС</span>
+                </div>
+                <p class="text-sm text-ink/78 leading-relaxed">
+                  «Интерьер как в корейском концепт-сторе: светло, тихо, пахнет деревом и инжиром. Маникюр у Марии держится идеально тонко, без единой отслойки.»
+                </p>
+              </div>
+              <span class="mt-4 text-[11px] uppercase tracking-[0.12em] text-ink/45">Маникюр · ул. Мира, 44, микрорайон Центральный</span>
+            </article>
+
+            <article class="sculpt-card bg-white p-6 shadow-card flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between text-xs text-ink/50 mb-3">
+                  <span class="font-semibold text-ink">Анна К.</span>
+                  <span class="text-terracotta">★★★★★ · 2ГИС</span>
+                </div>
+                <p class="text-sm text-ink/78 leading-relaxed">
+                  «Очень удобно, что можно поймать окно на тот же день и за 45 минут сделать укладку перед ужином. Кира чувствует форму с полуслова.»
+                </p>
+              </div>
+              <span class="mt-4 text-[11px] uppercase tracking-[0.12em] text-ink/45">Экспресс-укладка · ул. Мира, 44, микрорайон Центральный</span>
+            </article>
+
+            <article class="sculpt-card bg-clay/60 p-6 shadow-card flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between text-xs text-ink/50 mb-3">
+                  <span class="font-semibold text-ink">Валерия Т.</span>
+                  <span class="text-terracotta">★★★★★ · 2ГИС</span>
+                </div>
+                <p class="text-sm text-ink/78 leading-relaxed">
+                  «Брови у Софии — чистая эстетика. Никакой графичной тяжести, только мягкий ухоженный объём. И потрясающая матча на миндальном молоке!»
+                </p>
+              </div>
+              <span class="mt-4 text-[11px] uppercase tracking-[0.12em] text-ink/45">Брови и ресницы · ул. Мира, 44, микрорайон Центральный</span>
+            </article>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- BOOKING SECTION WITH SELECTED SLOT & VISIT CART -->
+    <section id="booking" class="px-4 sm:px-6 lg:px-8 py-16 sm:py-24">
+      <div class="max-w-7xl mx-auto">
+        <div class="sculpt-card bg-white shadow-soft p-6 sm:p-10 lg:p-12">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12">
+
+            <!-- Left: Selected Services & Slot Summary -->
+            <div class="lg:col-span-5 flex flex-col justify-between">
+              <div>
+                <span class="text-xs uppercase tracking-[0.16em] text-terracotta font-semibold">Онлайн-запись</span>
+                <h2 class="mt-2 text-3xl sm:text-4xl font-semibold tracking-tight text-ink">
+                  Ваш визит в <span class="serif-display italic font-normal text-cobalt">Розали</span>
+                </h2>
+                <p class="mt-3 text-sm text-ink/65 leading-relaxed">
+                  Подтвердим запись в Telegram или WhatsApp в течение 5 минут. Без предоплаты.
+                </p>
+
+                <!-- Selected Time Slot Box -->
+                <div class="mt-6 rounded-2xl bg-clay/60 p-4 border border-ink/5">
+                  <div class="flex items-center justify-between mb-2.5">
+                    <span class="text-xs font-medium text-ink/65">Время на сегодня</span>
+                    <span id="bookingSlotBadge" class="text-xs font-semibold text-cobalt">Не выбрано</span>
+                  </div>
+                  <div class="grid grid-cols-4 gap-2" id="bookingSlotGrid">
+                    <button type="button" data-slot="12:00" onclick="selectTimeSlot('12:00', false)" class="slot-chip rounded-xl border border-ink/10 bg-silk py-2 text-xs font-semibold">12:00</button>
+                    <button type="button" data-slot="14:30" onclick="selectTimeSlot('14:30', false)" class="slot-chip rounded-xl border border-ink/10 bg-silk py-2 text-xs font-semibold">14:30</button>
+                    <button type="button" data-slot="17:00" onclick="selectTimeSlot('17:00', false)" class="slot-chip rounded-xl border border-ink/10 bg-silk py-2 text-xs font-semibold">17:00</button>
+                    <button type="button" data-slot="19:30" onclick="selectTimeSlot('19:30', false)" class="slot-chip rounded-xl border border-ink/10 bg-silk py-2 text-xs font-semibold">19:30</button>
+                  </div>
+                </div>
+
+                <!-- Selected Visit Items -->
+                <div class="mt-5 rounded-2xl bg-silk border border-ink/8 p-4">
+                  <div class="flex items-center justify-between mb-3">
+                    <span class="text-xs uppercase tracking-[0.12em] text-ink/55 font-medium">Выбранные услуги</span>
+                    <button type="button" id="clearVisitBtn" onclick="clearVisit()" class="hidden text-xs text-terracotta hover:underline">Очистить</button>
+                  </div>
+
+                  <div id="visitList" class="space-y-2.5 text-sm">
+                    <p class="text-xs text-ink/50 py-2">
+                      Вы пока не добавили услуги — выберите их в каталоге или в бьюти-квизе, либо просто оставьте заявку.
+                    </p>
+                  </div>
+
+                  <div id="visitTotals" class="hidden mt-4 pt-3 border-t border-ink/10 flex items-center justify-between text-sm">
+                    <span class="text-ink/65">Ориентир · <span id="visitDuration">0 мин</span></span>
+                    <span id="visitTotalPrice" class="text-base font-semibold text-cobalt">0 ₽</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Direct Contacts -->
+              <div class="mt-6 pt-5 border-t border-ink/10 flex flex-wrap items-center gap-3 text-xs">
+                <a href="tel:+74957203188" class="inline-flex items-center gap-1.5 font-semibold text-ink hover:text-cobalt">
+                  <span>+7 (918) 244-42-61</span>
+                </a>
+                <span class="text-ink/25">·</span>
+                <a href="" target="_blank" rel="noopener noreferrer" class="font-medium text-cobalt hover:underline">Telegram</a>
+                <span class="text-ink/25">·</span>
+                <a href="https://wa.me/79182444261?text=%D0%9E%D0%B1%D1%80%D0%B0%D1%89%D0%B5%D0%BD%D0%B8%D0%B5+%D0%B8%D0%B7+%D0%AF%D0%BD%D0%B4%D0%B5%D0%BA%D1%81+%D0%9A%D0%B0%D1%80%D1%82%0A%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!+%D0%9C%D0%B5%D0%BD%D1%8F+%D0%B7%D0%B0%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D0%BE%D0%B2%D0%B0%D0%BB%D0%BE+%D0%B2%D0%B0%D1%88%D0%B5+%D0%BF%D1%80%D0%B5%D0%B4%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5" target="_blank" rel="noopener noreferrer" class="font-medium text-cobalt hover:underline">WhatsApp</a>
+              </div>
+            </div>
+
+            <!-- Right: Booking Form -->
+            <div class="lg:col-span-7">
+              <form id="bookingForm" class="space-y-4">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label for="guestName" class="block text-xs font-medium text-ink/70 mb-1.5">Ваше имя *</label>
+                    <input
+                      id="guestName"
+                      name="guestName"
+                      type="text"
+                      required
+                      placeholder="Например, Анна"
+                      class="w-full rounded-2xl border border-ink/12 bg-silk px-4 py-3.5 text-sm text-ink placeholder:text-ink/35 focus:outline-none focus:border-cobalt transition-colors"
+                    />
+                  </div>
+                  <div>
+                    <label for="guestPhone" class="block text-xs font-medium text-ink/70 mb-1.5">Телефон *</label>
+                    <input
+                      id="guestPhone"
+                      name="guestPhone"
+                      type="tel"
+                      required
+                      placeholder="+7 (999) 000-00-00"
+                      class="w-full rounded-2xl border border-ink/12 bg-silk px-4 py-3.5 text-sm text-ink placeholder:text-ink/35 focus:outline-none focus:border-cobalt transition-colors"
+                    />
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label for="guestMaster" class="block text-xs font-medium text-ink/70 mb-1.5">Мастер</label>
+                    <select
+                      id="guestMaster"
+                      name="guestMaster"
+                      class="w-full rounded-2xl border border-ink/12 bg-silk px-4 py-3.5 text-sm text-ink focus:outline-none focus:border-cobalt transition-colors"
+                    >
+                      <option value="Любой свободный мастер">Любой свободный мастер</option>
+                      <option value="Алиса Романова">Алиса Романова (Арт-директор)</option>
+                      <option value="Кира Соколова">Кира Соколова (Стилист)</option>
+                      <option value="Мария Волкова">Мария Волкова (Nail Care)</option>
+                      <option value="София Белова">София Белова (Брови и ресницы)</option>
+                    </select>
+                  </div>
+                  <div>
+                    <label for="guestDate" class="block text-xs font-medium text-ink/70 mb-1.5">Дата и слот</label>
+                    <input
+                      id="guestDate"
+                      name="guestDate"
+                      type="text"
+                      readonly
+                      value="Сегодня · выберите слот"
+                      class="w-full rounded-2xl border border-ink/12 bg-clay/50 px-4 py-3.5 text-sm font-medium text-cobalt focus:outline-none"
+                    />
+                  </div>
+                </div>
+
+                <div>
+                  <label for="guestComment" class="block text-xs font-medium text-ink/70 mb-1.5">Пожелания к визиту</label>
+                  <textarea
+                    id="guestComment"
+                    name="guestComment"
+                    rows="3"
+                    placeholder="Например: предпочитаю тишину во время ухода, матча на овсяном молоке..."
+                    class="w-full rounded-2xl border border-ink/12 bg-silk px-4 py-3 text-sm text-ink placeholder:text-ink/35 focus:outline-none focus:border-cobalt transition-colors resize-none"
+                  ></textarea>
+                </div>
+
+                <div class="pt-2 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                  <button
+                    type="submit"
+                    class="rounded-full bg-cobalt hover:bg-ink text-silk px-8 py-4 text-sm font-semibold transition-colors inline-flex items-center justify-center gap-2"
+                  >
+                    <span>Подтвердить запись</span>
+                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6" />
+                    </svg>
+                  </button>
+                  <p class="text-[11px] text-ink/50 max-w-xs">
+                    Нажимая кнопку, вы соглашаетесь на обработку заявки для подтверждения визита в Розали.
+                  </p>
+                </div>
+
+                <!-- Confirmation Banner -->
+                <div id="bookingSuccess" class="hidden rounded-2xl bg-clay/80 border border-terracotta/30 p-5">
+                  <div class="flex items-start gap-3">
+                    <span class="w-7 h-7 rounded-full bg-cobalt text-silk flex items-center justify-center text-xs shrink-0 mt-0.5">✓</span>
+                    <div>
+                      <h3 class="text-sm font-semibold text-ink">Заявка принята — ждём вас в Розали</h3>
+                      <p id="bookingSuccessText" class="text-xs text-ink/75 mt-1 leading-relaxed"></p>
+                    </div>
+                  </div>
+                </div>
+              </form>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- COBALT FOOTER -->
+  
+<section id="dgis-live-data" class="py-16 border-t bg-[#F7F6F2] text-[#141413] border-black/15"><div class="max-w-7xl mx-auto px-5 sm:px-8"><div class="p-6 sm:p-8 border bg-white border-black/15 mb-8"><div class="flex flex-col md:flex-row md:items-center md:justify-between gap-6"><div><div class="font-mono text-xs uppercase tracking-[0.18em] opacity-65 mb-2">Актуальные данные из 2ГИС · Краснодар</div><h2 class="text-2xl sm:text-3xl font-bold tracking-tight">Розали</h2><p class="text-sm opacity-75 mt-2">ул. Мира, 44, микрорайон Центральный · ежедневно, 09:00–20:00 · Рейтинг <b>4.8 ★</b> (24 отзывов)</p></div><div class="flex flex-wrap gap-3"><a href="https://wa.me/79182444261?text=%D0%9E%D0%B1%D1%80%D0%B0%D1%89%D0%B5%D0%BD%D0%B8%D0%B5+%D0%B8%D0%B7+%D0%AF%D0%BD%D0%B4%D0%B5%D0%BA%D1%81+%D0%9A%D0%B0%D1%80%D1%82%0A%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!+%D0%9C%D0%B5%D0%BD%D1%8F+%D0%B7%D0%B0%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D0%BE%D0%B2%D0%B0%D0%BB%D0%BE+%D0%B2%D0%B0%D1%88%D0%B5+%D0%BF%D1%80%D0%B5%D0%B4%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5" target="_blank" rel="noopener" class="px-5 py-3 border border-black/25 hover:bg-black hover:text-white text-xs font-mono uppercase tracking-[0.14em] transition-colors">Написать в WhatsApp ↗</a><a href="https://yandex.ru/maps/org/149269846446/" target="_blank" rel="noopener" class="px-5 py-3 border border-black/25 hover:bg-black hover:text-white text-xs font-mono uppercase tracking-[0.14em] transition-colors">Отзывы на 2ГИС ↗</a><a href="tel:+79182444261" class="px-5 py-3 border border-black/25 hover:bg-black hover:text-white text-xs font-mono uppercase tracking-[0.14em] transition-colors">+7 (918) 244-42-61</a><a href="tel:+79181616466" class="px-5 py-3 border border-black/25 hover:bg-black hover:text-white text-xs font-mono uppercase tracking-[0.14em] transition-colors">+7 (918) 161-64-66</a></div></div></div><div class="mb-10 p-6 sm:p-8 border border-black/15 bg-white"><div class="font-mono text-xs uppercase tracking-[0.16em] opacity-65 mb-4">Актуальные цены из 2ГИС</div><div class="grid grid-cols-1 md:grid-cols-2 gap-x-10"><div class="flex items-baseline justify-between gap-4 py-3 border-b border-black/15"><span class="text-sm sm:text-base">цена женской стрижки</span><span class="font-mono text-sm font-bold whitespace-nowrap text-red-600">3000 ₽</span></div><div class="flex items-baseline justify-between gap-4 py-3 border-b border-black/15"><span class="text-sm sm:text-base">цена мужской стрижки</span><span class="font-mono text-sm font-bold whitespace-nowrap text-red-600">1200 ₽</span></div><div class="flex items-baseline justify-between gap-4 py-3 border-b border-black/15"><span class="text-sm sm:text-base">классический женский маникюр с покрытием</span><span class="font-mono text-sm font-bold whitespace-nowrap text-red-600">1800 ₽</span></div><div class="flex items-baseline justify-between gap-4 py-3 border-b border-black/15"><span class="text-sm sm:text-base">комбинированный маникюр</span><span class="font-mono text-sm font-bold whitespace-nowrap text-red-600">от 700 ₽</span></div></div></div><div class="mt-12"><div class="font-mono text-xs uppercase tracking-[0.16em] opacity-65 mb-4">Фотографии из 2ГИС</div><div class="grid grid-cols-2 md:grid-cols-3 gap-4"><div class="h-52 overflow-hidden border border-black/15"><img src="https://avatars.mds.yandex.net/get-altay/18118126/2a0000019f844991cc2261587137baf401fc/XXL" alt="Розали" loading="lazy" onerror="this.parentElement.style.display='none'" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" /></div><div class="h-52 overflow-hidden border border-black/15"><img src="https://avatars.mds.yandex.net/get-altay/16287657/2a000001980136a49cfd11059fd6c1429a50/XXL" alt="Розали" loading="lazy" onerror="this.parentElement.style.display='none'" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" /></div><div class="h-52 overflow-hidden border border-black/15"><img src="https://avatars.mds.yandex.net/get-altay/19647201/2a0000019d4b26b9b48148ea259265d6a810/XXL" alt="Розали" loading="lazy" onerror="this.parentElement.style.display='none'" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" /></div><div class="h-52 overflow-hidden border border-black/15"><img src="https://avatars.mds.yandex.net/get-altay/16482798/2a000001980136b1bca06657578f3036de18/XXL" alt="Розали" loading="lazy" onerror="this.parentElement.style.display='none'" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" /></div><div class="h-52 overflow-hidden border border-black/15"><img src="https://avatars.mds.yandex.net/get-altay/16418365/2a00000199c948772e3ea3d6c430527b4098/XXL" alt="Розали" loading="lazy" onerror="this.parentElement.style.display='none'" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" /></div><div class="h-52 overflow-hidden border border-black/15"><img src="https://avatars.mds.yandex.net/get-altay/15395175/2a000001980136c899a3aaa228f22b5d5700/XXL" alt="Розали" loading="lazy" onerror="this.parentElement.style.display='none'" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" /></div></div></div></div></section>
+
+<footer class="bg-cobalt text-silk mt-8 rounded-t-[36px] sm:rounded-t-[48px]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-14 sm:pt-18 pb-10">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-10 pb-12 border-b border-white/12">
+
+        <div class="md:col-span-5">
+          <div class="flex items-center gap-3">
+            <span class="w-10 h-10 rounded-full bg-silk text-cobalt flex items-center justify-center serif-display italic text-2xl">A</span>
+            <div>
+              <span class="block text-base font-semibold tracking-[0.2em]">Розали</span>
+              <span class="block text-[11px] uppercase tracking-[0.14em] text-silk/60">Sculptural Hair &amp; Care House</span>
+            </div>
+          </div>
+          <p class="mt-5 text-sm text-silk/72 max-w-sm leading-relaxed">
+            Современный дом волос, цвета и тактильного ухода в сердце старой Москвы. Тихая эстетика, чистые составы и бережный сервис.
+          </p>
+        </div>
+
+        <div class="md:col-span-4 space-y-2.5 text-sm">
+          <span class="block text-xs uppercase tracking-[0.16em] text-terracotta font-semibold mb-3">Адрес и график</span>
+          <p class="text-silk">Краснодар, ул. Мира, 44, микрорайон Центральный</p>
+          <p class="text-silk/75">Ежедневно · ежедневно, 09:00–20:00</p>
+          <p class="pt-1">
+            <a href="tel:+74957203188" class="text-base font-semibold text-silk hover:text-clay transition-colors">+7 (918) 244-42-61</a>
+          </p>
+        </div>
+
+        <div class="md:col-span-3 space-y-3 text-sm">
+          <span class="block text-xs uppercase tracking-[0.16em] text-terracotta font-semibold mb-3">Связь и отзывы</span>
+          <div class="flex flex-col gap-2.5">
+            <a href="" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-between rounded-full bg-white/10 hover:bg-white/15 px-4 py-2.5 text-xs font-medium transition-colors">
+              <span>Telegram · @aura_beauty_msk</span>
+              <span>↗</span>
+            </a>
+            <a href="https://wa.me/79182444261?text=%D0%9E%D0%B1%D1%80%D0%B0%D1%89%D0%B5%D0%BD%D0%B8%D0%B5+%D0%B8%D0%B7+%D0%AF%D0%BD%D0%B4%D0%B5%D0%BA%D1%81+%D0%9A%D0%B0%D1%80%D1%82%0A%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!+%D0%9C%D0%B5%D0%BD%D1%8F+%D0%B7%D0%B0%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D0%BE%D0%B2%D0%B0%D0%BB%D0%BE+%D0%B2%D0%B0%D1%88%D0%B5+%D0%BF%D1%80%D0%B5%D0%B4%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-between rounded-full bg-white/10 hover:bg-white/15 px-4 py-2.5 text-xs font-medium transition-colors">
+              <span>WhatsApp · Быстрая запись</span>
+              <span>↗</span>
+            </a>
+            <div class="rounded-full bg-white/5 border border-white/10 px-4 py-2 text-xs text-silk/80 flex items-center justify-between">
+              <span>2ГИС Рейтинг</span>
+              <span class="font-semibold text-terracotta">5.0 ★ (276)</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="pt-7 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-silk/55">
+        <span>© 2026 Розали House · Краснодар, ул. Мира, 44, микрорайон Центральный</span>
+        <div class="flex items-center gap-6">
+          <a href="#quiz" class="hover:text-silk transition-colors">Бьюти-квиз</a>
+          <a href="#services" class="hover:text-silk transition-colors">Услуги</a>
+          <a href="#masters" class="hover:text-silk transition-colors">Мастера</a>
+          <a href="#booking" class="hover:text-silk transition-colors">Запись</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING TOAST -->
+  <div id="toast" class="toast-leave fixed bottom-5 right-5 z-50 max-w-xs rounded-2xl bg-cobalt text-silk px-4 py-3 shadow-pill text-xs font-medium transition-all duration-300 flex items-center gap-2.5">
+    <span class="w-2 h-2 rounded-full bg-terracotta shrink-0"></span>
+    <span id="toastText">Слот выбран</span>
+  </div>
+
+  <script>
+    // Service catalog data
+    const SERVICES = [
+      {
+        id: 'color-gloss',
+        category: 'color',
+        categoryLabel: 'Цвет и уход',
+        title: 'Silk Gloss Тонирование + Уход',
+        desc: 'Деликатное безаммиачное тонирование с липидной маской Lebel для чистого блеска.',
+        duration: 90,
+        price: 8900,
+      },
+      {
+        id: 'color-airtouch',
+        category: 'color',
+        categoryLabel: 'Цвет и уход',
+        title: 'Скульптурный Airtouch',
+        desc: 'Мягкий многомерный рельеф с плавным отрастанием на 4–6 месяцев и защитой Olaplex.',
+        duration: 210,
+        price: 18500,
+      },
+      {
+        id: 'color-milbon',
+        category: 'color',
+        categoryLabel: 'Цвет и уход',
+        title: 'Японское SPA-восстановление Milbon',
+        desc: 'Глубокое увлажнение, массаж кожи головы и укладка на брашинг.',
+        duration: 60,
+        price: 6200,
+      },
+      {
+        id: 'cut-arch',
+        category: 'cut',
+        categoryLabel: 'Стрижка и укладка',
+        title: 'Архитектурная стрижка Розали',
+        desc: 'Диагностика формы, мытьё с ароматерапией, точная стрижка и укладка.',
+        duration: 75,
+        price: 5400,
+      },
+      {
+        id: 'cut-express',
+        category: 'cut',
+        categoryLabel: 'Стрижка и укладка',
+        title: 'Экспресс-укладка на Dyson',
+        desc: 'Воздушный объём или мягкие волны за 45 минут — идеально перед встречей.',
+        duration: 45,
+        price: 3600,
+      },
+      {
+        id: 'nails-nude',
+        category: 'nails',
+        categoryLabel: 'Маникюр и педикюр',
+        title: 'Чистый маникюр + нюд-покрытие',
+        desc: 'Комбинированная обработка, тонкое выравнивание базой Luxio и крем-ритуал.',
+        duration: 75,
+        price: 3800,
+      },
+      {
+        id: 'nails-japanese',
+        category: 'nails',
+        categoryLabel: 'Маникюр и педикюр',
+        title: 'Японский эко-маникюр P.Shine',
+        desc: 'Восстановление ногтевой пластины минеральной пастой и натуральный жемчужный глянец.',
+        duration: 45,
+        price: 3100,
+      },
+      {
+        id: 'nails-pedicure',
+        category: 'nails',
+        categoryLabel: 'Маникюр и педикюр',
+        title: 'Smart-педикюр + покрытие',
+        desc: 'Бережная обработка стоп, спа-пилинг и стойкое покрытие.',
+        duration: 90,
+        price: 4900,
+      },
+      {
+        id: 'brows-arch',
+        category: 'brows',
+        categoryLabel: 'Брови и ресницы',
+        title: 'Воздушная архитектура бровей',
+        desc: 'Коррекция пинцетом/воском, деликатное окрашивание и укладка гелем.',
+        duration: 45,
+        price: 2600,
+      },
+      {
+        id: 'brows-lami',
+        category: 'brows',
+        categoryLabel: 'Брови и ресницы',
+        title: 'Ламинирование ресниц InLei',
+        desc: 'Естественный изгиб, питание и насыщенный оттенок без утяжеления.',
+        duration: 60,
+        price: 4200,
+      },
+    ];
+
+    // 3-click Beauty Quiz matrix (4 directions x 3 moods)
+    const QUIZ_MATRIX = {
+      color: {
+        natural: {
+          id: 'quiz-color-nat',
+          title: 'Silk Gloss & Deep Care',
+          desc: 'Полупрозрачное тонирование без аммиака + липидная маска Lebel для зеркального блеска и естественной глубины оттенка.',
+          price: 8900,
+          duration: 90,
+          master: 'Алиса Романова',
+          includes: 'Включает диагностику кожи головы, уход и фирменную укладку',
+        },
+        accent: {
+          id: 'quiz-color-acc',
+          title: 'Скульптурный Airtouch Signature',
+          desc: 'Светлые акценты у лица и многослойная растяжка цвета с защитой структуры волос.',
+          price: 18500,
+          duration: 210,
+          master: 'Алиса Романова',
+          includes: 'Включает защиту Olaplex, тонирование и укладку на брашинг',
+        },
+        express: {
+          id: 'quiz-color-exp',
+          title: 'Экспресс-уход Milbon Gloss',
+          desc: 'Интенсивное сияние и мягкость волос за 45 минут без смены основного оттенка.',
+          price: 4900,
+          duration: 45,
+          master: 'Алиса Романова',
+          includes: 'Включает массаж головы, уход и лёгкую сушку по форме',
+        },
+      },
+      cut: {
+        natural: {
+          id: 'quiz-cut-nat',
+          title: 'Архитектурная стрижка Розали',
+          desc: 'Чистая форма, которая естественно лежит и красиво отрастает без сложной укладки дома.',
+          price: 5400,
+          duration: 75,
+          master: 'Кира Соколова',
+          includes: 'Включает арома-мытьё, стрижку и рекомендации по домашнему уходу',
+        },
+        accent: {
+          id: 'quiz-cut-acc',
+          title: 'Рестайлинг + Объёмная укладка',
+          desc: 'Смелая смена силуэта: текстурное каре, шторка-чёлка или многослойный корейский каскад.',
+          price: 6800,
+          duration: 90,
+          master: 'Кира Соколова',
+          includes: 'Включает консультацию по пропорциям лица и укладку на брашинг',
+        },
+        express: {
+          id: 'quiz-cut-exp',
+          title: 'Экспресс-укладка на Dyson',
+          desc: 'Живой объём у корней и шёлковая текстура за 45 минут перед важной встречей.',
+          price: 3600,
+          duration: 45,
+          master: 'Кира Соколова',
+          includes: 'Включает мытьё, термозащиту Davines и стойкую фиксацию',
+        },
+      },
+      nails: {
+        natural: {
+          id: 'quiz-nails-nat',
+          title: 'Японский эко-маникюр P.Shine',
+          desc: 'Ухоженная кутикула и здоровый жемчужный блеск без гель-лака — эстетика чистых рук.',
+          price: 3100,
+          duration: 45,
+          master: 'Мария Волкова',
+          includes: 'Включает полировку минеральной пастой и массаж с маслом камелии',
+        },
+        accent: {
+          id: 'quiz-nails-acc',
+          title: 'Маникюр + Тонкое покрытие Luxio',
+          desc: 'Идеальная архитектура ногтя и трендовый оттенок: молочный, терракота или глубокий индиго.',
+          price: 3800,
+          duration: 75,
+          master: 'Мария Волкова',
+          includes: 'Включает снятие, комбинированный маникюр и уход для рук',
+        },
+        express: {
+          id: 'quiz-nails-exp',
+          title: 'Экспресс-маникюр без покрытия',
+          desc: 'Безупречная форма и бережная обработка за 45 минут в перерыве между делами.',
+          price: 2500,
+          duration: 45,
+          master: 'Мария Волкова',
+          includes: 'Включает придание формы, обработку и питательный бальзам',
+        },
+      },
+      brows: {
+        natural: {
+          id: 'quiz-brows-nat',
+          title: 'Воздушная архитектура бровей',
+          desc: 'Мягкая коррекция по природной линии и деликатное тонирование в тон волос.',
+          price: 2600,
+          duration: 45,
+          master: 'София Белова',
+          includes: 'Включает коррекцию, тонирование и уходовую сыворотку',
+        },
+        accent: {
+          id: 'quiz-brows-acc',
+          title: 'Сет: Брови + Ламинирование ресниц',
+          desc: 'Открытый выразительный взгляд без туши на 6 недель с итальянским уходом InLei.',
+          price: 6400,
+          duration: 90,
+          master: 'София Белова',
+          includes: 'Включает архитектуру бровей, изгиб и окрашивание ресниц',
+        },
+        express: {
+          id: 'quiz-brows-exp',
+          title: 'Экспресс-укладка и коррекция бровей',
+          desc: 'Чёткая, но живая форма и стойкая фиксация за 35–45 минут.',
+          price: 2200,
+          duration: 45,
+          master: 'София Белова',
+          includes: 'Включает деликатную коррекцию и укладку прозрачным гелем',
+        },
+      },
+    };
+
+    // App State
+    const state = {
+      activeCategory: 'all',
+      selectedSlot: null,
+      visitItems: [],
+      quizDir: 'color',
+      quizMood: 'natural',
+    };
+
+    function formatPrice(num) {
+      return num.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ' ') + ' ₽';
+    }
+
+    let toastTimer = null;
+    function showToast(message) {
+      const toast = document.getElementById('toast');
+      const toastText = document.getElementById('toastText');
+      toastText.textContent = message;
+      toast.classList.remove('toast-leave');
+      toast.classList.add('toast-enter');
+      if (toastTimer) clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.remove('toast-enter');
+        toast.classList.add('toast-leave');
+      }, 2600);
+    }
+
+    // Mobile Menu
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+    function closeMobileMenu() {
+      mobileMenu.classList.add('hidden');
+    }
+
+    // Slot selection (synced between Hero and Booking form)
+    function selectTimeSlot(time, scrollAfter) {
+      state.selectedSlot = time;
+
+      document.querySelectorAll('[data-slot]').forEach((btn) => {
+        if (btn.getAttribute('data-slot') === time) {
+          btn.classList.add('is-active');
+        } else {
+          btn.classList.remove('is-active');
+        }
+      });
+
+      const heroHint = document.getElementById('heroSelectedHint');
+      const bookingBadge = document.getElementById('bookingSlotBadge');
+      const guestDate = document.getElementById('guestDate');
+
+      if (heroHint) heroHint.textContent = 'Выбрано: сегодня в ' + time;
+      if (bookingBadge) bookingBadge.textContent = 'Сегодня · ' + time;
+      if (guestDate) guestDate.value = 'Сегодня · ' + time;
+
+      showToast('Слот на сегодня ' + time + ' закреплён в записи');
+
+      if (scrollAfter) {
+        scrollToBooking();
+      }
+    }
+
+    function openQuickSlot() {
+      const slot = state.selectedSlot || '12:00';
+      selectTimeSlot(slot, true);
+    }
+
+    function scrollToBooking() {
+      const el = document.getElementById('booking');
+      if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+
+    function selectMasterForBooking(masterName) {
+      const select = document.getElementById('guestMaster');
+      if (select) {
+        select.value = masterName;
+      }
+      showToast('Выбран мастер: ' + masterName);
+      scrollToBooking();
+    }
+
+    // Quiz Logic
+    function pickQuizDirection(dir) {
+      state.quizDir = dir;
+      updateQuizUI();
+    }
+
+    function pickQuizMood(mood) {
+      state.quizMood = mood;
+      updateQuizUI();
+    }
+
+    function updateQuizUI() {
+      document.querySelectorAll('#quizStep1 [data-dir]').forEach((btn) => {
+        btn.classList.toggle('is-selected', btn.getAttribute('data-dir') === state.quizDir);
+      });
+      document.querySelectorAll('#quizStep2 [data-mood]').forEach((btn) => {
+        btn.classList.toggle('is-selected', btn.getAttribute('data-mood') === state.quizMood);
+      });
+
+      const dirLabels = {
+        color: 'Цвет и уход',
+        cut: 'Стрижка и укладка',
+        nails: 'Маникюр и педикюр',
+        brows: 'Брови и ресницы',
+      };
+      const moodLabels = {
+        natural: 'Максимально натурально',
+        accent: 'Выразительный акцент',
+        express: 'Экспресс за 45 минут',
+      };
+
+      document.getElementById('quizDirStatus').textContent = dirLabels[state.quizDir];
+      document.getElementById('quizMoodStatus').textContent = moodLabels[state.quizMood];
+
+      // Activate step badges
+      const b2 = document.getElementById('quizStepBadge2');
+      const b3 = document.getElementById('quizStepBadge3');
+      b2.className = 'flex items-center gap-3 text-sm font-medium text-cobalt';
+      b2.querySelector('span').className = 'w-6 h-6 rounded-full bg-cobalt text-silk text-xs flex items-center justify-center';
+      b3.className = 'flex items-center gap-3 text-sm font-medium text-cobalt';
+      b3.querySelector('span').className = 'w-6 h-6 rounded-full bg-terracotta text-silk text-xs flex items-center justify-center';
+
+      const rec = QUIZ_MATRIX[state.quizDir][state.quizMood];
+      document.getElementById('quizResultTitle').textContent = rec.title;
+      document.getElementById('quizResultDesc').textContent = rec.desc;
+      document.getElementById('quizResultPrice').textContent = formatPrice(rec.price);
+      document.getElementById('quizResultDuration').textContent = rec.duration + ' минут · ' + rec.master;
+      document.getElementById('quizResultIncludes').textContent = rec.includes;
+    }
+
+    function bookQuizRecommendation() {
+      const rec = QUIZ_MATRIX[state.quizDir][state.quizMood];
+      const exists = state.visitItems.some((item) => item.id === rec.id);
+      if (!exists) {
+        state.visitItems.push({
+          id: rec.id,
+          title: rec.title,
+          price: rec.price,
+          duration: rec.duration,
+        });
+      }
+      const masterSelect = document.getElementById('guestMaster');
+      if (masterSelect) masterSelect.value = rec.master;
+
+      renderVisitSummary();
+      renderServices();
+      showToast('Сет «' + rec.title + '» добавлен в визит');
+      scrollToBooking();
+    }
+
+    // Catalog Filtering & Rendering
+    function filterServices(cat) {
+      state.activeCategory = cat;
+      document.querySelectorAll('#serviceFilters [data-cat]').forEach((btn) => {
+        btn.classList.toggle('is-active', btn.getAttribute('data-cat') === cat);
+      });
+      renderServices();
+    }
+
+    function toggleServiceInVisit(serviceId) {
+      const idx = state.visitItems.findIndex((item) => item.id === serviceId);
+      if (idx > -1) {
+        const removed = state.visitItems.splice(idx, 1)[0];
+        showToast('Убрано из визита: ' + removed.title);
+      } else {
+        const srv = SERVICES.find((s) => s.id === serviceId);
+        if (!srv) return;
+        state.visitItems.push({
+          id: srv.id,
+          title: srv.title,
+          price: srv.price,
+          duration: srv.duration,
+        });
+        showToast('Добавлено в визит: ' + srv.title);
+      }
+      renderServices();
+      renderVisitSummary();
+    }
+
+    function removeVisitItem(id) {
+      state.visitItems = state.visitItems.filter((item) => item.id !== id);
+      renderServices();
+      renderVisitSummary();
+    }
+
+    function clearVisit() {
+      state.visitItems = [];
+      renderServices();
+      renderVisitSummary();
+      showToast('Список услуг очищен');
+    }
+
+    function renderServices() {
+      const grid = document.getElementById('servicesGrid');
+      const filtered = state.activeCategory === 'all'
+        ? SERVICES
+        : SERVICES.filter((s) => s.category === state.activeCategory);
+
+      grid.innerHTML = filtered.map((srv) => {
+        const isAdded = state.visitItems.some((item) => item.id === srv.id);
+        return `
+          <article class="sculpt-card bg-white p-6 shadow-card flex flex-col justify-between transition-transform duration-200 hover:-translate-y-0.5">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="text-[11px] uppercase tracking-[0.14em] text-terracotta font-semibold">${srv.categoryLabel}</span>
+                <span class="text-xs text-ink/50">${srv.duration} мин</span>
+              </div>
+              <h3 class="text-lg font-semibold text-ink leading-snug">${srv.title}</h3>
+              <p class="mt-2 text-sm text-ink/65 leading-relaxed">${srv.desc}</p>
+            </div>
+
+            <div class="mt-6 pt-4 border-t border-ink/8 flex items-center justify-between gap-3">
+              <span class="text-lg font-semibold text-cobalt">${formatPrice(srv.price)}</span>
+              <button
+                type="button"
+                onclick="toggleServiceInVisit('${srv.id}')"
+                class="rounded-full px-4 py-2 text-xs font-semibold transition-colors ${
+                  isAdded
+                    ? 'bg-cobalt text-silk'
+                    : 'bg-clay/80 hover:bg-cobalt hover:text-silk text-ink'
+                }"
+              >
+                ${isAdded ? '✓ В визите' : '+ В визит'}
+              </button>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    function renderVisitSummary() {
+      const listEl = document.getElementById('visitList');
+      const totalsEl = document.getElementById('visitTotals');
+      const clearBtn = document.getElementById('clearVisitBtn');
+      const countBadge = document.getElementById('headerVisitCount');
+
+      countBadge.textContent = String(state.visitItems.length);
+
+      if (state.visitItems.length === 0) {
+        listEl.innerHTML = `
+          <p class="text-xs text-ink/50 py-2">
+            Вы пока не добавили услуги — выберите их в каталоге или в бьюти-квизе, либо просто оставьте заявку.
+          </p>
+        `;
+        totalsEl.classList.add('hidden');
+        clearBtn.classList.add('hidden');
+        return;
+      }
+
+      clearBtn.classList.remove('hidden');
+      totalsEl.classList.remove('hidden');
+
+      let totalPrice = 0;
+      let totalMinutes = 0;
+
+      listEl.innerHTML = state.visitItems.map((item) => {
+        totalPrice += item.price;
+        totalMinutes += item.duration;
+        return `
+          <div class="flex items-center justify-between gap-3 rounded-xl bg-white px-3 py-2.5 border border-ink/6">
+            <div class="min-w-0">
+              <span class="block text-xs font-semibold text-ink truncate">${item.title}</span>
+              <span class="block text-[11px] text-ink/50">${item.duration} мин · ${formatPrice(item.price)}</span>
+            </div>
+            <button
+              type="button"
+              onclick="removeVisitItem('${item.id}')"
+              aria-label="Удалить услугу"
+              class="w-6 h-6 rounded-full hover:bg-clay text-ink/50 hover:text-ink flex items-center justify-center text-xs shrink-0"
+            >
+              ✕
+            </button>
+          </div>
+        `;
+      }).join('');
+
+      document.getElementById('visitDuration').textContent = totalMinutes + ' мин';
+      document.getElementById('visitTotalPrice').textContent = formatPrice(totalPrice);
+    }
+
+    // Booking Form Submission
+    document.getElementById('bookingForm').addEventListener('submit', function (event) {
+      event.preventDefault();
+
+      const name = document.getElementById('guestName').value.trim();
+      const phone = document.getElementById('guestPhone').value.trim();
+      const master = document.getElementById('guestMaster').value;
+      const slotText = state.selectedSlot ? 'сегодня в ' + state.selectedSlot : 'ближайшее удобное время';
+
+      if (!name || !phone) {
+        showToast('Укажите имя и телефон для подтверждения');
+        return;
+      }
+
+      const servicesSummary = state.visitItems.length > 0
+        ? 'Услуги: ' + state.visitItems.map((i) => i.title).join(', ') + '. '
+        : '';
+
+      const successBox = document.getElementById('bookingSuccess');
+      const successText = document.getElementById('bookingSuccessText');
+      successText.textContent =
+        name + ', мы зафиксировали заявку на ' + slotText + ' (' + master + '). ' +
+        servicesSummary +
+        'Администратор Розали свяжется с вами по номеру ' + phone + ' в ближайшие 5 минут.';
+      successBox.classList.remove('hidden');
+
+      showToast('Запись успешно отправлена');
+    });
+
+    // Initial render
+    updateQuizUI();
+    renderServices();
+    renderVisitSummary();
+  </script>
+
+
+<script>(function(){var k='v_lead-581b9785cf95';try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');}catch(e){}try{fetch('https://api.counterapi.dev/v1/2gis-pro-views/lead-581b9785cf95/up',{mode:'no-cors',keepalive:true});}catch(e){}})();</script>
+
+<section id="rfLegalFooter" style="background:#0F1012;color:#B4B7C0;border-top:1px solid rgba(255,255,255,0.1);padding:24px 20px;font:400 12px/1.55 system-ui,-apple-system,sans-serif;"><div style="max-width:1280px;margin:0 auto;display:flex;flex-direction:column;gap:8px;"><div><strong style="color:#F4F4F5;">Розали</strong> · ИНН: — · ОГРН/ОГРНИП: — · Адрес: Краснодар, ул. Мира, 44, микрорайон Центральный</div><div>Услуги оказываются по адресу организации либо по согласованию с клиентом. Оплата наличными, картой или по безналичному расчёту. Возврат и отмена записи осуществляются в соответствии с Законом РФ «О защите прав потребителей» (ст. 26.1 и ст. 32). </div><div style="display:flex;flex-wrap:wrap;gap:14px;padding-top:4px;"><a href="#privacy-policy" onclick="event.preventDefault();document.getElementById('rfPolicyModal').style.display='flex';" style="color:#E4E4E7;text-decoration:underline;">Политика обработки ПДн (152-ФЗ)</a><a href="#cookie-settings" onclick="event.preventDefault();document.getElementById('rfCookieBanner').style.display='block';" style="color:#E4E4E7;text-decoration:underline;">Настройки Cookies</a><span>Локализация БД: РФ (ч. 5 ст. 18 152-ФЗ) · Обращения по ПДн: указывается при запуске</span></div></div></section>
+<div id="unofficialDemoBadge" style="position:fixed;bottom:14px;left:14px;z-index:9998;background:rgba(15,15,18,0.92);color:#F4F4F5;border:1px solid rgba(255,255,255,0.18);padding:8px 13px;border-radius:10px;font:500 11px/1.35 system-ui,-apple-system,sans-serif;box-shadow:0 8px 24px rgba(0,0,0,0.32);max-width:300px;backdrop-filter:blur(8px);"><strong style="color:#F59E0B;">Неофициальный демонстрационный макет</strong><br/>Закрытый предпросмотр. Не является публичной офертой и официальным сайтом.</div>
+<div id="rfPolicyModal" onclick="if(event.target===this)this.style.display='none';" style="display:none;position:fixed;inset:0;z-index:10000;background:rgba(0,0,0,0.68);align-items:center;justify-content:center;padding:18px;font-family:system-ui,-apple-system,sans-serif;"><div style="background:#141518;color:#F4F4F5;border:1px solid rgba(255,255,255,0.16);border-radius:14px;max-width:680px;width:100%;max-height:85vh;overflow-y:auto;padding:24px;line-height:1.6;font-size:13px;"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;"><strong style="font-size:16px;">Политика обработки персональных данных (152-ФЗ)</strong><button type="button" onclick="document.getElementById('rfPolicyModal').style.display='none';" style="background:transparent;color:#fff;border:1px solid rgba(255,255,255,0.25);padding:4px 10px;border-radius:6px;cursor:pointer;">✕</button></div><p><strong>Оператор:</strong> Розали, ИНН —, ОГРН —, адрес: Краснодар, ул. Мира, 44, микрорайон Центральный.</p><p>1. Обработка персональных данных осуществляется в соответствии с Федеральным законом № 152-ФЗ «О персональных данных». Первичная запись и хранение баз данных граждан РФ локализованы на территории РФ (ч. 5 ст. 18 152-ФЗ).</p><p>2. Согласие на обработку ПДн для связи по заявке и согласие на получение рекламных рассылок (ст. 18 38-ФЗ) предоставляются пользователем раздельно.</p><p>3. Вы можете в любой момент отозвать согласие, написав на: указывается при запуске.</p></div></div>
+<div id="rfCookieBanner" style="display:none;position:fixed;bottom:14px;right:14px;z-index:9999;background:#141518;color:#F4F4F5;border:1px solid rgba(255,255,255,0.18);border-radius:12px;padding:14px 16px;max-width:360px;font:400 12px/1.45 system-ui,-apple-system,sans-serif;box-shadow:0 12px 32px rgba(0,0,0,0.4);"><div style="font-weight:600;margin-bottom:6px;">Управление Cookies (152-ФЗ)</div><div style="color:#B4B7C0;margin-bottom:10px;">Мы используем технические cookie для работы сайта. Аналитику и маркетинг можно отключить:</div><label style="display:flex;gap:6px;align-items:center;margin-bottom:4px;"><input type="checkbox" checked disabled /> Технические (обязательные)</label><label style="display:flex;gap:6px;align-items:center;margin-bottom:4px;"><input id="ckAnalytics" type="checkbox" checked /> Аналитические</label><label style="display:flex;gap:6px;align-items:center;margin-bottom:10px;"><input id="ckMarketing" type="checkbox" /> Маркетинговые (38-ФЗ)</label><div style="display:flex;gap:8px;"><button type="button" onclick="window.__saveRfCookies(true)" style="flex:1;padding:7px 10px;border-radius:8px;border:none;background:#F4F4F5;color:#111;font-weight:600;cursor:pointer;">Принять</button><button type="button" onclick="window.__saveRfCookies(false)" style="padding:7px 10px;border-radius:8px;border:1px solid rgba(255,255,255,0.25);background:transparent;color:#F4F4F5;cursor:pointer;">Только нужные</button></div></div>
+<script>(function(){try{if(!localStorage.getItem('rf_cookie_consent')){var cb=document.getElementById('rfCookieBanner');if(cb)cb.style.display='block';}}catch(e){}window.__saveRfCookies=function(all){var an=all&&document.getElementById('ckAnalytics')?document.getElementById('ckAnalytics').checked:false;var mk=all&&document.getElementById('ckMarketing')?document.getElementById('ckMarketing').checked:false;try{localStorage.setItem('rf_cookie_consent',JSON.stringify({tech:true,analytics:an,marketing:mk,ts:Date.now()}));}catch(e){}var cb=document.getElementById('rfCookieBanner');if(cb)cb.style.display='none';};function injectFormConsents(){document.querySelectorAll('form').forEach(function(f){if(f.querySelector('.rf-consent-wrap'))return;var btn=f.querySelector('button[type="submit"]');if(!btn)return;var w=document.createElement('div');w.className='rf-consent-wrap';w.style.cssText='margin:10px 0 12px;display:flex;flex-direction:column;gap:6px;font-size:11.5px;opacity:0.86;line-height:1.35;';w.innerHTML='<label style="display:flex;gap:7px;align-items:flex-start;cursor:pointer;"><input type="checkbox" required style="margin-top:2px;" /><span>Согласен(на) на обработку персональных данных (152-ФЗ) в соответствии с <a href="#" onclick="event.preventDefault();document.getElementById(\'rfPolicyModal\').style.display=\'flex\';" style="text-decoration:underline;">Политикой ПДн</a></span></label>'+'<label style="display:flex;gap:7px;align-items:flex-start;cursor:pointer;"><input type="checkbox" style="margin-top:2px;" /><span>Согласен(на) на получение рекламных и информационных предложений (38-ФЗ, необязательно)</span></label>';btn.parentElement.insertBefore(w,btn);});}if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',injectFormConsents);}else{injectFormConsents();}})();</script>
+</body>
+</html>
